@@ -14,7 +14,7 @@
       "url": "https://www.booking.com/hotel/se/aviken-cabin.html"
     },
     "google": {
-      "rating": 4.0,
+      "rating": 4,
       "count": 1,
       "scale": 5,
       "url": "https://www.google.com/maps/place/%C3%85viken+Cabin/data=!4m7!3m6!1s0x45d5edaa87f6f95f:0x990a662a374d39e7!8m2!3d65.9914777!4d22.1496416!16s%2Fg%2F11zb79nlfy"
@@ -30,7 +30,21 @@
       "ratingScale": 5,
       "text": "Die Cabin ist wirklich toll! Ausstattung, Atmosphäre und sehr nette Gastgeber! Auch die Umgebung ist im Winter beeindruckend (inkl. Polarlichter und Hundeschlittenfahrt). Wir können es sehr empfehlen!",
       "language": "de",
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Stugan är verkligen toppen! Utrustning, atmosfär och väldigt trevliga värdar! Omgivningen är också imponerande på vintern (inklusive norrsken och hundspann). Vi kan verkligen rekommendera den!"
+        },
+        "en": {
+          "text": "The cabin is really great! The amenities, the atmosphere and very nice hosts! The surroundings are impressive in winter too (including the northern lights and a dog-sled ride). We can highly recommend it!"
+        },
+        "de": {
+          "text": "Die Cabin ist wirklich toll! Ausstattung, Atmosphäre und sehr nette Gastgeber! Auch die Umgebung ist im Winter beeindruckend (inkl. Polarlichter und Hundeschlittenfahrt). Wir können es sehr empfehlen!"
+        },
+        "nl": {
+          "text": "De cabin is echt geweldig! De uitrusting, de sfeer en heel aardige gastheren! Ook de omgeving is in de winter indrukwekkend (inclusief noorderlicht en een hondensledetocht). We kunnen het van harte aanbevelen!"
+        }
+      }
     },
     {
       "id": "airbnb-timo-jens-2026-10",
@@ -41,7 +55,21 @@
       "ratingScale": 5,
       "text": "Sehr freundliche Gastgeber in einer ruhigen und entspannten lage\nKann ich jedem empfehlen der abschalten möchte und die natur liebt.",
       "language": "de",
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Mycket vänliga värdar i ett lugnt och avkopplat läge\nKan rekommenderas till alla som vill koppla av och älskar naturen."
+        },
+        "en": {
+          "text": "Very friendly hosts in a quiet and relaxed location\nI can recommend it to anyone who wants to switch off and loves nature."
+        },
+        "de": {
+          "text": "Sehr freundliche Gastgeber in einer ruhigen und entspannten lage\nKann ich jedem empfehlen der abschalten möchte und die natur liebt."
+        },
+        "nl": {
+          "text": "Zeer vriendelijke gastheren op een rustige en ontspannen plek\nIk kan het iedereen aanbevelen die wil ontspannen en van de natuur houdt."
+        }
+      }
     },
     {
       "id": "airbnb-chris-2026-08",
@@ -53,7 +81,25 @@
       "text": "The place is great for a few days break but was too far from my work. I expected there to be a washing machine but no. Maybe my mistake.\nIf a couple want privacy for a week or more then it would be perfect. Cooking etc, great options. Didnt meet Matthias as he waspartying but his wife and the dogs were good",
       "language": "en",
       "hostReply": "Hi Chris, and thanks for taking the time to write a review!\nHow nice that you enjoyed the cabin and saw the potential for longer stays with a kitchen and self-catering.\nOur cottage is indeed peacefully located out in nature, which most people appreciate precisely for the tranquility, but we understand that it can result in a slightly longer commute depending on where you work.\nRegarding the washing machine, it is true that we do not have one in the cabin, which is also stated in the equipment list in our listing.\nJust a small correction:\nMattias was away on his own work during your stay and not at a party. However, it makes me and the dogs happy that you felt well taken care of during your stay!\nThank you for visiting, and good luck going forward!\nCheers,\nErica (Response from Erica, September 2026)",
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Stället är toppen för några dagars paus men låg för långt från mitt jobb. Jag trodde att det skulle finnas en tvättmaskin men det gjorde det inte. Kanske mitt misstag.\nOm ett par vill ha avskildhet i en vecka eller mer skulle det vara perfekt. Matlagning och så vidare, bra möjligheter. Träffade inte Matthias eftersom han festade men hans fru och hundarna var bra",
+          "hostReply": "Hej Chris, och tack för att du tog dig tid att skriva ett omdöme!\nVad roligt att du gillade stugan och såg möjligheten till längre vistelser med kök och självhushåll.\nVår stuga ligger verkligen fridfullt ute i naturen, vilket de flesta uppskattar just för lugnet, men vi förstår att det kan bli en lite längre resväg beroende på var man jobbar.\nNär det gäller tvättmaskinen stämmer det att vi inte har någon i stugan, vilket också står i utrustningslistan i vår annons.\nBara ett litet förtydligande:\nMattias var borta på sitt eget jobb under er vistelse och inte på fest. Det gör däremot mig och hundarna glada att du kände dig väl omhändertagen under vistelsen!\nTack för besöket, och lycka till framöver!\nHälsningar,\nErica (Svar från Erica, september 2026)"
+        },
+        "en": {
+          "text": "The place is great for a few days break but was too far from my work. I expected there to be a washing machine but no. Maybe my mistake.\nIf a couple want privacy for a week or more then it would be perfect. Cooking etc, great options. Didnt meet Matthias as he waspartying but his wife and the dogs were good",
+          "hostReply": "Hi Chris, and thanks for taking the time to write a review!\nHow nice that you enjoyed the cabin and saw the potential for longer stays with a kitchen and self-catering.\nOur cottage is indeed peacefully located out in nature, which most people appreciate precisely for the tranquility, but we understand that it can result in a slightly longer commute depending on where you work.\nRegarding the washing machine, it is true that we do not have one in the cabin, which is also stated in the equipment list in our listing.\nJust a small correction:\nMattias was away on his own work during your stay and not at a party. However, it makes me and the dogs happy that you felt well taken care of during your stay!\nThank you for visiting, and good luck going forward!\nCheers,\nErica (Response from Erica, September 2026)"
+        },
+        "de": {
+          "text": "Der Ort ist toll für ein paar Tage Pause, lag aber zu weit von meiner Arbeit entfernt. Ich hatte erwartet, dass es eine Waschmaschine gibt, aber nein. Vielleicht mein Fehler.\nWenn ein Paar eine Woche oder länger Ungestörtheit will, wäre es perfekt. Kochen usw., tolle Möglichkeiten. Matthias habe ich nicht getroffen, weil er feierte, aber seine Frau und die Hunde waren gut",
+          "hostReply": "Hallo Chris, und danke, dass du dir die Zeit genommen hast, eine Bewertung zu schreiben!\nWie schön, dass dir die Hütte gefallen hat und du das Potenzial für längere Aufenthalte mit Küche und Selbstverpflegung gesehen hast.\nUnsere Hütte liegt wirklich friedlich draußen in der Natur, was die meisten gerade wegen der Ruhe schätzen, aber wir verstehen, dass der Arbeitsweg je nachdem, wo man arbeitet, etwas länger werden kann.\nZur Waschmaschine: Es stimmt, dass wir keine in der Hütte haben, was auch in der Ausstattungsliste in unserem Inserat steht.\nNur eine kleine Richtigstellung:\nMattias war während eures Aufenthalts bei seiner eigenen Arbeit und nicht auf einer Party. Mich und die Hunde freut es aber, dass du dich während des Aufenthalts gut umsorgt gefühlt hast!\nDanke für deinen Besuch, und alles Gute weiterhin!\nLiebe Grüße,\nErica (Antwort von Erica, September 2026)"
+        },
+        "nl": {
+          "text": "De plek is geweldig voor een paar dagen pauze, maar lag te ver van mijn werk. Ik had verwacht dat er een wasmachine zou zijn, maar nee. Misschien mijn fout.\nAls een stel een week of langer privacy wil, zou het perfect zijn. Koken enzovoort, prima mogelijkheden. Ik heb Matthias niet ontmoet omdat hij aan het feesten was, maar zijn vrouw en de honden waren goed",
+          "hostReply": "Hoi Chris, en bedankt dat je de tijd hebt genomen om een beoordeling te schrijven!\nWat fijn dat je de cabin fijn vond en de mogelijkheden zag voor langere verblijven met een keuken en zelf koken.\nOnze cottage ligt inderdaad rustig buiten in de natuur, wat de meeste mensen juist waarderen om de stilte, maar we begrijpen dat het een iets langere reis kan worden afhankelijk van waar je werkt.\nWat de wasmachine betreft klopt het dat we er geen in de cabin hebben, wat ook in de uitrustingslijst in onze advertentie staat.\nAlleen een kleine correctie:\nMattias was tijdens jullie verblijf weg voor zijn eigen werk en niet op een feest. Ik en de honden zijn wel blij dat je je tijdens het verblijf goed verzorgd voelde!\nBedankt voor je bezoek, en veel succes verder!\nGroet,\nErica (Antwoord van Erica, september 2026)"
+        }
+      }
     },
     {
       "id": "airbnb-sven-2026-08",
@@ -65,7 +111,21 @@
       "text": "The stay was terrific. Very homely cabin and friendly hosts. Anything you need is present and more. Would definitely come back here!",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Vistelsen var fantastisk. Mycket hemtrevlig stuga och vänliga värdar. Allt man behöver finns där, och mer därtill. Skulle definitivt komma tillbaka!"
+        },
+        "en": {
+          "text": "The stay was terrific. Very homely cabin and friendly hosts. Anything you need is present and more. Would definitely come back here!"
+        },
+        "de": {
+          "text": "Der Aufenthalt war großartig. Eine sehr heimelige Hütte und freundliche Gastgeber. Alles, was man braucht, ist da, und noch mehr. Würde auf jeden Fall wiederkommen!"
+        },
+        "nl": {
+          "text": "Het verblijf was geweldig. Een heel huiselijk huisje en vriendelijke gastheren. Alles wat je nodig hebt is er, en meer. Ik zou hier zeker terugkomen!"
+        }
+      }
     },
     {
       "id": "airbnb-benjamin-2026-02",
@@ -77,7 +137,21 @@
       "text": "It was a great stay - incredibly beautiful and quiet location, the cottage was decorated with so much love, cozy warm, a comfortable bed and as a welcome there was a welcome pastry, local honey and homemade jam. It was a perfect place to escape the stress of everyday life to enjoy the peace and quiet. Erica and Matthias are great hosts - they organized a dog sled tour nearby before arrival, which was absolutely a highlight. I was also invited to breakfast by the fire. Thank you so much for this little dream place. Even the northern lights could be discovered there :-)",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Det var en fantastisk vistelse – otroligt vacker och tyst plats, stugan var inredd med så mycket kärlek, mysigt varm, en bekväm säng och som välkomsthälsning fanns det en välkomstbakelse, lokal honung och hemgjord sylt. Det var en perfekt plats för att komma bort från vardagens stress och njuta av lugnet. Erica och Matthias är fantastiska värdar – de ordnade en hundspannstur i närheten före ankomsten, vilket absolut var en höjdpunkt. Jag blev också bjuden på frukost vid brasan. Tack så mycket för det här lilla drömstället. Till och med norrskenet gick att se där :-)"
+        },
+        "en": {
+          "text": "It was a great stay - incredibly beautiful and quiet location, the cottage was decorated with so much love, cozy warm, a comfortable bed and as a welcome there was a welcome pastry, local honey and homemade jam. It was a perfect place to escape the stress of everyday life to enjoy the peace and quiet. Erica and Matthias are great hosts - they organized a dog sled tour nearby before arrival, which was absolutely a highlight. I was also invited to breakfast by the fire. Thank you so much for this little dream place. Even the northern lights could be discovered there :-)"
+        },
+        "de": {
+          "text": "Es war ein toller Aufenthalt – ein unglaublich schöner und ruhiger Ort, das Cottage war mit so viel Liebe eingerichtet, gemütlich warm, ein bequemes Bett, und zur Begrüßung gab es ein Willkommensgebäck, lokalen Honig und selbstgemachte Marmelade. Es war ein perfekter Ort, um dem Alltagsstress zu entkommen und die Ruhe zu genießen. Erica und Matthias sind tolle Gastgeber – sie haben vor der Ankunft eine Hundeschlittentour in der Nähe organisiert, die absolut ein Höhepunkt war. Ich wurde auch zum Frühstück am Feuer eingeladen. Vielen Dank für diesen kleinen Traumort. Sogar die Nordlichter konnte man dort entdecken :-)"
+        },
+        "nl": {
+          "text": "Het was een geweldig verblijf – een ongelooflijk mooie en stille plek, de cottage was met zoveel liefde ingericht, knus en warm, een comfortabel bed en als welkom was er een welkomstgebakje, lokale honing en zelfgemaakte jam. Het was een perfecte plek om te ontsnappen aan de stress van alledag en te genieten van de rust. Erica en Matthias zijn geweldige gastheren – ze organiseerden vóór aankomst een hondensledetocht in de buurt, wat absoluut een hoogtepunt was. Ik werd ook uitgenodigd voor ontbijt bij het vuur. Heel erg bedankt voor dit kleine droomplekje. Zelfs het noorderlicht was daar te zien :-)"
+        }
+      }
     },
     {
       "id": "airbnb-zbigniew-2026-09",
@@ -89,7 +163,21 @@
       "text": "A unique place for two, cozy and very clean. My wife and I were there at the beginning of September, and the weather was rainy, but the cottage was warm and cozy. There is absolutely everything when it comes to the cottage's amenities. But the most important thing is the Hosts! Even at the pre-trip information stage, before we even made the decision to rent, the communication was great, with lots of information and Erika's commitment. We felt like we were going to visit good friends. The location of the cottage is charming, close to the lake, forests, and trails, and a visit to Lulea is hassle-free. In addition, the sauna right by the lake is the highlight of the trip :) Mattis will tell you where to fish, and Erika will provide flour for frying the perch you catch. Highly recommended!",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "En unik plats för två, mysig och mycket ren. Min fru och jag var där i början av september, och vädret var regnigt, men stugan var varm och mysig. Det finns absolut allt när det gäller stugans bekvämligheter. Men det viktigaste är värdarna! Redan i informationsskedet före resan, innan vi ens hade bestämt oss för att hyra, var kommunikationen jättebra, med mycket information och Erikas engagemang. Vi kände det som att vi skulle hälsa på goda vänner. Stugans läge är charmigt, nära sjön, skogarna och stigarna, och ett besök i Lulea är enkelt. Dessutom är bastun precis vid sjön resans höjdpunkt :) Mattis berättar var man kan fiska, och Erika ordnar mjöl så att ni kan steka abborren ni fångar. Rekommenderas varmt!"
+        },
+        "en": {
+          "text": "A unique place for two, cozy and very clean. My wife and I were there at the beginning of September, and the weather was rainy, but the cottage was warm and cozy. There is absolutely everything when it comes to the cottage's amenities. But the most important thing is the Hosts! Even at the pre-trip information stage, before we even made the decision to rent, the communication was great, with lots of information and Erika's commitment. We felt like we were going to visit good friends. The location of the cottage is charming, close to the lake, forests, and trails, and a visit to Lulea is hassle-free. In addition, the sauna right by the lake is the highlight of the trip :) Mattis will tell you where to fish, and Erika will provide flour for frying the perch you catch. Highly recommended!"
+        },
+        "de": {
+          "text": "Ein einzigartiger Ort für zwei, gemütlich und sehr sauber. Meine Frau und ich waren Anfang September dort, und das Wetter war regnerisch, aber das Cottage war warm und gemütlich. Was die Ausstattung des Cottages angeht, gibt es absolut alles. Aber das Wichtigste sind die Gastgeber! Schon in der Informationsphase vor der Reise, bevor wir uns überhaupt zur Miete entschieden hatten, war die Kommunikation großartig, mit vielen Informationen und Erikas Einsatz. Wir hatten das Gefühl, gute Freunde zu besuchen. Die Lage des Cottages ist bezaubernd, nah am See, an Wäldern und Wegen, und ein Besuch in Lulea ist unkompliziert. Außerdem ist die Sauna direkt am See das Highlight der Reise :) Mattis sagt euch, wo ihr angeln könnt, und Erika stellt Mehl bereit, um den Barsch zu braten, den ihr fangt. Sehr zu empfehlen!"
+        },
+        "nl": {
+          "text": "Een unieke plek voor twee, knus en heel schoon. Mijn vrouw en ik waren er begin september, en het weer was regenachtig, maar de cottage was warm en knus. Er is echt alles als het om de voorzieningen van de cottage gaat. Maar het belangrijkste zijn de gastheren! Al in de informatiefase vóór de reis, nog voordat we überhaupt besloten hadden te huren, was de communicatie geweldig, met veel informatie en Erika's inzet. We hadden het gevoel dat we goede vrienden gingen bezoeken. De ligging van de cottage is charmant, dicht bij het meer, de bossen en de paden, en een bezoek aan Lulea is probleemloos. Bovendien is de sauna pal aan het meer het hoogtepunt van de reis :) Mattis vertelt je waar je kunt vissen, en Erika zorgt voor bloem om de baars die je vangt te bakken. Van harte aanbevolen!"
+        }
+      }
     },
     {
       "id": "airbnb-amber-2026-02",
@@ -101,7 +189,21 @@
       "text": "FANTASTIC!\nA great stay on a beautiful lake, just like a fairy tale! \nThey really thought of everything in the airbnb, and they are super friendly and like to think along. \nOne of the most beautiful airbnbs and best furnished we have ever been to!\nThanks again! We really enjoyed it",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "FANTASTISKT!\nEn fantastisk vistelse vid en vacker sjö, precis som en saga! \nDe har verkligen tänkt på allt i airbnb:n, och de är supervänliga och tänker gärna med. \nEtt av de vackraste airbnb-ställena och det bäst inredda vi någonsin varit på!\nTack igen! Vi njöt verkligen"
+        },
+        "en": {
+          "text": "FANTASTIC!\nA great stay on a beautiful lake, just like a fairy tale! \nThey really thought of everything in the airbnb, and they are super friendly and like to think along. \nOne of the most beautiful airbnbs and best furnished we have ever been to!\nThanks again! We really enjoyed it"
+        },
+        "de": {
+          "text": "FANTASTISCH!\nEin toller Aufenthalt an einem schönen See, genau wie ein Märchen! \nSie haben im Airbnb wirklich an alles gedacht, und sie sind superfreundlich und denken gern mit. \nEines der schönsten Airbnbs und das am besten eingerichtete, in dem wir je waren!\nNochmals danke! Wir haben es wirklich genossen"
+        },
+        "nl": {
+          "text": "FANTASTISCH!\nEen geweldig verblijf aan een mooi meer, net een sprookje! \nZe hebben in de airbnb echt overal aan gedacht, en ze zijn supervriendelijk en denken graag mee. \nEen van de mooiste airbnb's en de best ingerichte waar we ooit zijn geweest!\nNogmaals bedankt! We hebben er echt van genoten"
+        }
+      }
     },
     {
       "id": "airbnb-erika-2026-01",
@@ -112,7 +214,21 @@
       "ratingScale": 5,
       "text": "We had a great time at the cabin. It was more spacious than it looked on the pictures. We didn’t miss anything. The kitchen had coffee, tea, oil, spices etc. Everything we needed. We were also welcomed with a fika, local honey and homemade marmelade. We felt very cozy and comfortable. They paid attention to details when they equipped the cabin. Erica and Mattias were also quick to respond. They recommended a dog sledding tour with their neighbours which was great. We also got lucky with the aurora on the final night.",
       "language": "en",
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Vi hade en jättefin tid i stugan. Den var rymligare än den såg ut på bilderna. Vi saknade ingenting. I köket fanns kaffe, te, olja, kryddor och så vidare. Allt vi behövde. Vi blev också välkomnade med en fika, lokal honung och hemgjord marmelad. Vi kände oss mycket mysiga och bekväma. De hade tänkt på detaljerna när de utrustade stugan. Erica och Mattias svarade också snabbt. De rekommenderade en hundspannstur hos sina grannar, och den var toppen. Vi hade också tur med norrskenet den sista kvällen."
+        },
+        "en": {
+          "text": "We had a great time at the cabin. It was more spacious than it looked on the pictures. We didn’t miss anything. The kitchen had coffee, tea, oil, spices etc. Everything we needed. We were also welcomed with a fika, local honey and homemade marmelade. We felt very cozy and comfortable. They paid attention to details when they equipped the cabin. Erica and Mattias were also quick to respond. They recommended a dog sledding tour with their neighbours which was great. We also got lucky with the aurora on the final night."
+        },
+        "de": {
+          "text": "Wir hatten eine tolle Zeit in der Hütte. Sie war geräumiger, als sie auf den Bildern aussah. Uns hat nichts gefehlt. In der Küche gab es Kaffee, Tee, Öl, Gewürze usw. Alles, was wir brauchten. Wir wurden auch mit einer Fika, lokalem Honig und selbstgemachter Marmelade empfangen. Wir fühlten uns sehr geborgen und wohl. Sie haben auf Details geachtet, als sie die Hütte ausgestattet haben. Erica und Mattias haben auch schnell geantwortet. Sie haben eine Hundeschlittentour bei ihren Nachbarn empfohlen, und die war großartig. Am letzten Abend hatten wir außerdem Glück mit dem Nordlicht."
+        },
+        "nl": {
+          "text": "We hebben een geweldige tijd gehad in de cabin. Hij was ruimer dan hij op de foto's leek. We hebben niets gemist. In de keuken waren koffie, thee, olie, kruiden enzovoort. Alles wat we nodig hadden. We werden ook verwelkomd met een fika, lokale honing en zelfgemaakte marmelade. We voelden ons heel knus en op ons gemak. Ze hebben op details gelet toen ze de cabin inrichtten. Erica en Mattias reageerden ook snel. Ze raadden een hondensledetocht bij hun buren aan, en die was geweldig. Op de laatste avond hadden we ook geluk met het noorderlicht."
+        }
+      }
     },
     {
       "id": "airbnb-fabio-2025-12",
@@ -124,7 +240,21 @@
       "text": "We had a wonderful time in the cabin and felt very comfortable. Everything is perfect and nothing is missing. A great place to get away from the stress of everyday life and to recharge your batteries. The hosts are very friendly and helpful.😊 Absolutely recommended.",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Vi hade en underbar tid i stugan och kände oss mycket bekväma. Allt är perfekt och ingenting saknas. Ett fantastiskt ställe för att komma bort från vardagens stress och ladda batterierna. Värdarna är mycket vänliga och hjälpsamma.😊 Absolut att rekommendera."
+        },
+        "en": {
+          "text": "We had a wonderful time in the cabin and felt very comfortable. Everything is perfect and nothing is missing. A great place to get away from the stress of everyday life and to recharge your batteries. The hosts are very friendly and helpful.😊 Absolutely recommended."
+        },
+        "de": {
+          "text": "Wir hatten eine wunderbare Zeit in der Hütte und fühlten uns sehr wohl. Alles ist perfekt und es fehlt nichts. Ein toller Ort, um dem Alltagsstress zu entkommen und die Batterien aufzuladen. Die Gastgeber sind sehr freundlich und hilfsbereit.😊 Absolut empfehlenswert."
+        },
+        "nl": {
+          "text": "We hebben een heerlijke tijd gehad in de cabin en voelden ons heel op ons gemak. Alles is perfect en er ontbreekt niets. Een geweldige plek om te ontsnappen aan de stress van alledag en je batterijen op te laden. De gastheren zijn heel vriendelijk en behulpzaam.😊 Absoluut aan te raden."
+        }
+      }
     },
     {
       "id": "airbnb-luuk-2026-02",
@@ -136,7 +266,21 @@
       "text": "We were surprised with so many amenities in the cabin's kitchen. Very nice that as a guest you do not have to think about oil, herbs etc. Also in the bathroom were supplies, such as soap and toilet paper. That was really added value. As an extra we also enjoyed the fika that was ready and the homemade jam!\nWe have enjoyed the silence and tranquility in this beautiful area. Located on a beautiful lake, so a nice place to spot the Northern Lights and reindeer. \nWe were not cold, but nice that extra blankets and socks were available. \nErica responded quickly to our messages and helped us find activities nearby and offered help during our stay. \nWe look back on an unforgettable vacation!",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Vi blev förvånade över hur mycket som fanns i stugans kök. Väldigt trevligt att man som gäst inte behöver tänka på olja, örter och så vidare. Även i badrummet fanns förbrukningsvaror, som tvål och toalettpapper. Det var verkligen ett mervärde. Som extra njöt vi också av fikan som stod framdukad och den hemgjorda sylten!\nVi har njutit av tystnaden och lugnet i det här vackra området. Beläget vid en vacker sjö, så en fin plats för att se norrsken och renar. \nVi frös inte, men trevligt att extra filtar och strumpor fanns. \nErica svarade snabbt på våra meddelanden och hjälpte oss att hitta aktiviteter i närheten och erbjöd hjälp under vistelsen. \nVi ser tillbaka på en oförglömlig semester!"
+        },
+        "en": {
+          "text": "We were surprised with so many amenities in the cabin's kitchen. Very nice that as a guest you do not have to think about oil, herbs etc. Also in the bathroom were supplies, such as soap and toilet paper. That was really added value. As an extra we also enjoyed the fika that was ready and the homemade jam!\nWe have enjoyed the silence and tranquility in this beautiful area. Located on a beautiful lake, so a nice place to spot the Northern Lights and reindeer. \nWe were not cold, but nice that extra blankets and socks were available. \nErica responded quickly to our messages and helped us find activities nearby and offered help during our stay. \nWe look back on an unforgettable vacation!"
+        },
+        "de": {
+          "text": "Wir waren überrascht, wie viel in der Küche der Hütte vorhanden war. Sehr schön, dass man als Gast nicht an Öl, Kräuter usw. denken muss. Auch im Bad gab es Vorräte, wie Seife und Toilettenpapier. Das war wirklich ein Mehrwert. Zusätzlich haben wir die fertige Fika und die selbstgemachte Marmelade genossen!\nWir haben die Stille und Ruhe in dieser schönen Gegend genossen. An einem schönen See gelegen, also ein guter Ort, um Nordlichter und Rentiere zu sehen. \nUns war nicht kalt, aber schön, dass extra Decken und Socken da waren. \nErica hat schnell auf unsere Nachrichten geantwortet, uns geholfen, Aktivitäten in der Nähe zu finden, und während des Aufenthalts Hilfe angeboten. \nWir blicken auf einen unvergesslichen Urlaub zurück!"
+        },
+        "nl": {
+          "text": "We waren verrast door hoeveel er in de keuken van de cabin aanwezig was. Heel fijn dat je als gast niet hoeft na te denken over olie, kruiden enzovoort. Ook in de badkamer waren voorraden, zoals zeep en toiletpapier. Dat was echt meerwaarde. Als extra hebben we ook genoten van de fika die klaarstond en de zelfgemaakte jam!\nWe hebben genoten van de stilte en de rust in dit mooie gebied. Gelegen aan een mooi meer, dus een fijne plek om het noorderlicht en rendieren te zien. \nWe hadden het niet koud, maar fijn dat extra dekens en sokken beschikbaar waren. \nErica reageerde snel op onze berichten en hielp ons activiteiten in de buurt te vinden en bood hulp aan tijdens ons verblijf. \nWe kijken terug op een onvergetelijke vakantie!"
+        }
+      }
     },
     {
       "id": "airbnb-marc-2026-01",
@@ -148,7 +292,21 @@
       "text": "The cabin was very nice and homely. It has a path lighting, when you arrive, a lovely welcome gift, wood in and in front of the hut ready, everything was cleared of snow, even decaf coffee was available. It's a bit drafty and the floor is relatively cold, but it's perfect for using the fireplace - while lying next to it in bed - and we never felt it had to be ventilated or anything. The outside temperature was -24 degrees Celsius. The silence is insanely beautiful and we were able to observe individual birds. When we had questions about the stove, we immediately received help. The parking is about 20 m away from the entrance.",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Stugan var mycket trevlig och hemtrevlig. Den har stigbelysning när man kommer, en fin välkomstpresent, ved inne och framför stugan, allt var snöröjt, till och med koffeinfritt kaffe fanns. Det är lite dragigt och golvet är relativt kallt, men det är perfekt för att använda eldstaden – medan man ligger bredvid den i sängen – och vi kände aldrig att det behövde vädras eller något. Utomhustemperaturen var −24 grader Celsius. Tystnaden är otroligt vacker och vi kunde se enstaka fåglar. När vi hade frågor om kaminen fick vi hjälp direkt. Parkeringen ligger ungefär 20 m från ingången."
+        },
+        "en": {
+          "text": "The cabin was very nice and homely. It has a path lighting, when you arrive, a lovely welcome gift, wood in and in front of the hut ready, everything was cleared of snow, even decaf coffee was available. It's a bit drafty and the floor is relatively cold, but it's perfect for using the fireplace - while lying next to it in bed - and we never felt it had to be ventilated or anything. The outside temperature was -24 degrees Celsius. The silence is insanely beautiful and we were able to observe individual birds. When we had questions about the stove, we immediately received help. The parking is about 20 m away from the entrance."
+        },
+        "de": {
+          "text": "Die Hütte war sehr schön und heimelig. Es gibt eine Wegbeleuchtung, wenn man ankommt, ein schönes Willkommensgeschenk, Holz drinnen und vor der Hütte bereit, alles war vom Schnee geräumt, sogar koffeinfreier Kaffee war da. Es zieht ein bisschen und der Boden ist relativ kalt, aber es ist perfekt, um den Kamin zu nutzen – während man daneben im Bett liegt – und wir hatten nie das Gefühl, dass gelüftet werden müsste oder Ähnliches. Die Außentemperatur betrug −24 Grad Celsius. Die Stille ist unglaublich schön und wir konnten einzelne Vögel beobachten. Als wir Fragen zum Ofen hatten, bekamen wir sofort Hilfe. Der Parkplatz ist etwa 20 m vom Eingang entfernt."
+        },
+        "nl": {
+          "text": "De cabin was heel fijn en huiselijk. Er is padverlichting als je aankomt, een mooi welkomstcadeau, hout binnen en voor het huisje klaar, alles was sneeuwvrij gemaakt, er was zelfs cafeïnevrije koffie. Het tocht een beetje en de vloer is betrekkelijk koud, maar het is perfect om de open haard te gebruiken – terwijl je ernaast in bed ligt – en we hadden nooit het gevoel dat er geventileerd moest worden of iets dergelijks. De buitentemperatuur was −24 graden Celsius. De stilte is ongelooflijk mooi en we konden losse vogels bekijken. Toen we vragen hadden over de kachel, kregen we meteen hulp. De parkeerplaats is ongeveer 20 m van de ingang."
+        }
+      }
     },
     {
       "id": "airbnb-kelly-2025-12",
@@ -160,7 +318,21 @@
       "text": "Everything in the cottage has been chosen with love and attention. Wonderful bed, and nice Swedish decor. Everything we needed was present.",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Allt i stugan har valts med kärlek och omtanke. Underbar säng och fin svensk inredning. Allt vi behövde fanns där."
+        },
+        "en": {
+          "text": "Everything in the cottage has been chosen with love and attention. Wonderful bed, and nice Swedish decor. Everything we needed was present."
+        },
+        "de": {
+          "text": "Alles im Cottage ist mit Liebe und Aufmerksamkeit ausgewählt worden. Wunderbares Bett und schöne schwedische Einrichtung. Alles, was wir brauchten, war da."
+        },
+        "nl": {
+          "text": "Alles in de cottage is met liefde en aandacht gekozen. Heerlijk bed en mooie Zweedse inrichting. Alles wat we nodig hadden was aanwezig."
+        }
+      }
     },
     {
       "id": "airbnb-mark-2025-10",
@@ -171,7 +343,21 @@
       "ratingScale": 5,
       "text": "I spent a week in this attractive cabin just south of the arctic circle.  A perfect place to enjoy the beauty and solitude of northern Sweden.  I picked this rental because of the country setting as well as it's relative closeness to the town of Lulea which offers many restaurant/pub/shopping opportunities. The drive from town takes about 45 minutes and with GPS is easy to find.  On my initial drive out I knew I was in a remote location when I passed a \"Moose Crossing\" sign and then within seconds encountered 3 walking across the road. The cabin is well equipped.  I did cook the majority of my meals there and had everything required.  The host Mattias and Erica live on site and are friendly, welcoming and eager to make the stay enjoyable.  I spent an evening in conversation around an outdoor fire and enjoyed a visit from their two friendly dogs. As a \"Dog\" person that was great.  Time in the new sauna was wonderful.  I want one of those here at home!   I am planning a return visit.",
       "language": "en",
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Jag tillbringade en vecka i den här tilltalande stugan strax söder om polcirkeln. En perfekt plats för att njuta av skönheten och ensamheten i norra Sverige. Jag valde den här uthyrningen på grund av läget på landet och att den ligger relativt nära staden Lulea, som erbjuder många möjligheter till restaurang, pub och shopping. Bilresan från stan tar ungefär 45 minuter och med GPS är den lätt att hitta. På min första körning ut visste jag att jag var på en avlägsen plats när jag passerade en skylt om älgövergång och sedan inom några sekunder mötte 3 som gick över vägen. Stugan är välutrustad. Jag lagade de flesta av mina måltider där och hade allt som behövdes. Värden Mattias och Erica bor på platsen och är vänliga, välkomnande och angelägna om att göra vistelsen trevlig. Jag tillbringade en kväll i samtal runt en brasa utomhus och fick besök av deras två vänliga hundar. Som hundmänniska var det toppen. Tiden i den nya bastun var underbar. Jag vill ha en sådan hemma! Jag planerar ett återbesök."
+        },
+        "en": {
+          "text": "I spent a week in this attractive cabin just south of the arctic circle.  A perfect place to enjoy the beauty and solitude of northern Sweden.  I picked this rental because of the country setting as well as it's relative closeness to the town of Lulea which offers many restaurant/pub/shopping opportunities. The drive from town takes about 45 minutes and with GPS is easy to find.  On my initial drive out I knew I was in a remote location when I passed a \"Moose Crossing\" sign and then within seconds encountered 3 walking across the road. The cabin is well equipped.  I did cook the majority of my meals there and had everything required.  The host Mattias and Erica live on site and are friendly, welcoming and eager to make the stay enjoyable.  I spent an evening in conversation around an outdoor fire and enjoyed a visit from their two friendly dogs. As a \"Dog\" person that was great.  Time in the new sauna was wonderful.  I want one of those here at home!   I am planning a return visit."
+        },
+        "de": {
+          "text": "Ich habe eine Woche in dieser ansprechenden Hütte knapp südlich des Polarkreises verbracht. Ein perfekter Ort, um die Schönheit und Abgeschiedenheit Nordschwedens zu genießen. Ich habe diese Unterkunft wegen der Lage auf dem Land und der relativen Nähe zur Stadt Lulea gewählt, die viele Möglichkeiten für Restaurant, Pub und Einkaufen bietet. Die Fahrt von der Stadt dauert etwa 45 Minuten und ist mit GPS leicht zu finden. Bei meiner ersten Fahrt hinaus wusste ich, dass ich an einem abgelegenen Ort war, als ich ein Schild „Elchwechsel“ passierte und dann innerhalb von Sekunden 3 Elche über die Straße laufen sah. Die Hütte ist gut ausgestattet. Ich habe dort die meisten meiner Mahlzeiten gekocht und hatte alles, was nötig war. Der Gastgeber Mattias und Erica wohnen vor Ort und sind freundlich, gastfreundlich und darauf bedacht, den Aufenthalt angenehm zu machen. Ich verbrachte einen Abend im Gespräch an einem Feuer im Freien und bekam Besuch von ihren beiden freundlichen Hunden. Als Hundemensch war das großartig. Die Zeit in der neuen Sauna war wunderbar. So eine will ich zu Hause haben! Ich plane einen weiteren Besuch."
+        },
+        "nl": {
+          "text": "Ik heb een week doorgebracht in deze aantrekkelijke cabin net ten zuiden van de poolcirkel. Een perfecte plek om te genieten van de schoonheid en de eenzaamheid van Noord-Zweden. Ik koos deze verhuur vanwege de ligging op het platteland en de betrekkelijke nabijheid van de stad Lulea, die veel mogelijkheden biedt voor restaurant, pub en winkelen. De rit vanuit de stad duurt ongeveer 45 minuten en is met GPS makkelijk te vinden. Tijdens mijn eerste rit ernaartoe wist ik dat ik op een afgelegen plek was toen ik een bord „elanden oversteken“ passeerde en binnen enkele seconden 3 elanden de weg over zag lopen. De cabin is goed uitgerust. Ik heb daar het grootste deel van mijn maaltijden gekookt en had alles wat nodig was. De gastheer Mattias en Erica wonen ter plaatse en zijn vriendelijk, gastvrij en erop gericht het verblijf aangenaam te maken. Ik bracht een avond door in gesprek rond een vuur buiten en kreeg bezoek van hun twee vriendelijke honden. Als hondenmens was dat geweldig. De tijd in de nieuwe sauna was heerlijk. Zo een wil ik thuis! Ik ben een volgend bezoek van plan."
+        }
+      }
     },
     {
       "id": "airbnb-nadine-2025-10",
@@ -183,7 +369,21 @@
       "text": "The accommodation at Mattias and Erica's is an absolute dream! We stayed here for two nights and absolutely enjoyed it. \nThe cabin is beautiful and cozy. There are three radiators (from mid-October we only needed one to keep everything cozy and warm) and a fireplace. \nThe bed is super comfortable and cuddly. \nErica was always very easy to reach and very friendly. In addition, we got to know the two dogs Dennis and Zigge and have become big Dennis fans :) \nThe accommodation is perfect for seeing the northern lights, as it is very remote and there is almost no light pollution! It was just fantastic and we would come back anytime!",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Boendet hos Mattias och Erica är en absolut dröm! Vi bodde här i två nätter och njöt verkligen. \nStugan är vacker och mysig. Det finns tre element (från mitten av oktober behövde vi bara ett för att hålla allt mysigt och varmt) och en eldstad. \nSängen är superbekväm och ombonad. \nErica var alltid mycket lätt att nå och mycket vänlig. Dessutom lärde vi känna de två hundarna Dennis och Zigge och har blivit stora Dennis-fans :) \nBoendet är perfekt för att se norrsken, eftersom det är mycket avlägset och det nästan inte finns någon ljusförorening! Det var helt fantastiskt och vi skulle komma tillbaka när som helst!"
+        },
+        "en": {
+          "text": "The accommodation at Mattias and Erica's is an absolute dream! We stayed here for two nights and absolutely enjoyed it. \nThe cabin is beautiful and cozy. There are three radiators (from mid-October we only needed one to keep everything cozy and warm) and a fireplace. \nThe bed is super comfortable and cuddly. \nErica was always very easy to reach and very friendly. In addition, we got to know the two dogs Dennis and Zigge and have become big Dennis fans :) \nThe accommodation is perfect for seeing the northern lights, as it is very remote and there is almost no light pollution! It was just fantastic and we would come back anytime!"
+        },
+        "de": {
+          "text": "Die Unterkunft bei Mattias und Erica ist ein absoluter Traum! Wir waren hier zwei Nächte und haben es sehr genossen. \nDie Hütte ist schön und gemütlich. Es gibt drei Heizkörper (ab Mitte Oktober brauchten wir nur einen, um alles gemütlich und warm zu halten) und einen Kamin. \nDas Bett ist superbequem und kuschelig. \nErica war immer sehr gut erreichbar und sehr freundlich. Außerdem haben wir die beiden Hunde Dennis und Zigge kennengelernt und sind große Dennis-Fans geworden :) \nDie Unterkunft ist perfekt, um Nordlichter zu sehen, da sie sehr abgelegen ist und es fast keine Lichtverschmutzung gibt! Es war einfach fantastisch und wir würden jederzeit wiederkommen!"
+        },
+        "nl": {
+          "text": "De accommodatie bij Mattias en Erica is een absolute droom! We hebben hier twee nachten gelogeerd en er enorm van genoten. \nDe cabin is mooi en knus. Er zijn drie radiatoren (vanaf half oktober hadden we er maar één nodig om alles knus en warm te houden) en een open haard. \nHet bed is supercomfortabel en knus. \nErica was altijd heel goed bereikbaar en heel vriendelijk. Daarnaast hebben we de twee honden Dennis en Zigge leren kennen en zijn we grote Dennis-fans geworden :) \nDe accommodatie is perfect om het noorderlicht te zien, omdat ze heel afgelegen ligt en er bijna geen lichtvervuiling is! Het was gewoon fantastisch en we zouden altijd terugkomen!"
+        }
+      }
     },
     {
       "id": "airbnb-lars-2025-11",
@@ -195,7 +395,21 @@
       "text": "Stayed 3 nights with a focus on nature photography. Was kindly received by Erica who also helped pull our car out of the snow. The accommodation is perfect with a fully-equipped kitchen, comfortable bed and fast internet. A home I'd love to return to",
       "language": "en",
       "translated": true,
-      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
+      "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews",
+      "translations": {
+        "sv": {
+          "text": "Bodde 3 nätter med fokus på naturfoto. Blev vänligt mottagen av Erica, som också hjälpte till att dra upp vår bil ur snön. Boendet är perfekt med ett fullt utrustat kök, bekväm säng och snabbt internet. Ett hem jag gärna skulle återvända till"
+        },
+        "en": {
+          "text": "Stayed 3 nights with a focus on nature photography. Was kindly received by Erica who also helped pull our car out of the snow. The accommodation is perfect with a fully-equipped kitchen, comfortable bed and fast internet. A home I'd love to return to"
+        },
+        "de": {
+          "text": "3 Nächte geblieben, mit dem Schwerpunkt Naturfotografie. Wurde freundlich von Erica empfangen, die auch half, unser Auto aus dem Schnee zu ziehen. Die Unterkunft ist perfekt, mit voll ausgestatteter Küche, bequemem Bett und schnellem Internet. Ein Zuhause, in das ich gern zurückkehren würde"
+        },
+        "nl": {
+          "text": "3 nachten gebleven met de nadruk op natuurfotografie. Werd vriendelijk ontvangen door Erica, die ook hielp onze auto uit de sneeuw te trekken. De accommodatie is perfect, met een volledig uitgeruste keuken, een comfortabel bed en snel internet. Een thuis waar ik graag naar zou terugkeren"
+        }
+      }
     },
     {
       "id": "booking-silke-2026-04-03",
@@ -207,7 +421,21 @@
       "ratingScale": 10,
       "text": "Wunderschönes, heimeliges Cottage mit allem, was man braucht in sagenhafter Natur\nEs ist ein wunderschönes Cottage an einem riesigen See mit ursprünglichem Waldstück dahinter. Man merkt sofort wieviel Herzblut in das Haus geseteckt wurde. All die Dekorationen und kleinen Aufmerksamkeiten, sowie die bewusste und konsequente Verwendung von lokalen Produkten (ich liebe den Geruch der Handseife) haben dazu beigetragen, sich auch in der Ferne Zuhause zu fühlen. Es war alles da, was man brauchen könnte. Und das ganz bewusst ausgestattet, nicht einfach alles, was man im richtigen Haus nicht mehr braucht ins Cottage gegeben ;-) Ich habe mich sehr wohlgefühlt und die abgelegene Lage ist toll. Ich würde das gerne nochmal im Sommer erleben.\nFür mich persönlich war es ein wirklich winziges Manko, dass ich das Auto nicht direkt an der Unterkunft abstellen konnte. Das hätte es für mich etwas vereinfacht. Der langgezogene Weg zum Cottage war durch den auftauenden Schnee aber auch wirklich matschig. Von daher eigentlich ein Pluspunkt für die Gastgeber, dass sie mich davor bewahren wollen mich festzufahren. ;-)",
       "language": "de",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Underbart, hemtrevligt cottage med allt man behöver i sagolik natur\nDet är ett underbart cottage vid en väldig sjö med en bit ursprunglig skog bakom. Man märker genast hur mycket hjärta som lagts i huset. Alla dekorationer och små omtänksamheter, liksom den medvetna och konsekventa användningen av lokala produkter (jag älskar doften av handtvålen), bidrog till att man kände sig hemma även långt borta. Allt fanns där som man kunde behöva. Och det helt medvetet utvalt, inte bara allt som man inte längre behöver i det riktiga huset instoppat i cottaget ;-) Jag kände mig mycket väl till mods och det avsides läget är toppen. Jag skulle gärna uppleva det igen på sommaren.\nFör mig personligen var det en riktigt liten nackdel att jag inte kunde ställa bilen direkt vid boendet. Det hade gjort det lite enklare för mig. Den långsträckta vägen till cottaget var genom den töande snön också verkligen lerig. Därför egentligen en pluspoäng för värdarna, att de vill bespara mig att köra fast. ;-)"
+        },
+        "en": {
+          "text": "A wonderful, homely cottage with everything you need in fabulous nature\nIt is a wonderful cottage on a huge lake with a patch of original forest behind it. You notice straight away how much heart has been put into the house. All the decorations and little thoughtful touches, as well as the deliberate and consistent use of local products (I love the smell of the hand soap), helped you feel at home even far away. Everything was there that you might need. And it was chosen quite deliberately, not simply everything you no longer need in the real house put into the cottage ;-) I felt very much at ease and the remote location is great. I would love to experience it again in summer.\nFor me personally it was a really tiny drawback that I could not park the car right at the accommodation. That would have made it a bit easier for me. The long path to the cottage was also really muddy because of the thawing snow. So actually a plus for the hosts, that they want to spare me getting stuck. ;-)"
+        },
+        "de": {
+          "text": "Wunderschönes, heimeliges Cottage mit allem, was man braucht in sagenhafter Natur\nEs ist ein wunderschönes Cottage an einem riesigen See mit ursprünglichem Waldstück dahinter. Man merkt sofort wieviel Herzblut in das Haus geseteckt wurde. All die Dekorationen und kleinen Aufmerksamkeiten, sowie die bewusste und konsequente Verwendung von lokalen Produkten (ich liebe den Geruch der Handseife) haben dazu beigetragen, sich auch in der Ferne Zuhause zu fühlen. Es war alles da, was man brauchen könnte. Und das ganz bewusst ausgestattet, nicht einfach alles, was man im richtigen Haus nicht mehr braucht ins Cottage gegeben ;-) Ich habe mich sehr wohlgefühlt und die abgelegene Lage ist toll. Ich würde das gerne nochmal im Sommer erleben.\nFür mich persönlich war es ein wirklich winziges Manko, dass ich das Auto nicht direkt an der Unterkunft abstellen konnte. Das hätte es für mich etwas vereinfacht. Der langgezogene Weg zum Cottage war durch den auftauenden Schnee aber auch wirklich matschig. Von daher eigentlich ein Pluspunkt für die Gastgeber, dass sie mich davor bewahren wollen mich festzufahren. ;-)"
+        },
+        "nl": {
+          "text": "Een prachtige, huiselijk cottage met alles wat je nodig hebt in een sprookjesachtige natuur\nHet is een prachtige cottage aan een enorm meer met een stuk oorspronkelijk bos erachter. Je merkt meteen hoeveel hart er in het huis is gestoken. Al de decoraties en kleine attenties, en het bewuste en consequente gebruik van lokale producten (ik hou van de geur van de handzeep), droegen eraan bij dat je je ook ver van huis thuis voelde. Alles was er wat je nodig zou kunnen hebben. En het is heel bewust ingericht, niet gewoon alles wat je in het echte huis niet meer nodig hebt in de cottage gestopt ;-) Ik heb me heel prettig gevoeld en de afgelegen ligging is geweldig. Ik zou het graag nog eens in de zomer meemaken.\nVoor mij persoonlijk was het een echt klein minpunt dat ik de auto niet direct bij de accommodatie kon zetten. Dat had het voor mij wat eenvoudiger gemaakt. Het lange pad naar de cottage was door de dooiende sneeuw ook echt modderig. Daarom eigenlijk een pluspunt voor de gastheren, dat ze me ervoor willen behoeden vast te komen zitten. ;-)"
+        }
+      }
     },
     {
       "id": "booking-chan-2026-02-06",
@@ -219,7 +447,21 @@
       "ratingScale": 10,
       "text": "The place was very aesthetic and comfortable. It was nice that the host lives nearby when we needed help with our car.\nNothing.",
       "language": "en",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Stället var mycket estetiskt och bekvämt. Det var bra att värden bor i närheten när vi behövde hjälp med bilen.\nIngenting."
+        },
+        "en": {
+          "text": "The place was very aesthetic and comfortable. It was nice that the host lives nearby when we needed help with our car.\nNothing."
+        },
+        "de": {
+          "text": "Der Ort war sehr ästhetisch und komfortabel. Es war schön, dass der Gastgeber in der Nähe wohnt, als wir Hilfe mit unserem Auto brauchten.\nNichts."
+        },
+        "nl": {
+          "text": "De plek was heel esthetisch en comfortabel. Het was fijn dat de gastheer in de buurt woont toen we hulp nodig hadden met onze auto.\nNiets."
+        }
+      }
     },
     {
       "id": "booking-lisa-2026-01-03",
@@ -233,7 +475,25 @@
       "language": "en",
       "truncated": true,
       "hostReply": "Thank you so much for your kind words, you are very welcome to come back anytime!",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Den här platsen kommer för alltid att finnas i våra hjärtan. Värdarna är superbra (de skickade till och med ett meddelande för att meddela oss att nej…\nAllt var perfekt, mysigt och romantiskt. Eldstaden är det extra som du inte visste att du behövde men som verkligen får dig att känna dig hemma.",
+          "hostReply": "Tack så mycket för dina vänliga ord, du är mycket välkommen tillbaka när som helst!"
+        },
+        "en": {
+          "text": "This place will be forever in our hearts. The hosts are super nice (they even sent us a message to notify us that the no…\nEverything was perfect, cozy and romantic. The fireplace is the extra that you didn’t know you needed but really makes you feel at home.",
+          "hostReply": "Thank you so much for your kind words, you are very welcome to come back anytime!"
+        },
+        "de": {
+          "text": "Dieser Ort wird für immer in unseren Herzen bleiben. Die Gastgeber sind supernett (sie haben uns sogar eine Nachricht geschickt, um uns mitzuteilen, dass nein…\nAlles war perfekt, gemütlich und romantisch. Der Kamin ist das Extra, von dem du nicht wusstest, dass du es brauchst, das dich aber wirklich zu Hause fühlen lässt.",
+          "hostReply": "Vielen Dank für deine freundlichen Worte, du bist jederzeit herzlich willkommen zurückzukommen!"
+        },
+        "nl": {
+          "text": "Deze plek zal voor altijd in ons hart blijven. De gastheren zijn super aardig (ze stuurden ons zelfs een bericht om ons te laten weten dat nee…\nAlles was perfect, knus en romantisch. De open haard is het extraatje waarvan je niet wist dat je het nodig had, maar dat je echt het gevoel geeft thuis te zijn.",
+          "hostReply": "Heel erg bedankt voor je vriendelijke woorden, je bent altijd van harte welkom om terug te komen!"
+        }
+      }
     },
     {
       "id": "booking-sebastian-2025-12-18",
@@ -245,10 +505,31 @@
       "ratingScale": 10,
       "text": "Ein Traum im Winter.\nDie Traumhafte Lage, schön abseits von all dem Trubel! Wenn man wie ich mal eine Woche abschalten möchte.\nDas Haus ist super gut ausgestattet und bietet alles was man so braucht für 2 Personen! Mir hat es an gar nichts gefehlt!\nErica und Mattias kümmern sich super um alles, ich hatte keine Probleme, es war immer Schnee geräumt, ich hatte genug Holz zum Feuer machen!\nLeider hatte ich kein glück mit den Nordlichtern, immer hat irgendwas leider nicht gepasst vom Wetter her......\nDie Hütte ist zu dem auch noch total klasse eingerichtet, einfach eine 10 von 10 mehr kann ich nicht sagen!!\n\nTack båda två för er gästfrihet!! Det var ett nöje att träffa dig!! Tack för att du bjöd mig till bastun!! Det var en upplevelse för mig👌\nJag längtar redan till sommarlovet!!\n\nMed vänliga hälsningar,\nDen tyska ensamma vikingen😉👍\nGab es nichts!!!!",
       "language": "de",
-      "languages": ["de", "sv"],
+      "languages": [
+        "de",
+        "sv"
+      ],
       "hostReply": "Thank you for your kind words about our accommodation. We…",
       "hostReplyTruncated": true,
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "En dröm på vintern.\nDet drömlika läget, fint avsides från allt stoj! Om man som jag vill koppla av en vecka.\nHuset är superbra utrustat och har allt man behöver för 2 personer! Jag saknade ingenting alls!\nErica och Mattias tar superhand om allt, jag hade inga problem, snön var alltid röjd, jag hade tillräckligt med ved för att göra upp eld!\nTyvärr hade jag ingen tur med norrskenet, vädret passade tyvärr aldrig......\nStugan är dessutom helt klassigt inredd, helt enkelt en 10 av 10, mer kan jag inte säga!!\n\nTack båda två för er gästfrihet!! Det var ett nöje att träffa dig!! Tack för att du bjöd mig till bastun!! Det var en upplevelse för mig👌\nJag längtar redan till sommarlovet!!\n\nMed vänliga hälsningar,\nDen tyska ensamma vikingen😉👍\nDet fanns ingenting!!!!",
+          "hostReply": "Tack för dina vänliga ord om vårt boende. Vi…"
+        },
+        "en": {
+          "text": "A dream in winter.\nThe dreamlike location, nicely away from all the hustle and bustle! If, like me, you want to switch off for a week.\nThe house is very well equipped and has everything you need for 2 people! I didn't lack anything at all!\nErica and Mattias take great care of everything, I had no problems, the snow was always cleared, I had enough wood to make a fire!\nUnfortunately I had no luck with the northern lights, the weather unfortunately never quite worked out......\nThe cabin is also furnished really well, simply a 10 out of 10, I can't say more!!\n\nThank you both for your hospitality!! It was a pleasure to meet you!! Thank you for inviting me to the sauna!! It was an experience for me👌\nI am already looking forward to the summer holidays!!\n\nKind regards,\nThe German lone viking😉👍\nThere was nothing!!!!",
+          "hostReply": "Thank you for your kind words about our accommodation. We…"
+        },
+        "de": {
+          "text": "Ein Traum im Winter.\nDie traumhafte Lage, schön abseits von all dem Trubel! Wenn man wie ich mal eine Woche abschalten möchte.\nDas Haus ist super gut ausgestattet und bietet alles, was man so braucht für 2 Personen! Mir hat es an gar nichts gefehlt!\nErica und Mattias kümmern sich super um alles, ich hatte keine Probleme, es war immer Schnee geräumt, ich hatte genug Holz zum Feuer machen!\nLeider hatte ich kein Glück mit den Nordlichtern, immer hat irgendwas leider nicht gepasst vom Wetter her......\nDie Hütte ist zudem auch noch total klasse eingerichtet, einfach eine 10 von 10, mehr kann ich nicht sagen!!\n\nDanke euch beiden für eure Gastfreundschaft!! Es war mir eine Freude, dich zu treffen!! Danke, dass du mich in die Sauna eingeladen hast!! Das war ein Erlebnis für mich👌\nIch freue mich schon auf die Sommerferien!!\n\nMit freundlichen Grüßen,\nDer deutsche einsame Wikinger😉👍\nGab es nichts!!!!",
+          "hostReply": "Danke für deine netten Worte über unsere Unterkunft. Wir…"
+        },
+        "nl": {
+          "text": "Een droom in de winter.\nDe droomachtige ligging, mooi afgezonderd van alle drukte! Als je net als ik een week wilt ontspannen.\nHet huis is super goed uitgerust en biedt alles wat je nodig hebt voor 2 personen! Ik heb echt niets gemist!\nErica en Mattias zorgen super voor alles, ik had geen problemen, de sneeuw was altijd geruimd, ik had genoeg hout om vuur te maken!\nHelaas had ik geen geluk met het noorderlicht, het weer werkte helaas nooit mee......\nDe hut is bovendien ook nog heel klasse ingericht, gewoon een 10 van de 10, meer kan ik niet zeggen!!\n\nDank jullie allebei voor jullie gastvrijheid!! Het was een genoegen je te ontmoeten!! Dank je dat je me uitnodigde in de sauna!! Het was een belevenis voor mij👌\nIk verlang nu al naar de zomervakantie!!\n\nMet vriendelijke groet,\nDe Duitse eenzame viking😉👍\nEr was niets!!!!",
+          "hostReply": "Bedankt voor je vriendelijke woorden over onze accommodatie. We…"
+        }
+      }
     },
     {
       "id": "booking-panagiotis-2025-12-05",
@@ -260,7 +541,21 @@
       "ratingScale": 10,
       "text": "An amazing location with a magical view of the lake, really friendly hosts and a super cozy sweet cabin.",
       "language": "en",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Ett fantastiskt läge med en magisk utsikt över sjön, riktigt vänliga värdar och en supermysig liten stuga."
+        },
+        "en": {
+          "text": "An amazing location with a magical view of the lake, really friendly hosts and a super cozy sweet cabin."
+        },
+        "de": {
+          "text": "Eine tolle Lage mit einem magischen Blick auf den See, wirklich freundliche Gastgeber und eine super gemütliche, hübsche Hütte."
+        },
+        "nl": {
+          "text": "Een geweldige ligging met een magisch uitzicht op het meer, echt vriendelijke gastheren en een super knusse, leuke cabin."
+        }
+      }
     },
     {
       "id": "booking-jaroslav-2025-09-23",
@@ -272,7 +567,21 @@
       "ratingScale": 10,
       "text": "Naše nejlepší ubytování ve Švédsku!\nNaše nejlepší ubytování ve Švédsku!",
       "language": "cs",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Vårt bästa boende i Sverige!\nVårt bästa boende i Sverige!"
+        },
+        "en": {
+          "text": "Our best accommodation in Sweden!\nOur best accommodation in Sweden!"
+        },
+        "de": {
+          "text": "Unsere beste Unterkunft in Schweden!\nUnsere beste Unterkunft in Schweden!"
+        },
+        "nl": {
+          "text": "Onze beste accommodatie in Zweden!\nOnze beste accommodatie in Zweden!"
+        }
+      }
     },
     {
       "id": "booking-mike-2025-06-26",
@@ -284,7 +593,21 @@
       "ratingScale": 10,
       "text": "A great place to relax away from civilization\nBeautiful place in the middle of nowhere, peace and quiet. Nice and helpful owners. Wonderful little house with good equipment. For 2 people, the perfect place for a comfortable rest away from civilization.",
       "language": "en",
-      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews"
+      "url": "https://www.booking.com/hotel/se/aviken-cabin.html#tab-reviews",
+      "translations": {
+        "sv": {
+          "text": "Ett fantastiskt ställe att koppla av på, bort från civilisationen\nVackert ställe mitt i ingenstans, lugn och ro. Trevliga och hjälpsamma ägare. Underbart litet hus med bra utrustning. För 2 personer den perfekta platsen för en bekväm vila bort från civilisationen."
+        },
+        "en": {
+          "text": "A great place to relax away from civilization\nBeautiful place in the middle of nowhere, peace and quiet. Nice and helpful owners. Wonderful little house with good equipment. For 2 people, the perfect place for a comfortable rest away from civilization."
+        },
+        "de": {
+          "text": "Ein toller Ort, um abseits der Zivilisation zu entspannen\nSchöner Ort mitten im Nirgendwo, Ruhe und Frieden. Nette und hilfsbereite Eigentümer. Wunderbares kleines Haus mit guter Ausstattung. Für 2 Personen der perfekte Ort für eine bequeme Erholung abseits der Zivilisation."
+        },
+        "nl": {
+          "text": "Een geweldige plek om te ontspannen, weg van de bewoonde wereld\nMooie plek midden in nowhere, rust en stilte. Aardige en behulpzame eigenaren. Prachtig klein huis met goede uitrusting. Voor 2 personen de perfecte plek voor een comfortabele rust weg van de bewoonde wereld."
+        }
+      }
     },
     {
       "id": "google-cee-cee-2026-09",
@@ -296,7 +619,21 @@
       "ratingScale": 5,
       "text": "Place is lovely if compact. Has everything and once you get used to the surprise of the last gravelly 4km then its special. Have not met the dogs yet, so looking forward to that",
       "language": "en",
-      "url": "https://www.google.com/maps/place/%C3%85viken+Cabin/data=!4m7!3m6!1s0x45d5edaa87f6f95f:0x990a662a374d39e7!8m2!3d65.9914777!4d22.1496416!16s%2Fg%2F11zb79nlfy"
+      "url": "https://www.google.com/maps/place/%C3%85viken+Cabin/data=!4m7!3m6!1s0x45d5edaa87f6f95f:0x990a662a374d39e7!8m2!3d65.9914777!4d22.1496416!16s%2Fg%2F11zb79nlfy",
+      "translations": {
+        "sv": {
+          "text": "Stället är fint om än kompakt. Det har allt, och när man har vant sig vid överraskningen med de sista grusiga 4 km är det speciellt. Har inte träffat hundarna ännu, så det ser jag fram emot"
+        },
+        "en": {
+          "text": "Place is lovely if compact. Has everything and once you get used to the surprise of the last gravelly 4km then its special. Have not met the dogs yet, so looking forward to that"
+        },
+        "de": {
+          "text": "Der Ort ist schön, wenn auch kompakt. Er hat alles, und wenn man sich an die Überraschung der letzten schotterigen 4 km gewöhnt hat, ist er etwas Besonderes. Die Hunde habe ich noch nicht getroffen, darauf freue ich mich"
+        },
+        "nl": {
+          "text": "De plek is mooi, al is hij compact. Er is alles, en als je eenmaal gewend bent aan de verrassing van de laatste grindachtige 4 km, is hij bijzonder. Ik heb de honden nog niet ontmoet, daar kijk ik naar uit"
+        }
+      }
     }
   ]
 }

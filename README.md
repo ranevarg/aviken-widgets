@@ -9,7 +9,7 @@ Det finns två widgetar:
 
 Båda kan bäddas in med en script-rad som ritar i en `div`, eller med en iframe om sidbyggaren bara tillåter det. Gränssnittet finns på svenska, engelska, tyska och nederländska (`sv`, `en`, `de`, `nl`). Typsnittet ärvs från sidan när du använder script. Det finns ljust läge, mörkt läge och en accentfärg.
 
-Demonstrationen ligger i `index.html`. Så här ser den ut lokalt, med gästernas omdömen och ett tomt Instagram-flöde (flödet fylls först när Meta-hemligheterna finns):
+Demonstrationen ligger i `index.html`. Så här ser den ut på svenska: tyska omdömen visas översatta, med knappen ”Visa original”. Instagram-flödet under omdömena är tomt tills Meta-hemligheterna finns.
 
 ![Demonstrationssida med omdömen på svenska och tomt Instagram-flöde](docs/demo.png)
 
@@ -99,7 +99,7 @@ Gör en inbäddning per språkversion av sidan och sätt `lang` till `en`, `sv`,
 | `max` / `data-max` | ett tal | Hur många kort som visas |
 | `font` / `data-font` | till exempel `Georgia, serif` | Valfritt. Script ärver redan sidan |
 
-Omdömets egen text översätts inte av widgeten. Den visas på det språk gästen skrev. Datum och knappar följer `lang`.
+Omdömet visas på sidans språk (`sv`, `en`, `de`, `nl`). Är texten redan på det språket visas originalet. Annars visas översättningen, med en rad som ”Översatt från tyska” och knappen ”Visa original”. Texter som Airbnb redan hade översatt till engelska märks ”Översatt (via Airbnbs engelska översättning)”. Datum och knappar följer samma språk.
 
 ## Lägga till omdömen
 
@@ -130,8 +130,11 @@ Nya omdömen lägger du in som ett objekt i `reviews`. Kopiera texten ordagrant.
 - `date` är `ÅÅÅÅ-MM-DD` när dagen är känd, och `ÅÅÅÅ-MM` när bara månaden är känd. `"approximate": true` används när datumet är uppskattat, som Googles ”3 months ago” räknat från den 8 december 2026 till `2026-09`.
 - `ratingScale` är `5` för Google och Airbnb, och `10` för Booking.com. Widgeten ritar stjärnor på en femgradig skala (Booking-betyget delat med två) men visar alltid den ursprungliga skalan, till exempel `9,0 / 10`.
 - `language` är språkkoden för texten, till exempel `de`, `en` eller `cs`. En text på två språk kan ha `"languages": ["de", "sv"]`.
-- `"translated": true` betyder att texten är Airbnbs engelska översättning. Widgeten skriver då ”Översatt av Airbnb” på det språk sidan visas på.
+- `"translated": true` betyder att den sparade texten är Airbnbs engelska översättning, inte gästens original. Översätt därifrån till de andra språken.
+- `translations` har `sv`, `en`, `de` och `nl`. Varje språk har `text` och, om det finns ett värdsvar, `hostReply`. Originalet i `text` och `language` rörs inte. Avklippta meningar behåller `…` i varje språk.
 - `url` måste börja med `https://`. Den blir en länk ”Visa på Airbnb”, inte en knapp för att skriva ett omdöme.
+
+Saknas ett språk kan du fylla i det själv, eller köra `node scripts/translate-reviews.mjs` när miljövariabeln `DEEPL_API_KEY` finns. Utan nyckeln avslutas skriptet utan att ändra filen. Nyckeln läggs som Actions-hemlighet med samma namn, aldrig i repot. Under Actions kan du sedan starta **Translate reviews** för hand. Jobbet skriver bara in språk som saknas och skriver inte över översättningar som redan finns. Det är valfritt. Omdömena som ligger i filen nu är redan översatta.
 
 `aggregates` är plattformarnas egna betyg och antal, inte ett medel av texterna i filen. Airbnb har 24 omdömen på sajten och 15 av dem ligger i filen. Rubriken blir till exempel `4,96 ★ på Airbnb (24) · 9,8/10 på Booking.com (9) · 4,0 ★ på Google (1)`. Widgeten räknar inte ihop de tre till ett gemensamt betyg.
 
@@ -248,6 +251,7 @@ I repot på GitHub: **Settings → Secrets and variables → Actions → New rep
 | `META_APP_ID` | nej | Så att jobbet kan varna innan token går ut |
 | `META_APP_SECRET` | nej | Samma varning. Kraftfull, bara som hemlighet |
 | `IG_GRAPH_VERSION` | nej | Till exempel `v25.0`. Tomt betyder `v25.0` |
+| `DEEPL_API_KEY` | nej | Bara om du senare vill fylla i saknade översättningar |
 
 Skriv aldrig värdena i en fil, i README eller i en commit. GitHub maskerar hemligheter i loggarna, men jobben skriver inte ut dem ändå. Workflow-filerna läser bara `${{ secrets.… }}`.
 
