@@ -96,6 +96,25 @@
   border-color: #5c4d32;
 }
 
+.aviken-reviews .aviken-agg {
+  margin: 0 0 14px;
+  font-weight: 650;
+}
+
+.aviken-reviews a.aviken-badge {
+  text-decoration: none;
+}
+
+.aviken-reviews .aviken-reply {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.aviken-reviews .aviken-reply[hidden] {
+  display: none;
+}
+
 .aviken-reviews .aviken-scores {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));

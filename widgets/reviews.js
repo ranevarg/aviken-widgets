@@ -18,7 +18,14 @@
       empty: "No reviews yet.",
       noMatch: "No reviews from this source.",
       averageShown: "Average of the reviews shown here",
-      listedRating: "Rating saved in the data file",
+      listedRating: "Overall rating",
+      on: "on",
+      aboutDate: "about {date}",
+      hostReply: "Response from the host",
+      hideHostReply: "Hide response",
+      translatedByAirbnb: "Translated by Airbnb",
+      platformOne: "1 review",
+      platformMany: "{n} reviews",
       officialGoogle: "Rating on Google",
       outOf: "of",
       googleOrder: "Google returns at most five reviews, chosen by relevance. Below, reviews are sorted by date, newest first.",
@@ -58,7 +65,14 @@
       empty: "Inga omdömen ännu.",
       noMatch: "Inga omdömen från den här källan.",
       averageShown: "Medel av omdömena som visas här",
-      listedRating: "Betyg angivet i datafilen",
+      listedRating: "Samlat betyg",
+      on: "på",
+      aboutDate: "cirka {date}",
+      hostReply: "Svar från värden",
+      hideHostReply: "Dölj svar",
+      translatedByAirbnb: "Översatt av Airbnb",
+      platformOne: "1 omdöme",
+      platformMany: "{n} omdömen",
       officialGoogle: "Betyg på Google",
       outOf: "av",
       googleOrder: "Google skickar högst fem omdömen, valda efter relevans. Här nedanför sorteras omdömena efter datum, nyast först.",
@@ -98,7 +112,14 @@
       empty: "Noch keine Bewertungen.",
       noMatch: "Keine Bewertungen von dieser Quelle.",
       averageShown: "Durchschnitt der hier gezeigten Bewertungen",
-      listedRating: "Bewertung aus der Datendatei",
+      listedRating: "Gesamtbewertung",
+      on: "auf",
+      aboutDate: "etwa {date}",
+      hostReply: "Antwort der Gastgeber",
+      hideHostReply: "Antwort ausblenden",
+      translatedByAirbnb: "Von Airbnb übersetzt",
+      platformOne: "1 Bewertung",
+      platformMany: "{n} Bewertungen",
       officialGoogle: "Bewertung bei Google",
       outOf: "von",
       googleOrder: "Google liefert höchstens fünf Bewertungen, ausgewählt nach Relevanz. Unten sind sie nach Datum sortiert, neueste zuerst.",
@@ -138,7 +159,14 @@
       empty: "Nog geen beoordelingen.",
       noMatch: "Geen beoordelingen van deze bron.",
       averageShown: "Gemiddelde van de beoordelingen die hier staan",
-      listedRating: "Beoordeling uit het databestand",
+      listedRating: "Totaalscore",
+      on: "op",
+      aboutDate: "ongeveer {date}",
+      hostReply: "Antwoord van de host",
+      hideHostReply: "Verberg antwoord",
+      translatedByAirbnb: "Vertaald door Airbnb",
+      platformOne: "1 beoordeling",
+      platformMany: "{n} beoordelingen",
       officialGoogle: "Beoordeling op Google",
       outOf: "van",
       googleOrder: "Google stuurt hoogstens vijf beoordelingen, gekozen op relevantie. Hieronder staan ze op datum, nieuwste eerst.",
@@ -177,6 +205,9 @@
       },
       googleCount(n) {
         return n === 1 ? pack.googleOne : pack.googleMany.replace("{n}", formatCount(n));
+      },
+      platformCount(n) {
+        return n === 1 ? pack.platformOne : pack.platformMany.replace("{n}", formatCount(n));
       },
       fill(template, values) {
         return template.replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
@@ -247,8 +278,13 @@
     const data = node.dataset;
     const theme = ["light", "dark", "auto"].includes(data.theme) ? data.theme : "light";
     const layout = data.layout === "grid" ? "grid" : "carousel";
+    const sources = String(data.sources || "")
+      .split(/[\s,]+/)
+      .map((item) => item.trim().toLowerCase())
+      .filter((item) => SOURCES.includes(item));
     const source = SOURCES.includes(data.source) ? data.source : "";
     const max = Number(data.max);
+    const minRating = Number(data.minRating);
     return {
       lang: normalizeLang(data.lang),
       theme,
@@ -256,7 +292,9 @@
       accent: safeColor(data.accent),
       layout,
       filter: !/^(0|false|off|no)$/i.test(data.filter || ""),
-      source,
+      source: sources.length && !sources.includes(source) ? "" : source,
+      sources: sources.length ? sources : null,
+      minRating: Number.isFinite(minRating) && minRating > 0 ? minRating : 0,
       max: Number.isFinite(max) && max > 0 ? Math.floor(max) : 0,
       font: safeFont(data.font),
       base: extra.base,
@@ -320,9 +358,16 @@
   }
 
   function stamp(review) {
-    const raw = review.publishTime || (review.date ? `${String(review.date).slice(0, 10)}T12:00:00Z` : "");
-    const time = Date.parse(raw);
-    return Number.isNaN(time) ? 0 : time;
+    if (review.publishTime) {
+      const published = Date.parse(review.publishTime);
+      if (!Number.isNaN(published)) return published;
+    }
+    const value = String(review.date || "");
+    const day = /^(\d{4})-(\d{2})-(\d{2})/.exec(value);
+    if (day) return Date.UTC(Number(day[1]), Number(day[2]) - 1, Number(day[3]), 12);
+    const month = /^(\d{4})-(\d{2})$/.exec(value);
+    if (month) return Date.UTC(Number(month[1]), Number(month[2]) - 1, review.approximate ? 1 : 15, 12);
+    return 0;
   }
 
   function combine(curated, places) {
@@ -339,15 +384,42 @@
     return typeof places.rating === "number" || (Array.isArray(places.reviews) && places.reviews.length > 0);
   }
 
+  function ratingDigits(value) {
+    const hundredths = Math.round(Math.abs(Number(value)) * 100);
+    return hundredths % 10 === 0 ? 1 : 2;
+  }
+
   function formatRating(value, lang) {
-    return new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(value);
+    const digits = ratingDigits(value);
+    return new Intl.NumberFormat(lang, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value);
   }
 
   function formatDate(value, lang) {
+    const monthOnly = /^(\d{4})-(\d{2})$/.exec(String(value || ""));
+    if (monthOnly) {
+      const date = new Date(Number(monthOnly[1]), Number(monthOnly[2]) - 1, 1);
+      return new Intl.DateTimeFormat(lang, { year: "numeric", month: "long" }).format(date);
+    }
     const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(value || ""));
     if (!match) return "";
     const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
     return new Intl.DateTimeFormat(lang, { year: "numeric", month: "short", day: "numeric" }).format(date);
+  }
+
+  function formatReviewDate(review, lang, t) {
+    const formatted = formatDate(review.date || review.publishTime, lang);
+    if (review.approximate && formatted) return t.fill(t.aboutDate, { date: formatted });
+    return formatted;
+  }
+
+  function normalizedStars(review) {
+    const scale = Number(review.ratingScale) || (review.source === "booking" ? 10 : 5);
+    if (typeof review.rating !== "number" || !scale) return null;
+    return (review.rating / scale) * 5;
+  }
+
+  function sourceAllowed(source, options) {
+    return !options.sources || options.sources.includes(source);
   }
 
   function languageName(code, lang) {
@@ -402,7 +474,7 @@
       rating = aggregate.rating;
       scale = Number(aggregate.scale) || (source === "booking" ? 10 : 5);
       caption = t.listedRating;
-      countText = typeof aggregate.count === "number" ? t.shownCount(aggregate.count) : "";
+      countText = typeof aggregate.count === "number" ? t.platformCount(aggregate.count) : "";
       url = httpsUrl(aggregate.url);
     } else if (rated.length) {
       scale = Number(rated[0].ratingScale) || (source === "booking" ? 10 : 5);
@@ -424,13 +496,36 @@
     return wrap;
   }
 
-  function badge(source, t) {
-    return h("span", { class: `aviken-badge aviken-badge-${source}`, text: sourceName(source, t) });
+  function badge(source, t, href) {
+    const props = { class: `aviken-badge aviken-badge-${source}`, text: sourceName(source, t) };
+    if (!href) return h("span", props);
+    return h("a", { ...props, href, target: "_blank", rel: "noopener noreferrer" });
+  }
+
+  function listingUrl(source, state) {
+    return httpsUrl(state.data?.curated?.aggregates?.[source]?.url);
+  }
+
+  function aggregateHeader(aggregates, places, options, t, lang) {
+    const parts = [];
+    ["airbnb", "booking", "google"].forEach((source) => {
+      if (!sourceAllowed(source, options)) return;
+      const fromApi = source === "google" && typeof places?.rating === "number";
+      const aggregate = aggregates?.[source] || {};
+      const rating = fromApi ? places.rating : aggregate.rating;
+      const scale = fromApi ? 5 : Number(aggregate.scale) || (source === "booking" ? 10 : 5);
+      const count = fromApi && typeof places.userRatingCount === "number" ? places.userRatingCount : aggregate.count;
+      if (typeof rating !== "number" || typeof count !== "number") return;
+      const shown = formatRating(rating, lang);
+      const score = scale === 10 ? `${shown}/${scale}` : `${shown} ★`;
+      parts.push(`${score} ${t.on} ${sourceName(source, t)} (${new Intl.NumberFormat(lang).format(count)})`);
+    });
+    return parts.join(" · ");
   }
 
   function scoreCard(source, summary, t, lang) {
     const card = h("div", { class: "aviken-score" });
-    card.append(badge(source, t));
+    card.append(badge(source, t, summary && summary.url));
     if (!summary) {
       card.append(h("p", { class: "aviken-muted", text: t.empty }));
       return card;
@@ -491,7 +586,7 @@
     const scale = Number(review.ratingScale) || (review.source === "booking" ? 10 : 5);
     const card = h("article", { class: "aviken-card", "data-source": review.source, "data-id": review.id || "" });
     const top = h("div", { class: "aviken-card-top" });
-    top.append(badge(review.source, t));
+    top.append(badge(review.source, t, listingUrl(review.source, state) || httpsUrl(review.url)));
     if (review.example) top.append(h("span", { class: "aviken-pill", text: t.exampleBadge }));
     card.append(top);
     if (typeof review.rating === "number") {
@@ -502,7 +597,7 @@
       card.append(ratingLine);
     }
     card.append(authorNode(review));
-    const metaBits = [formatDate(review.date || review.publishTime, options.lang), regionName(review.country, options.lang)];
+    const metaBits = [formatReviewDate(review, options.lang, t), regionName(review.country, options.lang)];
     const relative = review.origin === "places-api" ? review.translations?.[options.lang]?.relativeTime : "";
     if (relative) metaBits.push(relative);
     const meta = metaBits.filter(Boolean).join(" · ");
@@ -514,10 +609,18 @@
       card.append(h("button", { type: "button", class: "aviken-textbtn", "data-action": "more", text: t.readMore }));
     }
     const originalLanguage = review.origin === "places-api" ? review.originalLanguage : review.language;
+    const languageCodes = Array.isArray(review.languages) && review.languages.length
+      ? review.languages
+      : (originalLanguage ? [originalLanguage] : []);
     const translation = review.translations?.[options.lang]?.text || "";
     const canTranslate = review.origin === "places-api" && translation && originalLanguage && translation.trim() !== String(review.originalText || "").trim();
-    if (body.mode === "translation" && originalLanguage) {
+    if (review.translated && review.source === "airbnb") {
+      card.append(h("p", { class: "aviken-muted", text: t.translatedByAirbnb }));
+    } else if (body.mode === "translation" && originalLanguage) {
       card.append(h("p", { class: "aviken-muted", text: t.fill(t.translatedFrom, { lang: languageName(originalLanguage, options.lang) }) }));
+    } else if (languageCodes.length > 1) {
+      const names = languageCodes.map((code) => languageName(code, options.lang)).filter(Boolean).join(" · ");
+      if (names) card.append(h("p", { class: "aviken-muted", text: t.fill(t.originalLanguage, { lang: names }) }));
     } else if (originalLanguage && String(originalLanguage).slice(0, 2).toLowerCase() !== options.lang) {
       card.append(h("p", { class: "aviken-muted", text: t.fill(t.originalLanguage, { lang: languageName(originalLanguage, options.lang) }) }));
     }
@@ -546,6 +649,12 @@
     const report = httpsUrl(review.flagContentUri);
     if (report) links.append(h("a", { href: report, target: "_blank", rel: "noopener noreferrer", text: t.report }));
     if (links.childNodes.length) card.append(links);
+    if (review.hostReply) {
+      card.append(h("button", { type: "button", class: "aviken-textbtn", "data-action": "reply", text: t.hostReply }));
+      card.append(h("div", { class: "aviken-reply", hidden: "hidden" }, [
+        h("p", { class: "aviken-text", text: review.hostReply }),
+      ]));
+    }
     return card;
   }
 
@@ -579,9 +688,10 @@
     const heading = h("h2", { id: headingId, text: t.heading });
     const pieces = [heading];
     if (reviews.some((review) => review.example)) pieces.push(h("p", { class: "aviken-banner", text: t.exampleBanner }));
-
     const places = hasPlaces(state.data.places) ? state.data.places : null;
-    const showGoogleBox = places && (state.filter === "all" || state.filter === "google");
+    const summaryLine = aggregateHeader(state.data.curated?.aggregates, places, options, t, options.lang);
+    if (summaryLine) pieces.push(h("p", { class: "aviken-agg", text: summaryLine }));
+    const showGoogleBox = places && sourceAllowed("google", options) && (state.filter === "all" || state.filter === "google");
     if (showGoogleBox) {
       const box = h("section", { class: "aviken-google", "aria-label": t.fromGoogle });
       const logoName = options.themeResolved === "dark"
@@ -604,7 +714,8 @@
       pieces.push(box);
     }
 
-    const scoreSources = SOURCES.filter((source) => {
+    const scoreSources = ["airbnb", "booking", "google"].filter((source) => {
+      if (!sourceAllowed(source, options)) return false;
       if (state.filter !== "all" && state.filter !== source) return false;
       if (source === "google" && showGoogleBox) return false;
       return true;
@@ -619,7 +730,8 @@
 
     if (options.filter) {
       const bar = h("div", { class: "aviken-filters", role: "group", "aria-label": t.filters });
-      [["all", t.all], ...SOURCES.map((source) => [source, sourceName(source, t)])].forEach(([value, label]) => {
+      const choices = [["all", t.all], ...["airbnb", "booking", "google"].filter((source) => sourceAllowed(source, options)).map((source) => [source, sourceName(source, t)])];
+      choices.forEach(([value, label]) => {
         bar.append(h("button", {
           type: "button",
           class: "aviken-chip",
@@ -632,7 +744,13 @@
       pieces.push(bar);
     }
 
-    const visible = reviews.filter((review) => state.filter === "all" || review.source === state.filter);
+    const visible = reviews.filter((review) => {
+      if (!sourceAllowed(review.source, options)) return false;
+      if (state.filter !== "all" && review.source !== state.filter) return false;
+      if (!options.minRating) return true;
+      const stars = normalizedStars(review);
+      return stars == null || stars + 1e-9 >= options.minRating;
+    });
     const limited = options.max ? visible.slice(0, options.max) : visible;
     if (!limited.length) {
       pieces.push(h("p", { class: "aviken-muted", text: reviews.length ? t.noMatch : t.empty }));
@@ -686,6 +804,16 @@
       const clamped = text.getAttribute("data-clamped") === "1";
       text.setAttribute("data-clamped", clamped ? "0" : "1");
       button.textContent = clamped ? messages(state.options.lang).showLess : messages(state.options.lang).readMore;
+      if (state.options.iframe && root._avikenSendHeight) root._avikenSendHeight();
+      return;
+    }
+    if (action === "reply") {
+      const reply = button.parentElement.querySelector(".aviken-reply");
+      if (!reply) return;
+      const opening = reply.hasAttribute("hidden");
+      if (opening) reply.removeAttribute("hidden");
+      else reply.setAttribute("hidden", "");
+      button.textContent = opening ? messages(state.options.lang).hideHostReply : messages(state.options.lang).hostReply;
       if (state.options.iframe && root._avikenSendHeight) root._avikenSendHeight();
       return;
     }
@@ -763,8 +891,9 @@
   }
 
   function copyAttrs(script, node, override) {
-    ["lang", "theme", "accent", "layout", "filter", "max", "source", "font"].forEach((key) => {
-      const value = script.dataset[key];
+    ["lang", "theme", "accent", "layout", "filter", "max", "source", "font", "sources", "min-rating"].forEach((key) => {
+      const datasetKey = key.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
+      const value = script.dataset[datasetKey];
       if (!value) return;
       if (override || !node.hasAttribute(`data-${key}`)) node.setAttribute(`data-${key}`, value);
     });
@@ -791,7 +920,7 @@
 
   function readQuery(node) {
     const params = new URLSearchParams(location.search);
-    ["lang", "theme", "accent", "layout", "filter", "max", "source", "font"].forEach((key) => {
+    ["lang", "theme", "accent", "layout", "filter", "max", "source", "font", "sources", "min-rating"].forEach((key) => {
       const value = params.get(key);
       if (value) node.setAttribute(`data-${key}`, value);
     });

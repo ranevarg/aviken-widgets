@@ -57,10 +57,23 @@ for (const review of reviews.reviews) {
   const scale = review.source === "booking" ? 10 : 5;
   assert(review.ratingScale === scale, `${review.id} scale should be ${scale}`);
   assert(review.rating >= 1 && review.rating <= scale, `${review.id} rating out of range`);
-  assert(/^\d{4}-\d{2}-\d{2}$/.test(review.date), `${review.id} date`);
+  assert(/^\d{4}-\d{2}(-\d{2})?$/.test(review.date), `${review.id} date`);
+  if (review.approximate) assert(/^\d{4}-\d{2}$/.test(review.date), `${review.id} approximate date is a month`);
   if (review.example === true) assert(review.author === "Example", `${review.id} example author`);
   if (review.url) assert(review.url.startsWith("https://"), "review url must be https");
+  assert(!/\[(text cut off|truncated)/i.test(review.text), `${review.id} still has a collector note`);
+  assert(!review.hostReply || !/\[truncated/i.test(review.hostReply), `${review.id} reply still has a collector note`);
 }
+assert(!reviews.reviews.some((review) => review.author === "Example" || review.example === true), "example reviews are gone");
+assert(reviews.reviews.length === 23, "expected the collected guest reviews");
+assert(reviews.aggregates.airbnb.rating === 4.96 && reviews.aggregates.airbnb.count === 24, "airbnb aggregate");
+assert(reviews.aggregates.booking.rating === 9.8 && reviews.aggregates.booking.count === 9, "booking aggregate");
+assert(reviews.aggregates.google.rating === 4 && reviews.aggregates.google.count === 1, "google aggregate");
+const lisa = reviews.reviews.find((review) => review.id === "booking-lisa-2026-01-03");
+const sebastian = reviews.reviews.find((review) => review.id === "booking-sebastian-2025-12-18");
+assert(lisa && lisa.truncated === true && lisa.text.includes("…"), "Lisa's cut-off text keeps an ellipsis");
+assert(sebastian && sebastian.hostReplyTruncated === true && sebastian.hostReply.endsWith("…"), "Sebastian's reply keeps an ellipsis");
+assert(reviews.reviews.filter((review) => review.translated).every((review) => review.source === "airbnb" && review.language === "en"), "Airbnb translations are marked");
 
 const places = JSON.parse(read("data/google-places.json"));
 assert(Array.isArray(places.reviews) && places.reviews.length <= 5, "Google cache keeps at most 5 reviews");

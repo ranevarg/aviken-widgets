@@ -9,11 +9,11 @@ Det finns två widgetar:
 
 Båda kan bäddas in med en script-rad som ritar i en `div`, eller med en iframe om sidbyggaren bara tillåter det. Gränssnittet finns på svenska, engelska, tyska och nederländska (`sv`, `en`, `de`, `nl`). Typsnittet ärvs från sidan när du använder script. Det finns ljust läge, mörkt läge och en accentfärg.
 
-Demonstrationen ligger i `index.html`. Så här ser den ut lokalt, med exempelomdömen och ett tomt Instagram-flöde (flödet fylls först när Meta-hemligheterna finns):
+Demonstrationen ligger i `index.html`. Så här ser den ut lokalt, med gästernas omdömen och ett tomt Instagram-flöde (flödet fylls först när Meta-hemligheterna finns):
 
 ![Demonstrationssida med omdömen på svenska och tomt Instagram-flöde](docs/demo.png)
 
-De tre omdömena i repot har författaren **Example**. De är platshållare, inte gäster. Byt ut dem innan du lägger widgeten på den riktiga sidan, annars syns en gul ruta som säger att det är exempel.
+Omdömena i `data/reviews.json` är kopierade ordagrant från de öppna sidorna på Airbnb, Booking.com och Google Maps den 8 december 2026. Rubriken visar plattformarnas egna betyg, inte ett påhittat medelvärde av alla tre.
 
 Widgetarna har ingen knapp för att skriva ett omdöme och ingen AI-sammanfattning.
 
@@ -94,6 +94,8 @@ Gör en inbäddning per språkversion av sidan och sätt `lang` till `en`, `sv`,
 | `layout` / `data-layout` | `carousel` eller `grid` | Omdömen är karusell som standard, Instagram är rutnät |
 | `filter` / `data-filter` | `0` stänger av | Döljer källfiltret på omdömen |
 | `source` / `data-source` | `google`, `airbnb`, `booking` | Börja på en källa |
+| `sources` / `data-sources` | till exempel `airbnb,booking` | Visa bara de källorna |
+| `min-rating` / `data-min-rating` | till exempel `4` | Dölj omdömen under betyget, räknat på en femgradig skala (Booking-betyget delat med två) |
 | `max` / `data-max` | ett tal | Hur många kort som visas |
 | `font` / `data-font` | till exempel `Georgia, serif` | Valfritt. Script ärver redan sidan |
 
@@ -101,46 +103,47 @@ Omdömets egen text översätts inte av widgeten. Den visas på det språk gäst
 
 ## Lägga till omdömen
 
-Airbnb och Booking.com har inget öppet API för omdömen. De skrivs in för hand i [`data/reviews.json`](data/reviews.json). Google kan ligga i samma fil, och kan dessutom hämtas automatiskt (se nästa avsnitt).
+Airbnb och Booking.com har inget öppet API för omdömen. De skrivs in för hand i [`data/reviews.json`](data/reviews.json). Filen är redan fylld med gästomdömen från den 8 december 2026. Google kan ligga i samma fil, och kan dessutom hämtas automatiskt (se nästa avsnitt). Jobbet slår ihop API-svaret med den här filen och visar ett Google-omdöme bara en gång om texten redan finns.
 
-Öppna filen, ta bort de tre objekten med `"example": true` och lägg in riktiga omdömen. En post ser ut så här:
+Nya omdömen lägger du in som ett objekt i `reviews`. Kopiera texten ordagrant. Hitta inte på eller rätta gästens ord. Avklippt text markeras med `truncated: true` och ett uteslutningstecken `…` där sajten klippte. Svar från värden ligger i `hostReply` och visas hopfällt.
 
 ```json
 {
-  "id": "airbnb-2026-06-01",
+  "id": "airbnb-2026-06",
   "source": "airbnb",
   "author": "Förnamn",
   "country": "DE",
-  "date": "2026-06-01",
+  "date": "2026-06",
   "rating": 5,
   "ratingScale": 5,
   "text": "Klistra in omdömet här.",
   "language": "de",
-  "url": "https://www.airbnb.se/...",
-  "example": false
+  "translated": false,
+  "hostReply": null,
+  "url": "https://www.airbnb.com/rooms/1193509409807357655/reviews"
 }
 ```
 
-- `source` är `google`, `airbnb` eller `booking`.
-- `author` är förnamn. Använd inte hela namnet om du inte behöver.
+- `source` är `google`, `airbnb` eller `booking`. Källnamnet på kortet länkar till `aggregates`-adressen för den källan.
+- `author` är förnamnet så som det står på sajten.
 - `country` kan utelämnas. En landskod som `DE` visas på besökarens språk.
-- `date` är `ÅÅÅÅ-MM-DD`.
-- `ratingScale` är `5` för Google och Airbnb, och `10` för Booking.com. Widgeten ritar stjärnor på en femgradig skala men visar alltid den ursprungliga skalan, till exempel `9,0 / 10`.
-- `language` är språkkoden för texten, till exempel `sv` eller `de`.
-- `url` är valfri och måste börja med `https://`. Den blir en länk ”Visa på Airbnb”, inte en knapp för att skriva ett omdöme.
-- `example` ska vara `false` eller tas bort. Så länge någon post har `"example": true` ligger den gula exempelrutan kvar.
+- `date` är `ÅÅÅÅ-MM-DD` när dagen är känd, och `ÅÅÅÅ-MM` när bara månaden är känd. `"approximate": true` används när datumet är uppskattat, som Googles ”3 months ago” räknat från den 8 december 2026 till `2026-09`.
+- `ratingScale` är `5` för Google och Airbnb, och `10` för Booking.com. Widgeten ritar stjärnor på en femgradig skala (Booking-betyget delat med två) men visar alltid den ursprungliga skalan, till exempel `9,0 / 10`.
+- `language` är språkkoden för texten, till exempel `de`, `en` eller `cs`. En text på två språk kan ha `"languages": ["de", "sv"]`.
+- `"translated": true` betyder att texten är Airbnbs engelska översättning. Widgeten skriver då ”Översatt av Airbnb” på det språk sidan visas på.
+- `url` måste börja med `https://`. Den blir en länk ”Visa på Airbnb”, inte en knapp för att skriva ett omdöme.
 
-Vill du visa betyget som står på Airbnb eller Booking, inte bara medelvärdet av de omdömen du klistrat in, fyller du i `aggregates` i samma fil:
+`aggregates` är plattformarnas egna betyg och antal, inte ett medel av texterna i filen. Airbnb har 24 omdömen på sajten och 15 av dem ligger i filen. Rubriken blir till exempel `4,96 ★ på Airbnb (24) · 9,8/10 på Booking.com (9) · 4,0 ★ på Google (1)`. Widgeten räknar inte ihop de tre till ett gemensamt betyg.
 
 ```json
 "aggregates": {
-  "airbnb": { "rating": 4.9, "count": 40, "scale": 5, "url": "https://www.airbnb.se/..." },
-  "booking": { "rating": 9.4, "count": 28, "scale": 10, "url": "https://www.booking.com/..." },
-  "google": { "rating": null, "count": null, "scale": 5, "url": "" }
+  "airbnb": { "rating": 4.96, "count": 24, "scale": 5, "url": "https://www.airbnb.com/rooms/1193509409807357655" },
+  "booking": { "rating": 9.8, "count": 9, "scale": 10, "url": "https://www.booking.com/hotel/se/aviken-cabin.html" },
+  "google": { "rating": 4.0, "count": 1, "scale": 5, "url": "https://www.google.com/maps/place/..." }
 }
 ```
 
-Lämna ett betyg som `null` om du inte vill ange det. Då räknas medelvärdet av omdömena i filen, och widgeten säger att det är medel av det som visas.
+När Google-jobbet senare får ett betyg från Places API används det för Google-raden i stället för siffran här. De handinlagda texterna ligger kvar.
 
 Committa filen till `main`. GitHub Pages publicerar den inom någon minut. Lägg aldrig nycklar eller lösenord i den här filen.
 
