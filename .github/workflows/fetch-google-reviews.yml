@@ -1,0 +1,41 @@
+name: Fetch Google reviews
+
+on:
+  schedule:
+    # Mondays 05:15 UTC. About four calls per language, well inside the free cap.
+    - cron: "15 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-google-reviews
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fetch Place Details
+        run: node scripts/fetch-google-reviews.mjs
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          GOOGLE_PLACE_ID: ${{ secrets.GOOGLE_PLACE_ID }}
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/google-places.json
+          if git diff --cached --quiet; then
+            echo "No Google data changes."
+          else
+            git commit -m "Update Google Places review snapshot"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+          fi

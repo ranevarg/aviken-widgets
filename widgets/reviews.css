@@ -1,0 +1,430 @@
+.aviken-reviews {
+  --aviken-accent: #2f5d50;
+  --aviken-gap: 12px;
+  --aviken-radius: 14px;
+  color: inherit;
+  font: inherit;
+  line-height: 1.45;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.aviken-reviews *,
+.aviken-reviews *::before,
+.aviken-reviews *::after {
+  box-sizing: border-box;
+}
+
+.aviken-reviews[data-theme="light"] {
+  color: #1c1917;
+  color-scheme: light;
+}
+
+.aviken-reviews[data-theme="dark"] {
+  color: #f4f1ea;
+  color-scheme: dark;
+}
+
+.aviken-reviews h2,
+.aviken-reviews p,
+.aviken-reviews button,
+.aviken-reviews a {
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.aviken-reviews h2 {
+  margin: 0 0 12px;
+  font-size: 1.35rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.aviken-reviews p {
+  margin: 0;
+}
+
+.aviken-reviews button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  color: inherit;
+  cursor: pointer;
+  width: auto;
+  max-width: none;
+}
+
+.aviken-reviews a {
+  color: var(--aviken-accent);
+  text-underline-offset: 0.14em;
+}
+
+.aviken-reviews[data-theme="dark"] a {
+  color: #d5ebe3;
+}
+
+.aviken-reviews :focus-visible {
+  outline: 2px solid var(--aviken-accent);
+  outline-offset: 2px;
+}
+
+.aviken-reviews .aviken-banner,
+.aviken-reviews .aviken-card,
+.aviken-reviews .aviken-score,
+.aviken-reviews .aviken-google {
+  border: 1px solid rgba(28, 25, 23, 0.14);
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: var(--aviken-radius);
+  background: rgba(255, 255, 255, 0.35);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.aviken-reviews .aviken-banner {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  background: #f6ecd4;
+  color: #3d3112;
+  border-color: #e4d3a4;
+}
+
+.aviken-reviews[data-theme="dark"] .aviken-banner {
+  background: #3a3120;
+  color: #f4e6c5;
+  border-color: #5c4d32;
+}
+
+.aviken-reviews .aviken-agg {
+  margin: 0 0 14px;
+  font-weight: 650;
+}
+
+.aviken-reviews a.aviken-badge {
+  text-decoration: none;
+}
+
+.aviken-reviews .aviken-reply {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.aviken-reviews .aviken-reply[hidden] {
+  display: none;
+}
+
+.aviken-reviews .aviken-scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.aviken-reviews .aviken-score,
+.aviken-reviews .aviken-google {
+  padding: 12px;
+}
+
+.aviken-reviews .aviken-google {
+  margin: 0 0 14px;
+}
+
+.aviken-reviews .aviken-google .aviken-score {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0 0 8px;
+}
+
+.aviken-reviews .aviken-logo-wrap {
+  display: inline-block;
+  padding: 10px 10px 5px;
+  margin: -4px 0 8px -10px;
+}
+
+.aviken-reviews img.aviken-logo {
+  display: block;
+  width: 98px !important;
+  height: 18px !important;
+  max-width: 98px !important;
+  max-height: 18px !important;
+  object-fit: contain;
+}
+
+.aviken-reviews .aviken-score-line {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.aviken-reviews .aviken-score-line strong {
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+.aviken-reviews .aviken-muted {
+  color: color-mix(in srgb, currentColor 72%, transparent);
+  font-size: 0.92rem;
+  margin-top: 2px;
+}
+
+.aviken-reviews .aviken-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.aviken-reviews .aviken-chip {
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 999px;
+  padding: 5px 11px;
+  line-height: 1.2;
+}
+
+.aviken-reviews .aviken-chip[aria-pressed="true"] {
+  background: var(--aviken-accent);
+  border-color: var(--aviken-accent);
+  color: #fff;
+}
+
+.aviken-reviews .aviken-scroller {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.aviken-reviews .aviken-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 6px;
+}
+
+.aviken-reviews .aviken-card {
+  flex: 0 0 min(300px, 84%);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.aviken-reviews[data-layout="grid"] .aviken-track {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.aviken-reviews[data-layout="grid"] .aviken-card {
+  flex: none;
+}
+
+.aviken-reviews[data-layout="grid"] .aviken-nav {
+  display: none;
+}
+
+.aviken-reviews .aviken-nav {
+  flex: 0 0 auto;
+  align-self: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.aviken-reviews .aviken-nav[hidden] {
+  display: none;
+}
+
+.aviken-reviews .aviken-card-top,
+.aviken-reviews .aviken-author,
+.aviken-reviews .aviken-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.aviken-reviews .aviken-card-top {
+  justify-content: space-between;
+}
+
+.aviken-reviews .aviken-badge,
+.aviken-reviews .aviken-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.aviken-reviews .aviken-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.aviken-reviews .aviken-badge-google {
+  color: #1a73e8;
+}
+
+.aviken-reviews .aviken-badge-airbnb {
+  color: #d03660;
+}
+
+.aviken-reviews .aviken-badge-booking {
+  color: #0c3b7c;
+}
+
+.aviken-reviews[data-theme="dark"] .aviken-badge-google {
+  color: #8ab4f8;
+}
+
+.aviken-reviews[data-theme="dark"] .aviken-badge-airbnb {
+  color: #ff8fa3;
+}
+
+.aviken-reviews[data-theme="dark"] .aviken-badge-booking {
+  color: #9eb6e0;
+}
+
+.aviken-reviews .aviken-pill {
+  border-radius: 999px;
+  padding: 2px 7px;
+  background: #f6ecd4;
+  color: #3d3112;
+}
+
+.aviken-reviews[data-theme="dark"] .aviken-pill {
+  background: #3a3120;
+  color: #f4e6c5;
+}
+
+.aviken-reviews .aviken-stars {
+  position: relative;
+  display: inline-block;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.aviken-reviews .aviken-stars-base,
+.aviken-reviews .aviken-stars-fill {
+  display: block;
+  white-space: nowrap;
+}
+
+.aviken-reviews .aviken-stars-base {
+  color: color-mix(in srgb, currentColor 25%, transparent);
+}
+
+.aviken-reviews .aviken-stars-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--aviken-fill, 0%);
+  overflow: hidden;
+  color: var(--aviken-accent);
+}
+
+.aviken-reviews .aviken-scale {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.aviken-reviews img.aviken-avatar,
+.aviken-reviews .aviken-avatar-fallback {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.aviken-reviews img.aviken-avatar {
+  object-fit: cover;
+  max-width: 36px !important;
+  max-height: 36px !important;
+}
+
+.aviken-reviews .aviken-avatar-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--aviken-accent);
+  color: #fff;
+  font-weight: 650;
+}
+
+.aviken-reviews .aviken-author {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.aviken-reviews a.aviken-author:hover {
+  text-decoration: underline;
+}
+
+.aviken-reviews .aviken-text[data-clamped="1"] {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.aviken-reviews .aviken-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.aviken-reviews .aviken-textbtn {
+  align-self: flex-start;
+  padding: 0;
+  color: var(--aviken-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.aviken-reviews .aviken-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin-top: auto;
+  font-size: 0.92rem;
+}
+
+.aviken-reviews .aviken-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .aviken-reviews .aviken-nav {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aviken-reviews .aviken-track {
+    scroll-behavior: auto;
+  }
+}

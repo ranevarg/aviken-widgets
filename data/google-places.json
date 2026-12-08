@@ -1,0 +1,11 @@
+{
+  "fetchedAt": null,
+  "placeId": null,
+  "displayName": null,
+  "googleMapsUri": "",
+  "rating": null,
+  "userRatingCount": null,
+  "languages": [],
+  "reviews": [],
+  "notice": "Empty until the GitHub Action has GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID. Each successful fetch overwrites this file with the latest Place Details response (at most five reviews). It is a display cache for the static site, not an archive."
+}

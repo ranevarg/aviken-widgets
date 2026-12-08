@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Åviken Cabin — widgetar</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: Palatino, "Palatino Linotype", "Liberation Serif", "DejaVu Serif", Georgia, serif;
+      background: #f3efe7;
+      color: #1f1a14;
+      line-height: 1.5;
+    }
+    body.dark {
+      background: #141311;
+      color: #f4f1ea;
+      color-scheme: dark;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 72px; }
+    .kicker { margin: 0 0 6px; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.78rem; }
+    h1 { margin: 0 0 8px; font-size: 2.1rem; font-weight: 600; line-height: 1.15; }
+    .lede { margin: 0 0 18px; max-width: 62ch; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; }
+    .controls button, .swatch {
+      font: inherit;
+      border: 1px solid rgba(31, 26, 20, 0.2);
+      background: transparent;
+      color: inherit;
+      border-radius: 999px;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    body.dark .controls button, body.dark .swatch { border-color: rgba(244, 241, 234, 0.28); }
+    .controls button[aria-pressed="true"] { background: #2f5d50; color: #fff; border-color: #2f5d50; }
+    .swatch { display: inline-flex; align-items: center; gap: 8px; }
+    input[type="color"] { border: 0; background: transparent; width: 28px; height: 22px; padding: 0; }
+    .panel {
+      background: #fffdf9;
+      border-radius: 18px;
+      padding: 18px;
+      margin: 0 0 16px;
+    }
+    body.dark .panel { background: #1d1b19; }
+    h2 { margin: 0 0 12px; font-size: 1.25rem; }
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      overflow: auto;
+      background: #221f1b;
+      color: #f6f1e8;
+      padding: 12px;
+      border-radius: 12px;
+      margin: 8px 0 0;
+      white-space: pre-wrap;
+    }
+    .snippet { margin: 0 0 14px; }
+    .snippet header { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+    .copy {
+      font-family: Palatino, "Palatino Linotype", "Liberation Serif", Georgia, serif;
+      border: 0;
+      border-radius: 999px;
+      background: #2f5d50;
+      color: #fff;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+    iframe { width: 100%; border: 0; margin-top: 12px; background: transparent; }
+    a { color: #2f5d50; }
+    body.dark a { color: #d5ebe3; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Åviken Cabin · Niemisel</p>
+      <h1 id="page-title">Widgetar</h1>
+      <p class="lede" id="page-lede"></p>
+    </header>
+    <div class="controls" id="controls">
+      <button type="button" data-lang="sv" aria-pressed="true">SV</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="nl">NL</button>
+      <button type="button" data-theme="light" aria-pressed="true" id="theme-light"></button>
+      <button type="button" data-theme="dark" id="theme-dark"></button>
+      <button type="button" data-layout="carousel" aria-pressed="true" id="layout-carousel"></button>
+      <button type="button" data-layout="grid" id="layout-grid"></button>
+      <label class="swatch"><span id="accent-label"></span><input id="accent" type="color" value="#2f5d50" aria-label="Accent"></label>
+    </div>
+
+    <section class="panel" id="reviews-panel">
+      <div id="aviken-reviews" data-aviken="reviews" data-lang="sv" data-theme="light" data-accent="#2f5d50" data-layout="carousel"></div>
+    </section>
+    <section class="panel" id="instagram-panel">
+      <div id="aviken-instagram" data-aviken="instagram" data-lang="sv" data-theme="light" data-accent="#2f5d50" data-layout="grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2 id="snippet-title"></h2>
+      <div id="snippets"></div>
+    </section>
+
+    <section class="panel">
+      <h2 id="preview-title"></h2>
+      <p id="preview-note"></p>
+      <iframe id="reviews-frame" title="Omdömen" style="height:720px" loading="lazy"></iframe>
+      <iframe id="instagram-frame" title="Instagram" style="height:420px" loading="lazy"></iframe>
+    </section>
+  </div>
+
+  <script src="widgets/reviews.js"></script>
+  <script src="widgets/instagram.js"></script>
+  <script>
+    const PAGES = "https://ranevarg.github.io/aviken-widgets";
+    const UI = {
+      sv: {
+        title: "Omdömen och Instagram",
+        lede: "Självhostade widgetar för Åviken Cabin. De ärver typsnittet på den här sidan. Omdömena är från gäster.",
+        light: "Ljust",
+        dark: "Mörkt",
+        carousel: "Karusell",
+        grid: "Rutnät",
+        accent: "Accent",
+        snippets: "Kopiera inbäddning",
+        preview: "Iframe-förhandsvisning",
+        note: "En iframe kan inte ärva sidans typsnitt. Förhandsvisningen använder ett systemtypsnitt, precis som inbäddningen nedan. Lägg till font= i adressen om du vill ange ett typsnitt.",
+        copy: "Kopiera",
+        copied: "Kopierat",
+        reviewsScript: "Omdömen, script",
+        reviewsFrame: "Omdömen, iframe",
+        igScript: "Instagram, script",
+        igFrame: "Instagram, iframe",
+        reviewsTitle: "Omdömen",
+      },
+      en: {
+        title: "Reviews and Instagram",
+        lede: "Self-hosted widgets for Åviken Cabin. They inherit this page’s font. The reviews are from guests.",
+        light: "Light",
+        dark: "Dark",
+        carousel: "Carousel",
+        grid: "Grid",
+        accent: "Accent",
+        snippets: "Copy an embed",
+        preview: "Iframe preview",
+        note: "An iframe cannot inherit the page font. This preview uses a system font, same as the embed below. Add font= to the address if you want a specific font.",
+        copy: "Copy",
+        copied: "Copied",
+        reviewsScript: "Reviews, script",
+        reviewsFrame: "Reviews, iframe",
+        igScript: "Instagram, script",
+        igFrame: "Instagram, iframe",
+        reviewsTitle: "Reviews",
+      },
+      de: {
+        title: "Bewertungen und Instagram",
+        lede: "Selbst gehostete Widgets für Åviken Cabin. Sie übernehmen die Schrift dieser Seite. Die Bewertungen stammen von Gästen.",
+        light: "Hell",
+        dark: "Dunkel",
+        carousel: "Karussell",
+        grid: "Raster",
+        accent: "Akzent",
+        snippets: "Einbettung kopieren",
+        preview: "Iframe-Vorschau",
+        note: "Ein Iframe kann die Schrift der Seite nicht erben. Die Vorschau nutzt eine Systemschrift, genau wie die Einbettung unten. Hänge font= an die Adresse, wenn du eine Schrift vorgibst.",
+        copy: "Kopieren",
+        copied: "Kopiert",
+        reviewsScript: "Bewertungen, Script",
+        reviewsFrame: "Bewertungen, Iframe",
+        igScript: "Instagram, Script",
+        igFrame: "Instagram, Iframe",
+        reviewsTitle: "Bewertungen",
+      },
+      nl: {
+        title: "Beoordelingen en Instagram",
+        lede: "Zelf gehoste widgets voor Åviken Cabin. Ze nemen het lettertype van deze pagina over. De beoordelingen zijn van gasten.",
+        light: "Licht",
+        dark: "Donker",
+        carousel: "Carrousel",
+        grid: "Raster",
+        accent: "Accent",
+        snippets: "Embed kopiëren",
+        preview: "Iframe-voorbeeld",
+        note: "Een iframe kan het lettertype van de pagina niet erven. Dit voorbeeld gebruikt een systeemlettertype, net als de embed hieronder. Voeg font= toe aan het adres als je een lettertype wilt opgeven.",
+        copy: "Kopiëren",
+        copied: "Gekopieerd",
+        reviewsScript: "Beoordelingen, script",
+        reviewsFrame: "Beoordelingen, iframe",
+        igScript: "Instagram, script",
+        igFrame: "Instagram, iframe",
+        reviewsTitle: "Beoordelingen",
+      },
+    };
+
+    const state = { lang: "sv", theme: "light", layout: "carousel", accent: "#2f5d50" };
+    const reviewsEl = document.getElementById("aviken-reviews");
+    const instagramEl = document.getElementById("aviken-instagram");
+
+    function encodeAccent(color) {
+      return color.replace("#", "%23");
+    }
+
+    function snippets() {
+      const ui = UI[state.lang];
+      const common = `data-lang="${state.lang}" data-theme="${state.theme}" data-accent="${state.accent}"`;
+      const query = `lang=${state.lang}&theme=${state.theme}&accent=${encodeAccent(state.accent)}`;
+      const igLayout = "grid";
+      return [
+        [ui.reviewsScript, `<div id="aviken-reviews"></div>\n<script src="${PAGES}/widgets/reviews.js" data-target="#aviken-reviews" ${common} data-layout="${state.layout}"><\/script>`],
+        [ui.reviewsFrame, `<iframe title="${ui.reviewsTitle}" src="${PAGES}/widgets/reviews.html?${query}&layout=${state.layout}" style="width:100%;border:0;height:720px" loading="lazy"></iframe>`],
+        [ui.igScript, `<div id="aviken-instagram"></div>\n<script src="${PAGES}/widgets/instagram.js" data-target="#aviken-instagram" ${common} data-layout="${igLayout}"><\/script>`],
+        [ui.igFrame, `<iframe title="Instagram" src="${PAGES}/widgets/instagram.html?${query}&layout=${igLayout}" style="width:100%;border:0;height:640px" loading="lazy"></iframe>`],
+      ];
+    }
+
+    function renderChrome() {
+      const ui = UI[state.lang];
+      document.documentElement.lang = state.lang;
+      document.getElementById("page-title").textContent = ui.title;
+      document.getElementById("page-lede").textContent = ui.lede;
+      document.getElementById("theme-light").textContent = ui.light;
+      document.getElementById("theme-dark").textContent = ui.dark;
+      document.getElementById("layout-carousel").textContent = ui.carousel;
+      document.getElementById("layout-grid").textContent = ui.grid;
+      document.getElementById("accent-label").textContent = ui.accent;
+      document.getElementById("snippet-title").textContent = ui.snippets;
+      document.getElementById("preview-title").textContent = ui.preview;
+      document.getElementById("preview-note").textContent = ui.note;
+      document.body.classList.toggle("dark", state.theme === "dark");
+      document.querySelectorAll("[data-lang]").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.lang === state.lang ? "true" : "false");
+      });
+      document.querySelectorAll("[data-theme]").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.theme === state.theme ? "true" : "false");
+      });
+      document.querySelectorAll("[data-layout]").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.layout === state.layout ? "true" : "false");
+      });
+      const box = document.getElementById("snippets");
+      box.replaceChildren();
+      snippets().forEach(([label, code]) => {
+        const block = document.createElement("div");
+        block.className = "snippet";
+        const header = document.createElement("header");
+        const name = document.createElement("strong");
+        name.textContent = label;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "copy";
+        button.textContent = ui.copy;
+        button.addEventListener("click", async () => {
+          try { await navigator.clipboard.writeText(code); } catch { /* file:// or blocked clipboard */ }
+          button.textContent = ui.copied;
+          setTimeout(() => { button.textContent = ui.copy; }, 1200);
+        });
+        header.append(name, button);
+        const pre = document.createElement("pre");
+        pre.textContent = code;
+        block.append(header, pre);
+        box.append(block);
+      });
+      const query = `lang=${state.lang}&theme=${state.theme}&accent=${encodeAccent(state.accent)}`;
+      document.getElementById("reviews-frame").src = `widgets/reviews.html?${query}&layout=${state.layout}`;
+      document.getElementById("reviews-frame").title = ui.reviewsTitle;
+      document.getElementById("instagram-frame").src = `widgets/instagram.html?${query}&layout=grid`;
+    }
+
+    function applyWidgets() {
+      [reviewsEl, instagramEl].forEach((el) => {
+        el.dataset.lang = state.lang;
+        el.dataset.theme = state.theme;
+        el.dataset.accent = state.accent;
+      });
+      reviewsEl.dataset.layout = state.layout;
+      instagramEl.dataset.layout = "grid";
+      if (window.AvikenReviews) window.AvikenReviews.mount(reviewsEl);
+      if (window.AvikenInstagram) window.AvikenInstagram.mount(instagramEl);
+      renderChrome();
+    }
+
+    document.getElementById("controls").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      if (button.dataset.lang) state.lang = button.dataset.lang;
+      if (button.dataset.theme) state.theme = button.dataset.theme;
+      if (button.dataset.layout) state.layout = button.dataset.layout;
+      applyWidgets();
+    });
+    document.getElementById("accent").addEventListener("input", (event) => {
+      state.accent = event.target.value;
+      applyWidgets();
+    });
+    window.addEventListener("message", (event) => {
+      const frame = [...document.querySelectorAll("iframe")].find((item) => item.contentWindow === event.source);
+      if (!frame || !event.data || event.data.source !== "aviken-widget" || !event.data.height) return;
+      frame.style.height = `${event.data.height}px`;
+    });
+    renderChrome();
+  </script>
+</body>
+</html>
