@@ -1,0 +1,9 @@
+{
+  "_comment": "Accumulated public posts for #avikencabin and @aviken_cabin. The fetch workflow fills posts. Thumbnail files live in media/instagram/ because Instagram CDN links expire.",
+  "updatedAt": null,
+  "hashtag": "avikencabin",
+  "account": "aviken_cabin",
+  "accountUrl": "https://www.instagram.com/aviken_cabin/",
+  "hashtagUrl": "https://www.instagram.com/explore/tags/avikencabin/",
+  "posts": []
+}

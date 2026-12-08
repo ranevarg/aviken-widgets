@@ -1,0 +1,215 @@
+.aviken-instagram {
+  --aviken-accent: #2f5d50;
+  color: inherit;
+  font: inherit;
+  line-height: 1.45;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.aviken-instagram *,
+.aviken-instagram *::before,
+.aviken-instagram *::after {
+  box-sizing: border-box;
+}
+
+.aviken-instagram[data-theme="light"] {
+  color: #1c1917;
+  color-scheme: light;
+}
+
+.aviken-instagram[data-theme="dark"] {
+  color: #f4f1ea;
+  color-scheme: dark;
+}
+
+.aviken-instagram h2,
+.aviken-instagram p,
+.aviken-instagram button,
+.aviken-instagram a {
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.aviken-instagram h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.aviken-instagram p {
+  margin: 0;
+}
+
+.aviken-instagram a {
+  color: var(--aviken-accent);
+  text-underline-offset: 0.14em;
+}
+
+.aviken-instagram[data-theme="dark"] a {
+  color: #d5ebe3;
+}
+
+.aviken-instagram button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  color: inherit;
+  cursor: pointer;
+  width: auto;
+}
+
+.aviken-instagram :focus-visible {
+  outline: 2px solid var(--aviken-accent);
+  outline-offset: 2px;
+}
+
+.aviken-instagram .aviken-ig-intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 6px 0 14px;
+}
+
+.aviken-instagram .aviken-ig-empty {
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 14px;
+  padding: 22px 16px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.aviken-instagram .aviken-ig-empty strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 1.05rem;
+}
+
+.aviken-instagram .aviken-ig-empty p + p {
+  margin-top: 8px;
+}
+
+.aviken-instagram .aviken-scroller {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.aviken-instagram .aviken-track {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.aviken-instagram[data-layout="carousel"] .aviken-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 6px;
+}
+
+.aviken-instagram[data-layout="carousel"] .aviken-ig-card {
+  flex: 0 0 min(220px, 78%);
+  scroll-snap-align: start;
+}
+
+.aviken-instagram .aviken-nav {
+  flex: 0 0 auto;
+  align-self: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.aviken-instagram[data-layout="grid"] .aviken-nav,
+.aviken-instagram .aviken-nav[hidden] {
+  display: none;
+}
+
+.aviken-instagram .aviken-ig-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.aviken-instagram .aviken-ig-media {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.aviken-instagram .aviken-ig-media img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover;
+  display: block;
+}
+
+.aviken-instagram .aviken-ig-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.aviken-instagram .aviken-ig-type {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border-radius: 999px;
+  padding: 2px 7px;
+  background: rgba(0, 0, 0, 0.62);
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.aviken-instagram .aviken-ig-caption {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: 0.92rem;
+}
+
+.aviken-instagram .aviken-ig-date {
+  font-size: 0.8rem;
+  color: color-mix(in srgb, currentColor 68%, transparent);
+}
+
+.aviken-instagram .aviken-ig-foot {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: color-mix(in srgb, currentColor 70%, transparent);
+}
+
+@media (max-width: 640px) {
+  .aviken-instagram .aviken-nav {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aviken-instagram .aviken-track {
+    scroll-behavior: auto;
+  }
+}

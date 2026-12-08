@@ -1,0 +1,49 @@
+{
+  "_comment": "Hand-entered reviews for Åviken Cabin. The three entries below are examples. Replace them with real reviews and delete example: true. See README.md. Do not put API keys in this file.",
+  "aggregates": {
+    "google": { "rating": null, "count": null, "scale": 5, "url": "" },
+    "airbnb": { "rating": null, "count": null, "scale": 5, "url": "" },
+    "booking": { "rating": null, "count": null, "scale": 10, "url": "" }
+  },
+  "reviews": [
+    {
+      "id": "example-google-1",
+      "source": "google",
+      "author": "Example",
+      "country": "",
+      "date": "2026-03-02",
+      "rating": 4,
+      "ratingScale": 5,
+      "text": "Example Google review. Replace this entry in data/reviews.json.",
+      "language": "en",
+      "url": "",
+      "example": true
+    },
+    {
+      "id": "example-airbnb-1",
+      "source": "airbnb",
+      "author": "Example",
+      "country": "",
+      "date": "2026-06-18",
+      "rating": 5,
+      "ratingScale": 5,
+      "text": "Example Airbnb review. Replace this entry in data/reviews.json.",
+      "language": "en",
+      "url": "",
+      "example": true
+    },
+    {
+      "id": "example-booking-1",
+      "source": "booking",
+      "author": "Example",
+      "country": "",
+      "date": "2026-09-04",
+      "rating": 9,
+      "ratingScale": 10,
+      "text": "Example Booking.com review. Replace this entry in data/reviews.json.",
+      "language": "en",
+      "url": "",
+      "example": true
+    }
+  ]
+}

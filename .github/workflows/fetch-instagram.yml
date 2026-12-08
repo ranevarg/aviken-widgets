@@ -1,0 +1,50 @@
+name: Fetch Instagram
+
+on:
+  schedule:
+    # Every six hours. recent_media only returns the last 24 hours, so the
+    # posts are accumulated in data/instagram.json.
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-instagram
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Fetch hashtag and account media
+        id: fetch
+        run: node scripts/fetch-instagram.mjs
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          IG_GRAPH_VERSION: ${{ secrets.IG_GRAPH_VERSION }}
+      - name: Commit feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/instagram.json data/instagram-state.json media/instagram
+          if git diff --cached --quiet; then
+            echo "No Instagram data changes."
+          else
+            git commit -m "Update Instagram feed"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+          fi
+      - name: Fail if the Instagram token expires soon
+        run: node --input-type=module -e "import {readFile} from 'node:fs/promises'; const state = JSON.parse(await readFile('data/instagram-state.json','utf8')); if (state.warning) { console.error(state.warning); process.exit(1); }"
