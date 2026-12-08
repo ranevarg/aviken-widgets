@@ -74,6 +74,20 @@ const sebastian = reviews.reviews.find((review) => review.id === "booking-sebast
 assert(lisa && lisa.truncated === true && lisa.text.includes("…"), "Lisa's cut-off text keeps an ellipsis");
 assert(sebastian && sebastian.hostReplyTruncated === true && sebastian.hostReply.endsWith("…"), "Sebastian's reply keeps an ellipsis");
 assert(reviews.reviews.filter((review) => review.translated).every((review) => review.source === "airbnb" && review.language === "en"), "Airbnb translations are marked");
+const jessica = reviews.reviews.find((review) => review.id === "airbnb-jessica-2026-02");
+assert(jessica.text.startsWith("Die Cabin ist wirklich toll!"), "Jessica's German original stays");
+assert(jessica.translations.sv.text.includes("Stugan är verkligen toppen"), "Jessica's Swedish translation");
+for (const review of reviews.reviews) {
+  for (const lang of ["sv", "en", "de", "nl"]) {
+    assert(review.translations?.[lang]?.text, `${review.id} missing ${lang}`);
+    if (review.hostReply) assert(review.translations[lang].hostReply, `${review.id} missing ${lang} reply`);
+    if (review.truncated) assert(review.translations[lang].text.includes("…"), `${review.id} ${lang} ellipsis`);
+    if (review.hostReplyTruncated) assert(review.translations[lang].hostReply.endsWith("…"), `${review.id} ${lang} reply ellipsis`);
+  }
+}
+assert(read("widgets/reviews.js").includes("viaAirbnb"), "Airbnb via-note");
+assert(read("widgets/reviews.js").includes("Origineel tonen"), "Dutch original toggle");
+assert(read("scripts/translate-reviews.mjs").includes("DEEPL_API_KEY is missing"), "DeepL skip");
 
 const places = JSON.parse(read("data/google-places.json"));
 assert(Array.isArray(places.reviews) && places.reviews.length <= 5, "Google cache keeps at most 5 reviews");

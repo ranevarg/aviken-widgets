@@ -96,6 +96,11 @@
   border-color: #5c4d32;
 }
 
+.aviken-reviews .aviken-note {
+  margin-top: 4px;
+  font-size: 0.85rem;
+}
+
 .aviken-reviews .aviken-agg {
   margin: 0 0 14px;
   font-weight: 650;

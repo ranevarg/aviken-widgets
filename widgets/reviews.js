@@ -24,6 +24,7 @@
       hostReply: "Response from the host",
       hideHostReply: "Hide response",
       translatedByAirbnb: "Translated by Airbnb",
+      viaAirbnb: "Translated (via Airbnb's English translation)",
       platformOne: "1 review",
       platformMany: "{n} reviews",
       officialGoogle: "Rating on Google",
@@ -71,6 +72,7 @@
       hostReply: "Svar från värden",
       hideHostReply: "Dölj svar",
       translatedByAirbnb: "Översatt av Airbnb",
+      viaAirbnb: "Översatt (via Airbnbs engelska översättning)",
       platformOne: "1 omdöme",
       platformMany: "{n} omdömen",
       officialGoogle: "Betyg på Google",
@@ -118,6 +120,7 @@
       hostReply: "Antwort der Gastgeber",
       hideHostReply: "Antwort ausblenden",
       translatedByAirbnb: "Von Airbnb übersetzt",
+      viaAirbnb: "Übersetzt (über Airbnbs englische Übersetzung)",
       platformOne: "1 Bewertung",
       platformMany: "{n} Bewertungen",
       officialGoogle: "Bewertung bei Google",
@@ -165,6 +168,7 @@
       hostReply: "Antwoord van de host",
       hideHostReply: "Verberg antwoord",
       translatedByAirbnb: "Vertaald door Airbnb",
+      viaAirbnb: "Vertaald (via Airbnb's Engelse vertaling)",
       platformOne: "1 beoordeling",
       platformMany: "{n} beoordelingen",
       officialGoogle: "Beoordeling op Google",
@@ -173,7 +177,7 @@
       viewOnMaps: "Bekijk op Google Maps",
       report: "Beoordeling melden",
       showTranslation: "Toon vertaling",
-      showOriginal: "Toon origineel",
+      showOriginal: "Origineel tonen",
       translatedFrom: "Vertaald · origineel: {lang}",
       originalLanguage: "Oorspronkelijke taal: {lang}",
       visited: "Bezoek {date}",
@@ -549,16 +553,63 @@
     return card;
   }
 
-  function reviewBody(review, lang, translated) {
+  function originalCodes(review) {
+    const list = Array.isArray(review.languages) && review.languages.length ? review.languages : [review.language];
+    return list.filter(Boolean).map((code) => String(code).toLowerCase().slice(0, 2));
+  }
+
+  const FROM_NAMES = {
+    sv: { de: "tyska", en: "engelska", sv: "svenska", nl: "nederländska", cs: "tjeckiska" },
+    en: { de: "German", en: "English", sv: "Swedish", nl: "Dutch", cs: "Czech" },
+    de: { de: "Deutschen", en: "Englischen", sv: "Schwedischen", nl: "Niederländischen", cs: "Tschechischen" },
+    nl: { de: "Duits", en: "Engels", sv: "Zweeds", nl: "Nederlands", cs: "Tsjechisch" },
+  };
+
+  function translatedFromNote(codes, lang) {
+    const names = codes.map((code) => FROM_NAMES[lang]?.[code] || code).filter(Boolean);
+    if (!names.length) return "";
+    if (lang === "de") {
+      if (names.length === 1) return `Aus dem ${names[0]} übersetzt`;
+      return `Aus dem ${names[0]} und dem ${names.slice(1).join(" und dem ")} übersetzt`;
+    }
+    if (lang === "nl") {
+      if (names.length === 1) return `Vertaald uit het ${names[0]}`;
+      return `Vertaald uit het ${names.join(" en het ")}`;
+    }
+    if (lang === "en") return `Translated from ${names.join(" and ")}`;
+    return `Översatt från ${names.join(" och ")}`;
+  }
+
+  function reviewBody(review, lang, showingTranslation) {
     if (review.origin === "places-api") {
       const original = review.originalText || "";
       const translation = review.translations?.[lang]?.text || "";
-      if (translated && translation && translation.trim() !== original.trim()) {
-        return { text: translation, mode: "translation" };
+      if (showingTranslation && translation && translation.trim() !== original.trim()) {
+        return { text: translation, hostReply: "", mode: "translation", canToggle: true };
       }
-      return { text: original || translation, mode: "original" };
+      return { text: original || translation, hostReply: "", mode: "original", canToggle: Boolean(translation) };
     }
-    return { text: review.text || "", mode: "original" };
+    const codes = originalCodes(review);
+    const pack = review.translations?.[lang];
+    const inLanguage = codes.includes(lang);
+    const forceOriginal = showingTranslation === false;
+    const showOriginal = forceOriginal || inLanguage || !pack?.text;
+    if (showOriginal) {
+      return {
+        text: review.text || "",
+        hostReply: review.hostReply || "",
+        mode: "original",
+        canToggle: Boolean(pack?.text) && !inLanguage,
+        codes,
+      };
+    }
+    return {
+      text: pack.text,
+      hostReply: pack.hostReply || "",
+      mode: "translation",
+      canToggle: true,
+      codes,
+    };
   }
 
   function authorNode(review) {
@@ -581,8 +632,9 @@
   function reviewCard(review, state) {
     const { options } = state;
     const t = messages(options.lang);
-    const showingTranslation = state.translated.has(review.id);
-    const body = reviewBody(review, options.lang, showingTranslation);
+    const body = review.origin === "places-api"
+      ? reviewBody(review, options.lang, state.translated.has(review.id))
+      : reviewBody(review, options.lang, state.forceOriginal.has(review.id) ? false : undefined);
     const scale = Number(review.ratingScale) || (review.source === "booking" ? 10 : 5);
     const card = h("article", { class: "aviken-card", "data-source": review.source, "data-id": review.id || "" });
     const top = h("div", { class: "aviken-card-top" });
@@ -602,34 +654,38 @@
     if (relative) metaBits.push(relative);
     const meta = metaBits.filter(Boolean).join(" · ");
     if (meta) card.append(h("p", { class: "aviken-muted", text: meta }));
-    const text = h("p", { class: "aviken-text", text: body.text });
+    const text = h("p", { class: "aviken-text aviken-body", text: body.text });
     if (body.text.length > 180) text.setAttribute("data-clamped", "1");
     card.append(text);
     if (body.text.length > 180) {
       card.append(h("button", { type: "button", class: "aviken-textbtn", "data-action": "more", text: t.readMore }));
     }
     const originalLanguage = review.origin === "places-api" ? review.originalLanguage : review.language;
-    const languageCodes = Array.isArray(review.languages) && review.languages.length
-      ? review.languages
-      : (originalLanguage ? [originalLanguage] : []);
-    const translation = review.translations?.[options.lang]?.text || "";
-    const canTranslate = review.origin === "places-api" && translation && originalLanguage && translation.trim() !== String(review.originalText || "").trim();
-    if (review.translated && review.source === "airbnb") {
-      card.append(h("p", { class: "aviken-muted", text: t.translatedByAirbnb }));
-    } else if (body.mode === "translation" && originalLanguage) {
-      card.append(h("p", { class: "aviken-muted", text: t.fill(t.translatedFrom, { lang: languageName(originalLanguage, options.lang) }) }));
-    } else if (languageCodes.length > 1) {
-      const names = languageCodes.map((code) => languageName(code, options.lang)).filter(Boolean).join(" · ");
-      if (names) card.append(h("p", { class: "aviken-muted", text: t.fill(t.originalLanguage, { lang: names }) }));
-    } else if (originalLanguage && String(originalLanguage).slice(0, 2).toLowerCase() !== options.lang) {
-      card.append(h("p", { class: "aviken-muted", text: t.fill(t.originalLanguage, { lang: languageName(originalLanguage, options.lang) }) }));
+    let note = "";
+    if (review.origin === "places-api") {
+      if (body.mode === "translation" && originalLanguage) {
+        note = t.fill(t.translatedFrom, { lang: languageName(originalLanguage, options.lang) });
+      }
+    } else if (body.mode === "translation" && review.translated && review.source === "airbnb") {
+      note = t.viaAirbnb;
+    } else if (body.mode === "translation") {
+      note = translatedFromNote(body.codes || originalCodes(review), options.lang);
+    } else if (body.mode === "original" && review.translated && review.source === "airbnb") {
+      note = t.translatedByAirbnb;
     }
-    if (canTranslate) {
+    if (note) card.append(h("p", { class: "aviken-note", text: note }));
+    const apiTranslation = review.origin === "places-api" ? review.translations?.[options.lang]?.text : "";
+    const canToggle = review.origin === "places-api"
+      ? Boolean(apiTranslation && originalLanguage && apiTranslation.trim() !== String(review.originalText || "").trim())
+      : body.canToggle;
+    if (canToggle) {
+      const showingOriginal = body.mode === "original";
       card.append(h("button", {
         type: "button",
         class: "aviken-textbtn",
-        "data-action": "translation",
-        text: showingTranslation ? t.showOriginal : t.showTranslation,
+        "data-action": review.origin === "places-api" ? "translation" : "original",
+        "aria-pressed": showingOriginal ? "true" : "false",
+        text: showingOriginal ? t.showTranslation : t.showOriginal,
       }));
     }
     const visit = formatVisit(review.visitDate, options.lang);
@@ -649,10 +705,10 @@
     const report = httpsUrl(review.flagContentUri);
     if (report) links.append(h("a", { href: report, target: "_blank", rel: "noopener noreferrer", text: t.report }));
     if (links.childNodes.length) card.append(links);
-    if (review.hostReply) {
+    if (body.hostReply) {
       card.append(h("button", { type: "button", class: "aviken-textbtn", "data-action": "reply", text: t.hostReply }));
       card.append(h("div", { class: "aviken-reply", hidden: "hidden" }, [
-        h("p", { class: "aviken-text", text: review.hostReply }),
+        h("p", { class: "aviken-text", text: body.hostReply }),
       ]));
     }
     return card;
@@ -799,7 +855,7 @@
       return;
     }
     if (action === "more") {
-      const text = button.parentElement.querySelector(".aviken-text");
+      const text = button.parentElement.querySelector(".aviken-body");
       if (!text) return;
       const clamped = text.getAttribute("data-clamped") === "1";
       text.setAttribute("data-clamped", clamped ? "0" : "1");
@@ -817,12 +873,13 @@
       if (state.options.iframe && root._avikenSendHeight) root._avikenSendHeight();
       return;
     }
-    if (action === "translation") {
+    if (action === "translation" || action === "original") {
       const card = button.closest(".aviken-card");
       const id = card?.dataset.id;
       if (!id) return;
-      if (state.translated.has(id)) state.translated.delete(id);
-      else state.translated.add(id);
+      const set = action === "original" ? state.forceOriginal : state.translated;
+      if (set.has(id)) set.delete(id);
+      else set.add(id);
       render(root);
       return;
     }
@@ -871,6 +928,7 @@
       options,
       filter: options.source || "all",
       translated: new Set(),
+      forceOriginal: new Set(),
       data: null,
       reviews: [],
       seq: ++seq,

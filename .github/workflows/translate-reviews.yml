@@ -1,0 +1,33 @@
+name: Translate reviews
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fill missing translations with DeepL
+        run: node scripts/translate-reviews.mjs
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+      - name: Commit translations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reviews.json
+          if git diff --cached --quiet; then
+            echo "No translation changes."
+          else
+            git commit -m "Add missing review translations"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+          fi
