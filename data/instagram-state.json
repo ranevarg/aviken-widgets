@@ -3,6 +3,9 @@
   "hashtagId": null,
   "tokenExpiresAt": null,
   "accountError": null,
-  "hashtagError": null,
+  "hashtagError": {
+    "message": "(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.",
+    "code": 10
+  },
   "warning": null
 }

@@ -1,9 +1,400 @@
 {
   "_comment": "Accumulated public posts for #avikencabin and @aviken_cabin. The fetch workflow fills posts. Thumbnail files live in media/instagram/ because Instagram CDN links expire.",
-  "updatedAt": null,
+  "updatedAt": "2026-12-09T20:32:08.581Z",
   "hashtag": "avikencabin",
   "account": "aviken_cabin",
   "accountUrl": "https://www.instagram.com/aviken_cabin/",
   "hashtagUrl": "https://www.instagram.com/explore/tags/avikencabin/",
-  "posts": []
+  "posts": [
+    {
+      "id": "18103179023014901",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/857592658_18130811932858861_2180096726000537304_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wlGmZq9Gh_8Q7kNvwHQMxmX&_nc_oc=AdopMJ2b8zN9x94q-7gDCpurEiMq96tk6viW2_8N5ZQrtakPQfUawktKOFVKq6fYkKc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX13mpYSWJjknPrNJkkSH9WDFELYsTOFHwd94Ag_jN5JA&oe=6B1F97CA",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DepLQ8qFNVW/",
+      "caption": "As the wood stove begins to glow, the evening can unfold without a plan.\n\nWarm timber walls, the soft crackle of the fire, and nowhere else you need to be. Set the screens aside for a while. Let the day grow quiet.\n\nNo rush. Just warmth, stillness, and time to yourself.\n\nFind your quiet escape at Åviken Cabin: https://avikencabin.se/\n\n#avikencabin #slowliving #quiettravel #natuurhuisje",
+      "timestamp": "2026-10-18T17:03:54.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18103179023014901.jpg"
+    },
+    {
+      "id": "18085835414316412",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/847570163_18130473418858861_1852667952550135435_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SI1TBSeVKxQQ7kNvwHmfZ-9&_nc_oc=Ado57ovBwFeKC3C1GSyoBaM8pete53TEbz1EjQ55zVi9Oh-rbdQCwuwTSdXeO-1PikM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXXRCNiXmLXEzfwaHnX04v6m8TATE2PYz7TNYNC02vXaA&oe=6B1F7F17",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DekB04plp5V/",
+      "caption": "Some evenings ask nothing of you.\n\nStay a little longer. Let the fire settle into a steady glow, feel the warmth on your hands, and leave the plans for another day. At Åviken, doing less can be the loveliest part of a winter break.\n\nNo rush. Just firelight, quiet company, and time to be here.\n\nFind your slow escape: https://avikencabin.se/\n\n#avikencabin #slowliving #CabinStay #Schwedenurlaub",
+      "timestamp": "2026-10-16T17:05:15.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18085835414316412.jpg"
+    },
+    {
+      "id": "18034703147665967",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/849098134_18130152925858861_8305014047221270200_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e382qZANQ1MQ7kNvwG4vhrQ&_nc_oc=AdrljALsV_eJeqHOf5lFDtRo8FVR8ev4MeS7uftgo2ibhvbJ6FIXFn1G_gOPtOsziHo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWB1oDkGd0pWa3kFPPiYMhz31B8olXdF4gl4i6-M06GJw&oe=6B1F8261",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Dee4AcIERCq/",
+      "caption": "The sky decides when it dances. You just have to be there when it does.\n\nTonight it was green, rising over the treetops and folding slowly into the dark. One night gives the aurora a single chance. Three give you room for the clouds to part, the stars to come out, and the sky to open above the cabin.\n\nWe would never promise you the northern lights. The sky keeps its own plans, and that is part of what makes them worth waiting for. What we can promise is a very dark sky, very few lights, and a warm cabin to come back to.\n\nNo rush. Some things are worth waiting for.\n\nhttps://avikencabin.se/\n\n#avikencabin #NorthernLights #WinterInSweden #Schwedenurlaub",
+      "timestamp": "2026-10-14T17:03:19.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18034703147665967.jpg"
+    },
+    {
+      "id": "18142967917599732",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/830872537_18127991938858861_1031975575439065082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JImhCM8IKvsQ7kNvwF7XPGA&_nc_oc=AdrS7222V7jL3V7rvoh7imULtFQ-Vm-9pgja9LbjnVD0F8oPG8Nc6I74dHFbZiJlZF4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW7eFASJlsBm3ZotkqT7LnOpPabZ1uRV-lhG42nzLiWxA&oe=6B1F9DED",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Dd602fkG0l7/",
+      "caption": "The first crisp mornings have arrived at Åviken.\n\nFrost rests quietly on the grass as the red cabin catches the early light. Inside, coffee warms your hands while the forest slowly wakes beyond the window.\n\nNo rush. Just a gentle beginning, a deep breath, and the promise of a day spent outside at your own pace.\n\nCome find the luxury of time in Swedish Lapland.\n\nhttps://avikencabin.se/\n\n#avikencabin #slowliving #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-30T17:03:21.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18142967917599732.jpg"
+    },
+    {
+      "id": "18073777052727123",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/829432604_18127692784858861_393944244664524065_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pbLbP7XNHbYQ7kNvwFznwBc&_nc_oc=AdqWqk8_b7j8ACve1ZZZmewK_vjTnA75JDwZRobDugLvnRo1Rnr53twRWf6TdsJfuXw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW9Fd2bqZZMEdVSY_6SIPWZuMflJrsecKWMLyA9Wyczhw&oe=6B1FA56B",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Dd1rRO4FHxG/",
+      "caption": "The morning arrives softly at Åviken.\n\nMist rests above the lake, the water holds the pale autumn light, and the forest seems to belong to no one but itself. For a little while, there is nothing to follow and nowhere else to be.\n\nNo rush. Just stillness, cool air, and the quiet feeling of having the woods all to yourself.\n\nTake a breath and find your quiet escape in Swedish Lapland.\n\nhttps://avikencabin.se/\n\n#avikencabin #slowtravel #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-28T17:03:01.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18073777052727123.jpg"
+    },
+    {
+      "id": "18154856839518468",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/825978683_18127355644858861_4472908738511002126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fv8-aw8UIkcQ7kNvwE1-NmK&_nc_oc=AdrlhcFHOGGwo_NpgC5pUE0lZrq5F8-e0jREFhcNJxJGrAak_yD84dFoysnjARG4Ob0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUMKyeJjiw3diLIq77FvMKP7OTwqZP6MMsBeDvlZ2iaPQ&oe=6B1F7402",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Ddwhq-vIB51/",
+      "caption": "The lake holds the sky in perfect stillness.\n\nClouds drift above the trees, reflections rest on the water, and the world seems to soften around you. Here at Åviken, there is no need to fill every moment. Sit quietly. Watch the light change. Let the day unfold at its own pace.\n\nNo rush. Just open sky, calm water, and time to breathe.\n\nFind your quiet escape at https://avikencabin.se/\n\n#avikencabin #lakesideretreat #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-26T17:03:18.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18154856839518468.jpg"
+    },
+    {
+      "id": "18148366177591236",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/820000016_18127030135858861_6444332709268745373_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=atzj6IWtQrcQ7kNvwEzmEdn&_nc_oc=AdqqaiibFBfwDImjtMU_x17GNyShWU-pKZh4tc4MPj0phmwgsPbA9bMfjEop4n9UAJA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUHTOhfSWmARgGxYaM4_H7-pThtlvbLBs5PLCGYb5ea-g&oe=6B1F7EFD",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DdrYErOlAx-/",
+      "caption": "Late September has its own quiet beauty.\n\nThe leaves are turning gold, the air feels cool against your skin, and the forest path near Åviken Cabin leads gently through the trees. No destination to reach. No pace to keep.\n\nJust the soft crunch of gravel, the scent of autumn, and a trail that asks nothing of you.\n\nNo rush. Just a little more space to breathe.\n\nFind your quiet escape: https://avikencabin.se/\n\n#avikencabin #autumninsweden #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-24T17:03:12.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18148366177591236.jpg"
+    },
+    {
+      "id": "18096031313106209",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/820221648_18126711265858861_7038964708281653606_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xJwAAFQLh0AQ7kNvwHtW_PC&_nc_oc=Adr4rgx9CUUOYFeMmr8L6xxD6t2851gcvAjiFv6C4gW9fETWp8iJC7CaXvnpeKA5ynw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUU8Z2-f3TVUwfGFUDdrYNA9wxMGQfRSdA36IAYj2EslQ&oe=6B1F7A69",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DdmOfKDlMLk/",
+      "caption": "The first half hour of the day belongs to you.\n\nAt Åviken, the lake meets the morning in soft light. Mist rests above the water, the reeds catch the first golden glow, and the forest remains quiet at the edge of the shore.\n\nNo alarm. No plans. Just a warm cup in your hands, cool autumn air, and a little more space to breathe before the world begins.\n\nThis is the luxury of time. A slow beginning, entirely your own.\n\nFind your quiet autumn escape: https://avikencabin.se/\n\n#avikencabin #autumnescape #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-22T17:03:15.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18096031313106209.jpg"
+    },
+    {
+      "id": "18367933795243776",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/811236269_18125624500858861_271298739675463562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qqy4Q131BR8Q7kNvwF0WKIf&_nc_oc=AdoDN_M6VgqDanWDSz-fdhegHWg76nw49uGdlYkPoLFO1oWI9_4b-vBHP4VPDmbrdxI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW4ntAcl5JQycvV-3JqBgMJEtts9W4luN9nMCO8XtfGww&oe=6B1FA3C0",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DdUNHy5lLLt/",
+      "caption": "Morning arrives softly in the forest.\n\nMist rests between the pine trees while the first light touches the path, the moss and the golden leaves. The air is cool and still. Somewhere nearby, the cabin is waking slowly too.\n\nTake a quiet walk before the day begins. No plans. No rush. Just the gentle sound of the forest, the scent of pine and a little more space to breathe.\n\nThis is the luxury of time at Åviken Cabin.\n\nFind your quiet escape: https://avikencabin.se/\n\n#avikencabin #swedishlapland #natururlaub #natuurhuisje",
+      "timestamp": "2026-09-15T17:04:59.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18367933795243776.jpg"
+    },
+    {
+      "id": "18129621406707854",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/806884942_18125172151858861_2481556149706039931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Tzce59JyqcUQ7kNvwETMCUz&_nc_oc=Adqju6biLj9uiAk_17pCWUDdkbhFPA9M7LhcEx6aiutKWooUfQhAgI1FyqgP41BMIGs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV-QYYeX8JvlNy6WJqn1HAAjbuMKu5k3eQ18EQwReCGEw&oe=6B1F8527",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DdMegf3myrV/",
+      "caption": "The first golden days of autumn have arrived.\n\nCrisp air, fallen leaves, and a quiet path winding through the changing woodland. Here near Åviken Cabin, the forest offers no schedule and asks nothing of you. Just a gentle walk, the soft sound of leaves beneath your feet, and time to breathe more deeply.\n\nNo rush. Just the peaceful rhythm of nature.\n\nFind your quiet escape in Swedish Lapland:\nhttps://avikencabin.se/\n\n#avikencabin #autumninsweden #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-12T17:03:03.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18129621406707854.jpg"
+    },
+    {
+      "id": "18078458801359010",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/802561831_18124848529858861_6771431517735226688_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Z2TKJFW14eEQ7kNvwFCv2yD&_nc_oc=AdqG2TZRpZLj2rzJF6PSG_IJLsf27RNu6cSRmzUi1mfUarmFfNdDzJFn6mtoQcnjzBw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVlxeEGXMyxOsE7eFvwr8hycIYsKQbbeULaQHV1SWO3hw&oe=6B1F942B",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DdHVCP8lIyS/",
+      "caption": "The first crisp mornings of autumn arrive softly at Åviken Cabin.\n\nA thin touch of frost rests on the grass, the red cabin catches the early light, and the quiet forest stands gently around it. Inside, the day can begin slowly : with warm coffee, timber walls, and nowhere else you need to be.\n\nNo rush. Just stillness, fresh air, and the gentle rhythm of the season turning.\n\nCome find your quiet autumn escape in Swedish Lapland.\n\nhttps://avikencabin.se/\n\n#avikencabin #autumncabin #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-09-10T17:03:40.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18078458801359010.jpg"
+    },
+    {
+      "id": "18113630354323458",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/786166761_18122094415858861_4313198727231654318_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fseMdDC9PJsQ7kNvwHOQEoq&_nc_oc=Adq66SV8D1vxolyEdHsEQZvrH7fApAIFE5W7ayM_De-xlZox2_P1_uNoMeEo0-aTR6o&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWkYuxH9zWpQU9mq4Ouq1W5TgAI9UQunJ8xZGlRiprorg&oe=6B1F9BA0",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DcZMYxynYFj/",
+      "caption": "The first golden days of autumn arrive softly at Åviken.\n\nBirch leaves catch the evening light, the lake holds the forest in still reflection, and the open space around the cabin seems to make room for a slower rhythm. A quiet walk. Coffee by the water. An evening with nothing planned.\n\nNo rush. Just stillness, fresh air, and time to be together.\n\nDreaming of a peaceful autumn weekend by the lake? Check our live availability and find your quiet escape:\nhttps://avikencabin.se/\n\n#avikencabin #autumnescape #Schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-08-23T19:03:27.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18113630354323458.jpg"
+    },
+    {
+      "id": "17885673564681443",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/784215311_18121917244858861_7494137578603821591_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0TkgsaCTymkQ7kNvwH_oPjM&_nc_oc=AdqavTgxhsrFwTJuwvahHwQy2bVF2-TEqBizADGWFhRgeFax7EVWXj47YZsPhNHVdq8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV_FS5atIyKPCcgq1jYag-zuhdAqbADyHIrkgufFUbgpw&oe=6B1F8DF9",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DcWZ7QeG2F-/",
+      "caption": "The last warm light of summer lingers between the pines.\n\nThe evening air has turned cooler now. Soon, the forest will grow quiet beneath the first touch of frost, but tonight the sky is still glowing with fire : deep pink, soft orange, and gold fading slowly into dusk.\n\nNo rush. Just the gentle shift of the seasons, the scent of pine, and a stillness that asks nothing of you.\n\nCome spend a quiet evening at Åviken Cabin, where summer gives way to autumn one peaceful moment at a time.\n\nhttps://avikencabin.se/\n\n#avikencabin #slowliving #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-08-22T17:03:39.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17885673564681443.jpg"
+    },
+    {
+      "id": "17945838972269588",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/778291842_18121596289858861_6797232232212837018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gyXGDK1hAkQQ7kNvwEkXQOq&_nc_oc=AdqLkJ-ujnw43YHH3wip0gVcclJXMkGzc7x9bZnlNr7syY-BGqzCH6_Sti7XFshRMzk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUeKoshZD37LLk6q6uQ2oK3UCgUgrylmE2kIKrVl-HySQ&oe=6B1F79BD",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DcRQdZpnJfg/",
+      "caption": "Golden trees reflected in still water.\n\nTwo rustic stools waiting by the lake.\n\nPause.\nBreathe.\nListen to the quiet change of autumn at Åviken Cabin. 🍂\n\nhttps://avikencabin.se/\n\n#avikencabin #autumnescape #slowtravel #schwedenurlaub",
+      "timestamp": "2026-08-20T17:04:43.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17945838972269588.jpg"
+    },
+    {
+      "id": "18178499848422547",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/778380974_18121163122858861_2533258370718242400_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=R_qvX-tELzwQ7kNvwENUAhD&_nc_oc=AdqNKJ1K1zlV4YzjLMeUzqb3ro8EkwhTPrmfNREQa9AzyNpMRU5dyjuzIzFobdHCCNc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWwzRNIZlPXVWtKqlBYaGVPQ-c1itCUnw4F97uN3qTU_g&oe=6B1F93F2",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DcMGicXnNvJ/",
+      "caption": "The forest is beginning to turn.\n\nCrisp air. Golden leaves underfoot. The soft sound of woodchips along the trail.\n\nAt Åviken, the path leads quietly through the trees: towards a red cabin, a warm cup of something, and the stillness of Swedish Lapland.\n\nNo rush.\nJust breathe. 🍂\n\nhttps://avikencabin.se/\n\n#avikencabin #cabinlife #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-08-18T17:02:10.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18178499848422547.jpg"
+    },
+    {
+      "id": "17984697545867303",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/774970407_18120580780858861_1685735559347353334_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=j4Vw5r06jagQ7kNvwEk0Sfr&_nc_oc=Adrkue-lZMLFYP1eGv134HTrs4Ys_WaCz-ARgxB4khOciHzT9YRCMY5CbkFqPbkrzUQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUmFum4ZuzTCjtBSVZBcjjM5k6VGkfaSTh2AE1yAdE5hQ&oe=6B1F9898",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DcEYZJ3EbpS/",
+      "caption": "As September draws near, the evenings grow quiet and cool.\n\nA warm fire. Crackling logs. Golden light against the deep northern forest.\n\nNo rush. Just stillness, good company, and the gentle rhythm of flames. 🔥🍂\n\nhttps://avikencabin.se/\n\n#avikencabin #slowliving #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-08-15T17:03:55.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17984697545867303.jpg"
+    },
+    {
+      "id": "17892627807398404",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/771814722_18120019486858861_5004633621256231654_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=INR__uP6t_wQ7kNvwFmqbNS&_nc_oc=AdoGuzQxrhfIg3ilPFkidfS8MTU1_4YHxm_25StY7txRhnzKYQoYd6NAAM9E3PRvMsY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWbEg87d0lbqpMfyl9pF2ZUDIIyHIHnO0_IIpfzr3Vgtw&oe=6B1FA3B2",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Db8psR4mtA8/",
+      "caption": "The first crisp evenings of September are waiting. 🍂\n\nHere, the firewood is stacked and sheltered beside the cabin: each log ready for a quiet fire, warm hands, and the soft sound of flames in the stillness of Swedish Lapland.\n\nNo rush. Just the gentle rhythm of preparing for autumn.\n\nhttps://avikencabin.se/\n\n#avikencabin #cabinlife #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-08-12T17:01:10.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17892627807398404.jpg"
+    },
+    {
+      "id": "18098730482573071",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/771400981_18119517700858861_2792012439724605486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Dj-UmVdlf6AQ7kNvwHOtdfT&_nc_oc=Adqx7a7YkCQMQyk2uf4SKzx2ylmnB8C82UQX7zD6m_SN-2qteqdHh8BJ7m6GAETrDJo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV7Kbe0bt53gkhqhsN8UdoCCGepuuLXf55rJL9OU8XuNw&oe=6B1F9FDF",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/Db07dzolsG1/",
+      "caption": "The evening air turns crisp.\n\nLate August. September. A fire glowing in the wood stove, dry logs crackling softly, and the handcrafted cabin warming around you.\n\nOutside, the forest settles into autumn darkness.\nInside, there is only warmth, stillness, and time to unwind. 🍂🔥\n\nFind your quiet escape: https://avikencabin.se/\n\n#avikencabin #cabinlife #ferienhaus #natuurhuisje",
+      "timestamp": "2026-08-09T17:02:32.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18098730482573071.jpg"
+    },
+    {
+      "id": "18119132995894790",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/755951785_18117651235858861_4357016558857757946_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JXW-BWbAQSIQ7kNvwHuKmCW&_nc_oc=Adq-j7RbJD_JxjL1dK9Yr35uZOUWyQPhEod9c9zEWT5bcZt2UjLd0YH30hfeEj5rx-c&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWjBKUXYhhyirfWInhUkE5F73KL51skSXTg8hHxvmSyEQ&oe=6B1FA82F",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DbYgFthm68d/",
+      "caption": "Golden light lingers over the glassy water, and the world goes wonderfully still. July evenings in Swedish Lapland move at their own gentle pace. Watching the sun dip behind the treeline while the reeds sway in the soft evening breeze. Just breathe, listen to the absolute quiet, and let time slow down. https://avikencabin.se/ #avikencabin #slowliving #visitsweden #ferienhaus",
+      "timestamp": "2026-07-29T16:04:56.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18119132995894790.jpg"
+    },
+    {
+      "id": "18128074420646874",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/755386011_18117339103858861_7844009576501550712_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F9EZoVHAg94Q7kNvwFq2STG&_nc_oc=Adocu13BM5jG0llgYIRKwPiMdBzyhCRaQYHfVc9YUF5tmI3tEHSV7Na1aitv_LIq9-s&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUxI6w1TnRRF7XAta8Qf8U3yyYRu1OfIdLOhvkMk3xBGg&oe=6B1F9172",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DbTc_8BFBsL/",
+      "caption": "Long, bright summer evenings. The crackle of the open fire, fresh corn and vegetables sizzling over glowing embers, and time standing completely still under the endless northern sky. There is a special kind of magic in cooking outdoors, surrounded by the quiet forests of Swedish Lapland. No rush. Just good food and simple moments. Book your nature escape at https://avikencabin.se/ #avikencabin #slowliving #visitsweden #schwedenurlaub",
+      "timestamp": "2026-07-27T17:01:41.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18128074420646874.jpg"
+    },
+    {
+      "id": "18108812141108152",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/755810037_18117007609858861_7059428444280782363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FWQS8ZeQJcgQ7kNvwGKCbCS&_nc_oc=AdobU1DtQy0D-6_3R4tcUOAzjNpDeeo_aw3AKC4gbD3_HE4LxcOuOXz9pZcBO-QVACk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUT2CyiuMqblm6NW1ru4XnHzXVTTftNYTJ11Sd2hbuYMQ&oe=6B1F7F1C",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DbOTbAmoKRV/",
+      "caption": "A warm summer afternoon by the water.\n\nThe sun reflecting off the calm lake, tall pines standing completely still, and the deep quiet of Swedish Lapland.\n\nNo rush. Just the gentle rhythm of nature.\n\nhttps://avikencabin.se/\n\n#avikencabin #slowliving #ferienhaus #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-07-25T17:01:48.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18108812141108152.jpg"
+    },
+    {
+      "id": "17971947921079622",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/744858621_18114646696858861_8779799937507210824_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FD4bWEBQGY0Q7kNvwEpUdnf&_nc_oc=Adp0wRY40pqibL3B7YpgxuSABJEg9jPgHgXT4vcn3_XY0mMXB0mXQ5c9xF82hTvVD3I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU535lnsUzsJ6iKdC2t8gelOyt_W6URMx130ydZri_BMA&oe=6B1F9CB1",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DaqQmuollHO/",
+      "caption": "The world is twice as beautiful when it stands still.\n\nAt Åviken, the lake becomes a perfect mirror, blurring the line between the deep blue sky and the quiet water. No wind. No noise. Just the gentle rhythm of the clouds passing by and the reflection of the birch trees watching over the shore.\n\nIt is a moment to breathe deeply and simply exist.\n\nExperience the magic of a Swedish Lapland summer. It is waiting for you.\n\nhttps://avikencabin.se/\n\n#avikencabin #slowliving #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-07-11T17:04:33.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17971947921079622.jpg"
+    },
+    {
+      "id": "18168663988386698",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/731442452_18114301063858861_7457228483770317284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ADlnWD07xAUQ7kNvwF5cAco&_nc_oc=Adon2u2k_aJdiuBaAfy13UsV8QUmPh2Oaf1IzLmHfgPpqtJonGuwolOYJ3F87mk3yP8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXF5E8BwYPJRt0yVXo-T_pKwIqMAusvdaHQEKx4DsDpQw&oe=6B1F96D0",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DalGwVmka5n/",
+      "caption": "The scent of warm pine and the soft creak of the wooden porch.\n\nWelcome to Åviken. Here, the rhythm of the day is dictated only by the sun filtering through the birch trees and the gentle crackle of the firepit as evening settles in.\n\nOur little red cabin is more than just a place to stay. It is a sanctuary designed for slow mornings and quiet reflection. A place where the air is clear, the forest is your neighbor, and the silence is a gift.\n\nTake a breath. There is no rush here. \n\nBook your summer retreat at https://avikencabin.se/\n\n#avikencabin #cabinlife #schwedenurlaub #natuurhuisje",
+      "timestamp": "2026-07-09T17:02:16.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18168663988386698.jpg"
+    },
+    {
+      "id": "18106099667517236",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/729479796_18113049775858861_650207528620557810_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2wOTIio8x-IQ7kNvwGRFZkm&_nc_oc=AdrznhxDX-8f8seYM0DUTYJJzK7DVkBPUnVYhQm87tP6LEFbISkz2SSmSI7eOJqdiiw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVTTDgcSEb8v-XXcu5xWUSb1wYIEHL9SafUmpzljymvfg&oe=6B1F7827",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DaTFZvyFO7f/",
+      "caption": "The sky turns into a canvas of soft pinks and purples, reflecting perfectly on the still water of the lake. \n\nA summer evening at Åviken Cabin is best spent right here, by the firepit. No rush. Just the sound of the crackling wood and the gentle rustle of leaves as the sun slowly dips behind the trees. \n\nIt’s about the simple things. The warmth of the fire, the cool evening air, and the peace that comes with watching the day turn into a long, golden dusk. This is the rhythm of life in Lapland: slow, intentional, and quiet.\n\nTake a breath and find your own moment of harmony.\n\nPlan your summer getaway:\nhttps://avikencabin.se/\n\n#avikencabin #schwedensommer #slowliving #zomerinzweden",
+      "timestamp": "2026-07-02T17:04:07.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18106099667517236.jpg"
+    },
+    {
+      "id": "18169765744431920",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/735003405_18112488358858861_1689900114311027977_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gTDKoon0xb8Q7kNvwGrM6HC&_nc_oc=Adr3OHYdk5sqndZnFQlOMeaMfHNNELhnu4lCrTNrTom4x1arvIDEjXyx8X73wsAXkUY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXEaeWJPDKZ8k7OLUUP3n8bhBaYhRkgjCHw1FXQm1aYrg&oe=6B1F73AB",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DaLXDHzFcXS/",
+      "caption": "This is the taste of a Swedish summer evening.\n\nBaby potatoes sizzling on the griddle over an open fire. The smoke drifting through the pines. A cold drink in hand as the sun refuses to set.\n\nNo fancy restaurants. No reservations. Just the honest pleasure of cooking outdoors while the forest keeps you company.\n\nSimple. Slow. Summer.\n\nCome taste the stillness: https://avikencabin.se/ 🥔🔥🌲\n\n#avikencabin #schwedensommer #buitenkoken #outdoorcooking",
+      "timestamp": "2026-06-29T17:04:05.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18169765744431920.jpg"
+    },
+    {
+      "id": "18114661589499578",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/729736688_18111178294858861_2663303563424122515_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=x3QQp-tGwPYQ7kNvwHpKzCO&_nc_oc=AdrbKDUk4uQM1FidiwktRDeG_OM6lCg9H7PGsSKOsUfAwpLOtrK6Gg8Id_CkVi8hybE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXE00Lqq4hMs8PggqKtJgYBrQ9qN1tAf1i8Lkn8zCiLmw&oe=6B1F7461",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DZ5VT3PlGdT/",
+      "caption": "No alarm. Just the soft, golden light filtering through the timber walls. In the city, the day starts with a jolt. Here in Åviken, it begins with a breath. It's a silence that feels like a warm blanket. You might hear the distant crackle of wood or the soft sigh of the forest, but that’s it. No rush. No schedule. Just the luxury of waking up when your body is ready. The silence is waiting. https://avikencabin.se/ #swedishlapland #visitnorrbotten #discoversweden #laplandsweden",
+      "timestamp": "2026-06-22T17:02:32.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18114661589499578.jpg"
+    },
+    {
+      "id": "17918585013391880",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/728613672_18111012259858861_7662316142744383733_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UyJOOdmihb4Q7kNvwFV8SNN&_nc_oc=AdrFhEYntd1fvIYHVA90uLt59Ft1Rq1eGg0sAw-n7m7vq8oIPHJ_SisUUCghDPw8k00&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUyRzA1TRnW8N4UFshlbTLKZTqs4j6BYnHN0vrvePJb3w&oe=6B1F9FD0",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DZ2zyXfFmNx/",
+      "caption": "There is a specific kind of magic that happens before the world fully wakes.\n\nCan you hear that? It is the sound of absolute stillness. This morning at Aviken Cabin, the lake is wrapped in a soft, misty blanket, waiting for the first light to break through the trees.\n\nWe call this the Art of the Slow Morning. It is a ritual of silence: waking up without an alarm, feeling the cool air on your skin, and watching the mist dance over the water while the coffee brews. No rush. No noise. Just the rhythm of nature and the luxury of time. \n\nIn the fast pace of daily life, we often forget how healing a quiet morning can be. Here, the silence isn’t empty; it’s full of peace.\n\nFind your rhythm and embrace the slow morning with us.\n\nBook your escape: https://avikencabin.se/\n\n#avikencabin #swedishlapland #slowliving #natureescape",
+      "timestamp": "2026-06-21T17:31:27.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/17918585013391880.jpg"
+    },
+    {
+      "id": "18108451321897119",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/725151757_18110295265858861_9059981175478545805_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7Ka-6Q2M5XMQ7kNvwF377-k&_nc_oc=AdrG8WJ7WB57dMf6evqHFgyyvtsAeZMOQ76LvAA2XSXhv76iEOY9IS9JQeukLko3YLs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUE7Kc9dpmD8m4PRGglZMXZpPuiRcuA-MR0ye2LvTSaHw&oe=6B1F7FEE",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DZsdccTGtO9/",
+      "caption": "The world holds its breath.\n\nNo ripples. No rush. Just a perfect mirror of the sky, painted in hues of soft pink and deep violet.\n\nHere, silence isn't empty. It's full. It is the weight of the forest and the stillness of the water meeting at the horizon. \n\nA quiet invitation to simply exist.\n\nhttps://avikencabin.se/\n\n#avikencabin #swedishlapland #slowliving #natureescape",
+      "timestamp": "2026-06-17T17:03:49.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18108451321897119.jpg"
+    },
+    {
+      "id": "18105563066061993",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/721757624_18109964137858861_4429883865379779603_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=y5-Luo9CzEAQ7kNvwGvmweY&_nc_oc=Adrgr-w5IqWSxtNUUhajijFOwjGALFKG0zwE4POsgg_NumEi9sc1ECQtzRi0CNLRne8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX4TUqI-lN-UiPSHGUsdFNf_Jqj6VL2DmaUepCpnvCILA&oe=6B1F9264",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DZnT9BpoEuw/",
+      "caption": "Hear that?\n\nThe soft crunch of hooves on moss. The quiet breath of the forest. \n\nA herd of reindeer wanders slowly through the birch trees, their presence a gentle reminder of the ancient rhythms of Lapland. \n\nNo rush. No noise. \n\nJust a shared moment of curiosity between you and the wild. \n\nThis is the stillness we promised. ✨🦌\n\nPlan your escape: https://avikencabin.se/\n\n#avikencabin #swedishlapland #natureescape #schwedenurlaub",
+      "timestamp": "2026-06-15T17:04:41.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18105563066061993.jpg"
+    },
+    {
+      "id": "18477086416097171",
+      "mediaType": "IMAGE",
+      "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/723988398_18109807795858861_4056505031492720643_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7rXWVfnKLx4Q7kNvwGD4ReG&_nc_oc=AdpHDGY8aqNvLK5FFSoKAviaPDp_4n8wvL7zKHl5mP6hL7085Py-Fv2sqirNEdnpR9k&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uYyDa35Wjgs1MgTQ_50-aw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyMLgrVRDjHu_6S6LWhkwETAeNAEOJZSCBQ3m8HLNtPQ&oe=6B1F928A",
+      "thumbnailUrl": null,
+      "permalink": "https://www.instagram.com/p/DZkvMYqkcZP/",
+      "caption": "The world is still asleep.\n\nOnly the soft mist rising from the lake and the first golden rays of the sun keep you company. \n\nCan you hear that?\n\nThe silence. \n\nIt’s the kind of morning where the air feels new and the day belongs entirely to you. No rush. Just you, the coffee, and the rhythm of the forest.\n\nExperience the magic of a Swedish morning at Aviken Cabin. \n\nBook your escape here: https://avikencabin.se/\n\n🌲✨\n\n#avikencabin #swedishlapland #slowliving #natureescape",
+      "timestamp": "2026-06-14T17:04:59.000Z",
+      "via": [
+        "account"
+      ],
+      "localMedia": "media/instagram/18477086416097171.jpg"
+    }
+  ]
 }
