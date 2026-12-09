@@ -261,7 +261,7 @@ De schemalagda jobben körs på `main` efter att den här ändringen är mergad.
 
 Workflowet **Deploy GitHub Pages** publicerar `main` till `https://ranevarg.github.io/aviken-widgets/`.
 
-Första gången behöver du slå på Pages: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Utan det steget blir deploy-workflowet rött. När en hämtning committar ny data körs deploy igen, så widgetarna på sidan uppdateras.
+Första gången behöver du slå på Pages: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Utan det steget blir deploy-workflowet rött. En hämtning committar med Actions-token, och en sådan push startar inte andra workflow. **Deploy GitHub Pages** körs därför när **Fetch Instagram**, **Fetch Google reviews** eller **Translate reviews** har lyckats, och publicerar då senaste `main`.
 
 Om `main` är skyddad så att GitHub Actions inte får pusha, kan datajobben inte spara JSON-filerna. Tillåt då `github-actions[bot]` att skriva till `main`, eller stäng av den begränsningen för det här repot.
 
