@@ -1,0 +1,86 @@
+.aviken-sky {
+  --aviken-accent: #2f5d50;
+  color: inherit;
+  font: inherit;
+  line-height: 1.45;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.aviken-sky *,
+.aviken-sky *::before,
+.aviken-sky *::after { box-sizing: border-box; }
+
+.aviken-sky[data-theme="light"] { color: #1c1917; color-scheme: light; }
+.aviken-sky[data-theme="dark"] { color: #f4f1ea; color-scheme: dark; }
+
+.aviken-sky h2,
+.aviken-sky h3,
+.aviken-sky p { font: inherit; margin: 0; }
+
+.aviken-sky h2 { font-size: 1.35rem; font-weight: 650; line-height: 1.2; }
+.aviken-sky h3 { font-size: 1rem; font-weight: 650; margin-bottom: 8px; }
+
+.aviken-sky .aviken-sky-place { margin: 4px 0 14px; opacity: 0.75; }
+
+.aviken-sky .aviken-sky-panel,
+.aviken-sky .aviken-sky-night,
+.aviken-sky .aviken-sky-day {
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 14px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.aviken-sky .aviken-sky-panel { padding: 14px; margin: 0 0 14px; }
+
+.aviken-sky .aviken-sky-chance {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 650;
+  background: color-mix(in srgb, var(--aviken-accent) 18%, transparent);
+}
+
+.aviken-sky .aviken-sky-chance[data-chance="high"] { background: color-mix(in srgb, var(--aviken-accent) 55%, transparent); }
+.aviken-sky .aviken-sky-chance[data-chance="good"] { background: color-mix(in srgb, var(--aviken-accent) 35%, transparent); }
+.aviken-sky .aviken-sky-chance[data-chance="bright"] { background: color-mix(in srgb, #c4a15a 45%, transparent); }
+
+.aviken-sky .aviken-sky-copy { max-width: 62ch; }
+.aviken-sky .aviken-sky-facts { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; font-size: 0.92rem; }
+.aviken-sky .aviken-sky-facts span { opacity: 0.85; }
+
+.aviken-sky .aviken-sky-nights,
+.aviken-sky .aviken-sky-days {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.aviken-sky .aviken-sky-nights { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.aviken-sky .aviken-sky-days { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.aviken-sky .aviken-sky-night,
+.aviken-sky .aviken-sky-day { padding: 10px; min-width: 0; }
+
+.aviken-sky .aviken-sky-date { display: block; font-size: 0.85rem; opacity: 0.75; }
+.aviken-sky .aviken-sky-night strong,
+.aviken-sky .aviken-sky-temp { display: block; margin-top: 4px; font-weight: 650; }
+.aviken-sky .aviken-sky-meta { display: block; margin-top: 2px; font-size: 0.85rem; opacity: 0.8; }
+
+.aviken-sky .aviken-sky-icon { width: 32px; height: 32px; display: block; margin-bottom: 4px; }
+.aviken-sky .aviken-sky-icon svg { width: 32px; height: 32px; display: block; }
+
+.aviken-sky .aviken-sky-foot {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  opacity: 0.7;
+}
+
+.aviken-sky :focus-visible { outline: 2px solid var(--aviken-accent); outline-offset: 2px; }
+
+@media (max-width: 720px) {
+  .aviken-sky .aviken-sky-nights,
+  .aviken-sky .aviken-sky-days { grid-template-columns: 1fr; }
+}

@@ -101,6 +101,27 @@ Gör en inbäddning per språkversion av sidan och sätt `lang` till `en`, `sv`,
 
 Omdömet visas på sidans språk (`sv`, `en`, `de`, `nl`). Är texten redan på det språket visas originalet. Annars visas översättningen, med en rad som ”Översatt från tyska” och knappen ”Visa original”. Texter som Airbnb redan hade översatt till engelska märks ”Översatt (via Airbnbs engelska översättning)”. Datum och knappar följer samma språk.
 
+## Himlen över Åviken
+
+Widgeten visar norrskenschans och väder för stugan i Ängesträsk (66,0086° N, 22,1628° Ö). Ett jobb hämtar gratisdata varje timme och skriver `data/sky.json`. Väder och moln kommer från MET Norway Locationforecast, mörkret från MET Norway Sunrise, och norrskenet från NOAA SWPC (OVATION och Kp-prognosen). Open-Meteo används inte.
+
+I maj, juni och juli står det att nätterna är ljusa, utan en procentsiffra. Övriga nätter får en chans i ord: låg, möjlig, god eller hög. Moln under de mörka timmarna drar ner chansen.
+
+Script:
+
+```html
+<div id="aviken-sky"></div>
+<script src="https://ranevarg.github.io/aviken-widgets/widgets/sky.js" data-target="#aviken-sky" data-lang="sv" data-theme="light" data-accent="#2f5d50"></script>
+```
+
+Iframe:
+
+```html
+<iframe title="Himlen över Åviken" src="https://ranevarg.github.io/aviken-widgets/widgets/sky.html?lang=sv&theme=light&accent=%232f5d50" style="width:100%;border:0;height:720px" loading="lazy"></iframe>
+```
+
+`lang` är `sv`, `en`, `de` eller `nl`. Jobbet heter **Fetch sky** och körs en gång i timmen. Om en källa inte svarar behålls den förra prognosen, och jobbet avslutas ändå utan fel så att sidan kan publiceras. Efter en lyckad körning publicerar **Deploy GitHub Pages** senaste `main`.
+
 ## Lägga till omdömen
 
 Airbnb och Booking.com har inget öppet API för omdömen. De skrivs in för hand i [`data/reviews.json`](data/reviews.json). Filen är redan fylld med gästomdömen från den 8 december 2026. Google kan ligga i samma fil, och kan dessutom hämtas automatiskt (se nästa avsnitt). Jobbet slår ihop API-svaret med den här filen och visar ett Google-omdöme bara en gång om texten redan finns.
@@ -261,7 +282,7 @@ De schemalagda jobben körs på `main` efter att den här ändringen är mergad.
 
 Workflowet **Deploy GitHub Pages** publicerar `main` till `https://ranevarg.github.io/aviken-widgets/`.
 
-Första gången behöver du slå på Pages: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Utan det steget blir deploy-workflowet rött. En hämtning committar med Actions-token, och en sådan push startar inte andra workflow. **Deploy GitHub Pages** körs därför när **Fetch Instagram**, **Fetch Google reviews** eller **Translate reviews** har lyckats, och publicerar då senaste `main`.
+Första gången behöver du slå på Pages: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Utan det steget blir deploy-workflowet rött. En hämtning committar med Actions-token, och en sådan push startar inte andra workflow. **Deploy GitHub Pages** körs därför när **Fetch Instagram**, **Fetch Google reviews**, **Translate reviews** eller **Fetch sky** har lyckats, och publicerar då senaste `main`.
 
 Om `main` är skyddad så att GitHub Actions inte får pusha, kan datajobben inte spara JSON-filerna. Tillåt då `github-actions[bot]` att skriva till `main`, eller stäng av den begränsningen för det här repot.
 

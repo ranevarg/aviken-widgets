@@ -1,0 +1,39 @@
+name: Fetch sky
+
+on:
+  schedule:
+    # Once an hour. MET Norway asks callers not to refetch inside Expires,
+    # which is about 30 minutes, so this stays at or below that pace.
+    - cron: "15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sky
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Fetch sky forecast
+        run: node scripts/fetch-sky.mjs
+      - name: Commit forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sky.json
+          if git diff --cached --quiet; then
+            echo "No sky data changes."
+          else
+            git commit -m "Update sky forecast"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+          fi
