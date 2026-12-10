@@ -24,6 +24,14 @@
         high: "Hög chans till norrsken i natt.",
       },
       clouds: "Täta moln dämpar chansen.",
+      darkFrom: "Mörkt från ca {start} till {end}",
+      neverDark: "Det blir inte riktigt mörkt i natt.",
+      activity: "Norrskensaktivitet: {level} (Kp {kp})",
+      activityLow: "låg",
+      activityPossible: "måttlig",
+      activityGood: "god",
+      activityHigh: "hög",
+      dirs: ["N", "NÖ", "Ö", "SÖ", "S", "SV", "V", "NV"],
       dark: "Mörkt",
       best: "Bäst",
       polar: "Polarnatt. Solen stannar under horisonten.",
@@ -57,6 +65,14 @@
         high: "A high chance of aurora tonight.",
       },
       clouds: "Thick cloud lowers the chance.",
+      darkFrom: "Dark from about {start} until {end}",
+      neverDark: "It does not get fully dark tonight.",
+      activity: "Aurora activity: {level} (Kp {kp})",
+      activityLow: "low",
+      activityPossible: "moderate",
+      activityGood: "good",
+      activityHigh: "high",
+      dirs: ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
       dark: "Dark",
       best: "Best",
       polar: "Polar night. The sun stays below the horizon.",
@@ -90,6 +106,14 @@
         high: "Hohe Chance auf Nordlicht heute Nacht.",
       },
       clouds: "Dichte Wolken senken die Chance.",
+      darkFrom: "Dunkel von etwa {start} bis {end}",
+      neverDark: "Es wird heute Nacht nicht richtig dunkel.",
+      activity: "Polarlichtaktivität: {level} (Kp {kp})",
+      activityLow: "gering",
+      activityPossible: "mäßig",
+      activityGood: "gut",
+      activityHigh: "hoch",
+      dirs: ["N", "NO", "O", "SO", "S", "SW", "W", "NW"],
       dark: "Dunkel",
       best: "Am besten",
       polar: "Polarnacht. Die Sonne bleibt unter dem Horizont.",
@@ -123,6 +147,14 @@
         high: "Hoge kans op noorderlicht vannacht.",
       },
       clouds: "Dichte bewolking verlaagt de kans.",
+      darkFrom: "Donker van ongeveer {start} tot {end}",
+      neverDark: "Het wordt vannacht niet echt donker.",
+      activity: "Noorderlichtactiviteit: {level} (Kp {kp})",
+      activityLow: "laag",
+      activityPossible: "matig",
+      activityGood: "goed",
+      activityHigh: "hoog",
+      dirs: ["N", "NO", "O", "ZO", "Z", "ZW", "W", "NW"],
       dark: "Donker",
       best: "Best",
       polar: "Poolnacht. De zon blijft onder de horizon.",
@@ -139,14 +171,14 @@
   };
 
   const ICONS = {
-    clear: '<circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6"><path d="M16 3v3M16 26v3M3 16h3M26 16h3M6.5 6.5l2 2M23.5 23.5l2 2M6.5 25.5l2-2M23.5 8.5l2-2"/></g>',
-    partly: '<circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 22h8a4 4 0 0 0 0-8 5 5 0 0 0-9.5 1.5A3.5 3.5 0 0 0 14 22z" fill="none" stroke="currentColor" stroke-width="1.6"/>',
-    cloud: '<path d="M10 23h12a5 5 0 0 0 .4-10 6 6 0 0 0-11.5 1.6A4 4 0 0 0 10 23z" fill="none" stroke="currentColor" stroke-width="1.6"/>',
-    rain: '<path d="M9 16h12a4 4 0 0 0 .3-8 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 9 16z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 19l-1 4M16 19l-1 4M20 19l-1 4" stroke="currentColor" stroke-width="1.6"/>',
-    snow: '<path d="M9 15h12a4 4 0 0 0 .3-8 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 9 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 19v4M16 19v4M20 19v4M10.5 21h3M14.5 21h3M18.5 21h3" stroke="currentColor" stroke-width="1.6"/>',
-    sleet: '<path d="M9 15h12a4 4 0 0 0 .3-8 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 9 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 19l-1 3M18 19v4" stroke="currentColor" stroke-width="1.6"/>',
-    fog: '<path d="M6 12h20M6 16h20M8 20h16" stroke="currentColor" stroke-width="1.6"/>',
-    storm: '<path d="M9 15h12a4 4 0 0 0 .3-8 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 9 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15 17l-2 4h3l-2 4" stroke="currentColor" stroke-width="1.6" fill="none"/>',
+    clear: '<circle class="soft" cx="16" cy="16" r="6.2"/><circle class="accent" cx="16" cy="16" r="4.2" fill="none" stroke-width="1.7"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 2.5v3.2M16 26.3v3.2M2.5 16h3.2M26.3 16h3.2M6.2 6.2l2.2 2.2M23.6 23.6l2.2 2.2M6.2 25.8l2.2-2.2M23.6 8.4l2.2-2.2"/></g>',
+    partly: '<circle class="soft" cx="11" cy="12" r="5"/><circle class="accent" cx="11" cy="12" r="3.2" fill="none" stroke-width="1.6"/><path d="M13.5 24.5h9.2a4.4 4.4 0 0 0 .3-8.8 6 6 0 0 0-11.4 1.8 3.8 3.8 0 0 0 1.9 7z" fill="none" stroke="currentColor" stroke-width="1.7"/>',
+    cloud: '<path d="M9 24h13.2a5.2 5.2 0 0 0 .4-10.4 6.4 6.4 0 0 0-12.3 1.7A4.2 4.2 0 0 0 9 24z" fill="none" stroke="currentColor" stroke-width="1.7"/>',
+    rain: '<path d="M8.5 17.5h13a4.6 4.6 0 0 0 .4-9.2 5.6 5.6 0 0 0-10.8 1.6 3.6 3.6 0 0 0-2.6 7.6z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M11 20.5l-1.2 4.2M16 20.5l-1.2 4.2M21 20.5l-1.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+    snow: '<path d="M8.5 16.5h13a4.6 4.6 0 0 0 .4-9.2 5.6 5.6 0 0 0-10.8 1.6 3.6 3.6 0 0 0-2.6 7.6z" fill="none" stroke="currentColor" stroke-width="1.7"/><g class="accent" stroke-width="1.7" stroke-linecap="round"><path d="M12 21v5M10.2 22.2l3.6 2.6M13.8 22.2l-3.6 2.6M20 21v5M18.2 22.2l3.6 2.6M21.8 22.2l-3.6 2.6"/></g>',
+    sleet: '<path d="M8.5 16.5h13a4.6 4.6 0 0 0 .4-9.2 5.6 5.6 0 0 0-10.8 1.6 3.6 3.6 0 0 0-2.6 7.6z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 20l-1.2 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="accent" d="M20 20.5v5M18.4 21.6l3.2 2.2M21.6 21.6l-3.2 2.2" stroke-width="1.7" stroke-linecap="round"/>',
+    fog: '<path d="M5 11h22M4 16h24M7 21h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+    storm: '<path d="M8.5 16.5h13a4.6 4.6 0 0 0 .4-9.2 5.6 5.6 0 0 0-10.8 1.6 3.6 3.6 0 0 0-2.6 7.6z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 18l-2.4 4.4h3.2L14.4 27" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/>',
   };
 
   function t(lang) { return I18N[lang] || I18N.sv; }
@@ -292,10 +324,34 @@
   }
 
   function tonightCopy(strings, night) {
-    if (!night || night.chance == null) return strings.empty;
+    if (!night || (night.chance == null && !night.neverDark)) return strings.empty;
+    if (night.neverDark) return strings.neverDark;
     if (night.chance === "bright") return strings.brightCopy;
     const sentence = strings.chanceCopy[night.chance] || "";
     return night.cloud != null && night.cloud >= 60 ? `${sentence} ${strings.clouds}` : sentence;
+  }
+
+  function clock(value, lang) {
+    const rounded = new Date(Math.round(new Date(value).getTime() / 300000) * 300000);
+    return formatWhen(rounded.toISOString(), lang, false);
+  }
+
+  function compass(degrees, strings) {
+    if (degrees == null || Number.isNaN(Number(degrees))) return "";
+    const names = strings.dirs;
+    const index = Math.round(Number(degrees) / 45) % 8;
+    return names[(index + 8) % 8];
+  }
+
+  function activityLine(strings, night) {
+    if (night.kp == null) return "";
+    const level = {
+      low: strings.activityLow,
+      possible: strings.activityPossible,
+      good: strings.activityGood,
+      high: strings.activityHigh,
+    }[night.activity] || strings.activityLow;
+    return strings.activity.replace("{level}", level).replace("{kp}", String(night.kp));
   }
 
   function nightCard(night, strings, lang) {
@@ -314,11 +370,16 @@
     card.append(h("span", { class: "aviken-sky-date", text: formatDay(day.date, lang) }));
     const temps = [day.tempMax, day.tempMin].filter((value) => value != null);
     if (temps.length) card.append(h("span", { class: "aviken-sky-temp", text: `${day.tempMax}° / ${day.tempMin}°` }));
-    const bits = [];
-    const precip = day.precip == null ? "" : new Intl.NumberFormat(lang, { maximumFractionDigits: 1 }).format(day.precip);
-    if (day.wind != null) bits.push(`${strings.wind}\u00a0${day.wind}\u00a0m/s`);
-    if (day.precip != null) bits.push(`${strings.precip}\u00a0${precip}\u00a0mm`);
-    if (bits.length) card.append(h("span", { class: "aviken-sky-meta", text: bits.join(" · ") }));
+    const lines = [];
+    if (day.wind != null) {
+      const direction = compass(day.windFrom, strings);
+      lines.push(`${strings.wind} ${day.wind} m/s${direction ? ` ${direction}` : ""}`);
+    }
+    if (day.precip != null) {
+      const amount = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 }).format(day.precip);
+      lines.push(`${strings.precip} ${amount} mm`);
+    }
+    lines.forEach((line) => card.append(h("span", { class: "aviken-sky-meta", text: line })));
     return card;
   }
 
@@ -339,13 +400,14 @@
       const facts = h("div", { class: "aviken-sky-facts" });
       if (tonight.polarNight) facts.append(h("span", { text: strings.polar }));
       if (tonight.darkStart && tonight.darkEnd) {
-        facts.append(h("span", { text: `${strings.dark} ${range(tonight.darkStart, tonight.darkEnd, options.lang)}` }));
+        facts.append(h("span", { text: strings.darkFrom.replace("{start}", clock(tonight.darkStart, options.lang)).replace("{end}", clock(tonight.darkEnd, options.lang)) }));
       }
       if (tonight.chance !== "bright" && tonight.bestStart && tonight.bestEnd) {
         facts.append(h("span", { text: `${strings.best} ${range(tonight.bestStart, tonight.bestEnd, options.lang)}` }));
       }
       if (tonight.cloud != null && tonight.chance !== "bright") facts.append(h("span", { text: `${strings.cloud} ${tonight.cloud} %` }));
-      if (tonight.kp != null) facts.append(h("span", { text: `Kp ${tonight.kp}` }));
+      const activity = activityLine(strings, tonight);
+      if (activity && tonight.chance !== "bright") facts.append(h("span", { text: activity }));
       panel.append(facts);
       pieces.push(panel);
       if ((sky.nights || []).length > 1) {

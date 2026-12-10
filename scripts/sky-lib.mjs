@@ -175,6 +175,68 @@ export function bestWindow(samples, startIso, endIso) {
   return best ? { start: best.start, end: best.end } : { start: startIso, end: endIso };
 }
 
+export function solarElevation(date, lat = LAT, lon = LON) {
+  const rad = Math.PI / 180;
+  const n = (date.getTime() - Date.UTC(2000, 0, 1, 12)) / 86400000;
+  const meanLongitude = (280.460 + 0.9856474 * n) % 360;
+  const meanAnomaly = ((357.528 + 0.9856003 * n) % 360) * rad;
+  let ecliptic = (meanLongitude + 1.915 * Math.sin(meanAnomaly) + 0.020 * Math.sin(2 * meanAnomaly)) % 360;
+  if (ecliptic < 0) ecliptic += 360;
+  const obliquity = (23.439 - 0.0000004 * n) * rad;
+  const lambda = ecliptic * rad;
+  const rightAscension = Math.atan2(Math.cos(obliquity) * Math.sin(lambda), Math.cos(lambda));
+  const declination = Math.asin(Math.sin(obliquity) * Math.sin(lambda));
+  const gmstHours = (18.697374558 + 24.06570982441908 * n) % 24;
+  const gmst = (gmstHours < 0 ? gmstHours + 24 : gmstHours) * 15;
+  let hourAngle = (gmst + lon - (rightAscension / rad)) % 360;
+  if (hourAngle > 180) hourAngle -= 360;
+  if (hourAngle < -180) hourAngle += 360;
+  const latitude = lat * rad;
+  const sine = Math.sin(latitude) * Math.sin(declination)
+    + Math.cos(latitude) * Math.cos(declination) * Math.cos(hourAngle * rad);
+  return Math.asin(Math.max(-1, Math.min(1, sine))) / rad;
+}
+
+function crossing(startMs, endMs, target, falling) {
+  let low = startMs;
+  let high = endMs;
+  for (let step = 0; step < 24; step += 1) {
+    const mid = (low + high) / 2;
+    const elevation = solarElevation(new Date(mid));
+    if (falling ? elevation > target : elevation < target) low = mid;
+    else high = mid;
+  }
+  return new Date((low + high) / 2);
+}
+
+export function nauticalDark(eveningDate, lat = LAT, lon = LON) {
+  const noon = localDateTimeToUtc(eveningDate, 12).getTime();
+  const nextNoon = localDateTimeToUtc(addDays(eveningDate, 1), 12).getTime();
+  let lowest = 90;
+  let lowestAt = noon;
+  for (let time = noon; time <= nextNoon; time += 10 * 60000) {
+    const elevation = solarElevation(new Date(time), lat, lon);
+    if (elevation < lowest) {
+      lowest = elevation;
+      lowestAt = time;
+    }
+  }
+  if (lowest > -12) return { neverDark: true, start: null, end: null };
+  const dusk = crossing(noon, lowestAt, -12, true);
+  const dawn = crossing(lowestAt, nextNoon, -12, false);
+  return { neverDark: false, start: dusk.toISOString(), end: dawn.toISOString() };
+}
+
+export function activityFromKp(kp) {
+  if (kp == null || Number.isNaN(Number(kp))) return null;
+  const rounded = Math.round(Number(kp));
+  let activity = "low";
+  if (rounded >= 6) activity = "high";
+  else if (rounded >= 4) activity = "good";
+  else if (rounded >= 3) activity = "possible";
+  return { kp: rounded, activity };
+}
+
 export function symbolKey(code) {
   const base = String(code || "").replace(/_(day|night|polartwilight)$/, "");
   if (/thunder/.test(base)) return "storm";
@@ -187,27 +249,11 @@ export function symbolKey(code) {
   return "cloud";
 }
 
-function nightBounds(eveningDate, sunByDate) {
-  const sun = sunByDate?.[eveningDate];
-  const next = sunByDate?.[addDays(eveningDate, 1)];
-  if (sun?.sunset && next?.sunrise) {
-    return { start: new Date(sun.sunset).toISOString(), end: new Date(next.sunrise).toISOString(), polarNight: false };
-  }
-  if (sun && sun.sunrise == null && sun.sunset == null) {
-    return {
-      start: localDateTimeToUtc(eveningDate, 15).toISOString(),
-      end: localDateTimeToUtc(addDays(eveningDate, 1), 10).toISOString(),
-      polarNight: true,
-    };
-  }
-  if (sun?.sunset) {
-    return {
-      start: new Date(sun.sunset).toISOString(),
-      end: localDateTimeToUtc(addDays(eveningDate, 1), 9).toISOString(),
-      polarNight: false,
-    };
-  }
-  return null;
+function nightBounds(eveningDate) {
+  const dark = nauticalDark(eveningDate);
+  if (dark.neverDark) return { neverDark: true, polarNight: false, start: null, end: null };
+  const noonElevation = solarElevation(localDateTimeToUtc(eveningDate, 12));
+  return { ...dark, polarNight: noonElevation < 0, neverDark: false };
 }
 
 export function buildNights({ now = new Date(), sunByDate = {}, samples = [], kpBins = [], ovation = null } = {}) {
@@ -216,7 +262,7 @@ export function buildNights({ now = new Date(), sunByDate = {}, samples = [], kp
   for (let offset = -1; offset <= 4; offset += 1) dates.push(addDays(today, offset));
   let first = today;
   for (const date of dates) {
-    const bounds = nightBounds(date, sunByDate);
+    const bounds = nightBounds(date);
     if (!bounds) continue;
     const start = new Date(bounds.start).getTime();
     const end = new Date(bounds.end).getTime();
@@ -233,16 +279,33 @@ export function buildNights({ now = new Date(), sunByDate = {}, samples = [], kp
   for (let index = 0; index < 3; index += 1) {
     const date = addDays(first, index);
     if (isBrightSeason(date)) {
-      nights.push({ date, chance: "bright", cloud: null, kp: null, darkStart: null, darkEnd: null, bestStart: null, bestEnd: null, polarNight: false });
+      nights.push({ date, chance: "bright", cloud: null, kp: null, activity: null, darkStart: null, darkEnd: null, bestStart: null, bestEnd: null, polarNight: false, neverDark: false });
       continue;
     }
-    const bounds = nightBounds(date, sunByDate);
+    const bounds = nightBounds(date);
     if (!bounds) {
-      nights.push({ date, chance: null, cloud: null, kp: null, darkStart: null, darkEnd: null, bestStart: null, bestEnd: null, polarNight: false });
+      nights.push({ date, chance: null, cloud: null, kp: null, activity: null, darkStart: null, darkEnd: null, bestStart: null, bestEnd: null, polarNight: false, neverDark: false });
+      continue;
+    }
+    if (bounds.neverDark) {
+      nights.push({
+        date,
+        chance: "bright",
+        cloud: null,
+        kp: null,
+        activity: null,
+        darkStart: null,
+        darkEnd: null,
+        bestStart: null,
+        bestEnd: null,
+        polarNight: false,
+        neverDark: true,
+      });
       continue;
     }
     const cloud = averageCloud(samples, bounds.start, bounds.end);
     const kp = maxKpOverlapping(kpBins, bounds.start, bounds.end);
+    const activity = activityFromKp(kp);
     const window = bestWindow(samples, bounds.start, bounds.end);
     let chance = index === 0
       ? stronger(levelFromOvation(ovation?.probability), levelFromKp(kp))
@@ -252,12 +315,14 @@ export function buildNights({ now = new Date(), sunByDate = {}, samples = [], kp
       date,
       chance,
       cloud,
-      kp: kp == null ? null : Math.round(kp * 100) / 100,
+      kp: activity?.kp ?? null,
+      activity: activity?.activity ?? null,
       darkStart: bounds.start,
       darkEnd: bounds.end,
       bestStart: window.start,
       bestEnd: window.end,
       polarNight: bounds.polarNight,
+      neverDark: false,
     });
   }
   return nights;
@@ -291,6 +356,7 @@ export function buildDays(samples, now = new Date(), count = 5) {
       tempMax: temps.length ? Math.round(Math.max(...temps)) : null,
       tempMin: temps.length ? Math.round(Math.min(...temps)) : null,
       wind: winds.length ? Math.round(Math.max(...winds)) : null,
+      windFrom: nearest?.windFrom ?? null,
       precip: precipKnown ? Math.round(precip * 10) / 10 : null,
     });
   }
@@ -303,6 +369,7 @@ export function simplifySamples(timeseries) {
     temp: entry.data?.instant?.details?.air_temperature ?? null,
     cloud: entry.data?.instant?.details?.cloud_area_fraction ?? null,
     wind: entry.data?.instant?.details?.wind_speed ?? null,
+    windFrom: entry.data?.instant?.details?.wind_from_direction ?? null,
     precip1: entry.data?.next_1_hours?.details?.precipitation_amount ?? null,
     precip6: entry.data?.next_1_hours ? null : (entry.data?.next_6_hours?.details?.precipitation_amount ?? null),
     symbol1: entry.data?.next_1_hours?.summary?.symbol_code || null,

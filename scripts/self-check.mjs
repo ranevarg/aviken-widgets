@@ -89,13 +89,16 @@ assert(read("widgets/reviews.js").includes("viaAirbnb"), "Airbnb via-note");
 assert(read("widgets/reviews.js").includes("Origineel tonen"), "Dutch original toggle");
 assert(read("scripts/translate-reviews.mjs").includes("DEEPL_API_KEY is missing"), "DeepL skip");
 
-const { cloudPenalty, isBrightSeason, levelFromKp, levelFromOvation, nearestOvation, stronger } = await import("./sky-lib.mjs");
+const { cloudPenalty, isBrightSeason, levelFromKp, levelFromOvation, nauticalDark, nearestOvation, stronger } = await import("./sky-lib.mjs");
 assert(nearestOvation([[22, 66, 16], [20, 65, 40]], 66.0086, 22.1628).probability === 16, "nearest aurora grid point");
 assert(stronger(levelFromOvation(16), levelFromKp(2.3)) === "possible", "ovation and Kp combine");
 assert(cloudPenalty("good", 90) === "low", "thick cloud lowers the chance");
 assert(isBrightSeason("2026-06-15") && !isBrightSeason("2026-12-10"), "bright season is May through July");
 assert(read(".github/workflows/pages.yml").includes("Fetch sky"), "Pages redeploys after Fetch sky");
 assert(read(".github/workflows/fetch-sky.yml").includes("15 * * * *"), "sky fetch is hourly");
+const decemberDark = nauticalDark("2026-12-10");
+assert(!decemberDark.neverDark && new Date(decemberDark.start) > new Date("2026-12-10T12:00:00Z"), "nautical dusk is after sunset");
+assert(nauticalDark("2026-06-21").neverDark, "midsummer never reaches nautical dark");
 
 const places = JSON.parse(read("data/google-places.json"));
 assert(Array.isArray(places.reviews) && places.reviews.length <= 5, "Google cache keeps at most 5 reviews");

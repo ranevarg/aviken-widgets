@@ -42,7 +42,8 @@ async function request(url, headers = {}) {
 
 async function refreshWeather(doc) {
   const expires = doc.cache?.weatherExpires ? new Date(doc.cache.weatherExpires) : null;
-  if (expires && expires.getTime() > Date.now() && doc.cache.samples?.length) {
+  const samplesHaveDirection = doc.cache.samples?.some((sample) => sample.windFrom != null);
+  if (expires && expires.getTime() > Date.now() && doc.cache.samples?.length && samplesHaveDirection) {
     console.log("Weather cache still inside Expires. Reusing it.");
     return;
   }
@@ -50,7 +51,7 @@ async function refreshWeather(doc) {
   url.searchParams.set("lat", String(round4(LAT)));
   url.searchParams.set("lon", String(round4(LON)));
   const headers = {};
-  if (doc.cache?.weatherLastModified) headers["If-Modified-Since"] = doc.cache.weatherLastModified;
+  if (doc.cache?.weatherLastModified && samplesHaveDirection) headers["If-Modified-Since"] = doc.cache.weatherLastModified;
   const response = await request(url, headers);
   if (response.status === 304) {
     console.log("Weather not modified.");

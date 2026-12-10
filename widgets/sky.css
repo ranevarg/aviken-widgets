@@ -32,20 +32,36 @@
   background: color-mix(in srgb, currentColor 4%, transparent);
 }
 
-.aviken-sky .aviken-sky-panel { padding: 14px; margin: 0 0 14px; }
+.aviken-sky .aviken-sky-panel {
+  padding: 16px;
+  margin: 0 0 14px;
+  background:
+    radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--aviken-accent) 18%, transparent), transparent 58%),
+    color-mix(in srgb, currentColor 3%, transparent);
+  border-color: color-mix(in srgb, var(--aviken-accent) 32%, transparent);
+}
 
 .aviken-sky .aviken-sky-chance {
   display: inline-block;
-  margin: 8px 0;
-  padding: 3px 10px;
+  margin: 10px 0;
+  padding: 4px 12px;
   border-radius: 999px;
   font-weight: 650;
-  background: color-mix(in srgb, var(--aviken-accent) 18%, transparent);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--aviken-accent) 16%, transparent), color-mix(in srgb, var(--aviken-accent) 6%, transparent));
 }
 
-.aviken-sky .aviken-sky-chance[data-chance="high"] { background: color-mix(in srgb, var(--aviken-accent) 55%, transparent); }
-.aviken-sky .aviken-sky-chance[data-chance="good"] { background: color-mix(in srgb, var(--aviken-accent) 35%, transparent); }
-.aviken-sky .aviken-sky-chance[data-chance="bright"] { background: color-mix(in srgb, #c4a15a 45%, transparent); }
+.aviken-sky .aviken-sky-chance[data-chance="possible"] {
+  background: linear-gradient(100deg, color-mix(in srgb, var(--aviken-accent) 34%, transparent), color-mix(in srgb, var(--aviken-accent) 12%, transparent));
+}
+.aviken-sky .aviken-sky-chance[data-chance="good"] {
+  background: linear-gradient(100deg, color-mix(in srgb, var(--aviken-accent) 52%, transparent), color-mix(in srgb, var(--aviken-accent) 20%, transparent));
+}
+.aviken-sky .aviken-sky-chance[data-chance="high"] {
+  background: linear-gradient(100deg, color-mix(in srgb, var(--aviken-accent) 72%, transparent), color-mix(in srgb, var(--aviken-accent) 28%, transparent));
+}
+.aviken-sky .aviken-sky-chance[data-chance="bright"] {
+  background: linear-gradient(100deg, color-mix(in srgb, #c4a15a 55%, transparent), color-mix(in srgb, #c4a15a 18%, transparent));
+}
 
 .aviken-sky .aviken-sky-copy { max-width: 62ch; }
 .aviken-sky .aviken-sky-facts { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; font-size: 0.92rem; }
@@ -69,8 +85,10 @@
 .aviken-sky .aviken-sky-temp { display: block; margin-top: 4px; font-weight: 650; }
 .aviken-sky .aviken-sky-meta { display: block; margin-top: 2px; font-size: 0.85rem; opacity: 0.8; }
 
-.aviken-sky .aviken-sky-icon { width: 32px; height: 32px; display: block; margin-bottom: 4px; }
-.aviken-sky .aviken-sky-icon svg { width: 32px; height: 32px; display: block; }
+.aviken-sky .aviken-sky-icon { width: 48px; height: 48px; display: block; margin-bottom: 6px; color: color-mix(in srgb, currentColor 82%, var(--aviken-accent)); }
+.aviken-sky .aviken-sky-icon svg { width: 48px; height: 48px; display: block; overflow: visible; }
+.aviken-sky .aviken-sky-icon .accent { stroke: var(--aviken-accent); fill: none; }
+.aviken-sky .aviken-sky-icon .soft { fill: color-mix(in srgb, var(--aviken-accent) 28%, transparent); stroke: none; }
 
 .aviken-sky .aviken-sky-foot {
   margin-top: 4px;
