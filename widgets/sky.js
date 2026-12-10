@@ -355,7 +355,7 @@
   }
 
   function nightCard(night, strings, lang) {
-    const card = h("article", { class: "aviken-sky-night" });
+    const card = h("article", { class: "aviken-sky-night", "data-chance": night.chance || "unknown" });
     card.append(h("span", { class: "aviken-sky-date", text: formatDay(night.date, lang) }));
     card.append(h("strong", { text: chanceLabel(strings, night.chance) }));
     if (night.chance !== "bright" && night.cloud != null) {
@@ -393,7 +393,7 @@
     if (!tonight && !(sky.days || []).length) {
       pieces.push(h("p", { text: strings.empty }));
     } else if (tonight) {
-      const panel = h("article", { class: "aviken-sky-panel" });
+      const panel = h("article", { class: "aviken-sky-panel", "data-chance": tonight.chance || "unknown" });
       panel.append(h("h3", { text: strings.tonight }));
       panel.append(h("p", { class: "aviken-sky-chance", "data-chance": tonight.chance || "unknown", text: chanceLabel(strings, tonight.chance) }));
       panel.append(h("p", { class: "aviken-sky-copy", text: tonightCopy(strings, tonight) }));
@@ -418,7 +418,7 @@
       }
     }
     if ((sky.days || []).length) {
-      pieces.push(h("h3", { text: strings.weather }));
+      pieces.push(h("h3", { class: "aviken-sky-weather-title", text: strings.weather }));
       const row = h("div", { class: "aviken-sky-days" });
       sky.days.slice(0, 5).forEach((day) => row.append(dayCard(day, strings, options.lang)));
       pieces.push(row);
@@ -462,6 +462,10 @@
       if (!response.ok) throw new Error(String(response.status));
       const sky = await response.json();
       if (node._avikenReq !== request) return;
+      const preview = node.dataset.preview;
+      if (preview && ["low", "possible", "good", "high", "bright"].includes(preview) && sky.nights?.[0]) {
+        sky.nights = sky.nights.map((night, index) => (index === 0 ? { ...night, chance: preview, neverDark: false } : night));
+      }
       node._aviken.sky = sky;
       render(node);
     } catch {
