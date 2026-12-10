@@ -5,8 +5,9 @@
 
   const I18N = {
     sv: {
-      heading: "Himlen över Åviken",
-      place: "Ängesträsk, Niemisel",
+      eyebrow: "Natthimlen · Live från Åviken",
+      question: "Dansar himlen i natt?",
+      intro: "Norrskenschansen, molnen och mörkret över sjön, uppdaterat varje timme för just stugans plats.",
       tonight: "I natt",
       upcoming: "De närmaste nätterna",
       weather: "Vädret",
@@ -46,8 +47,9 @@
       localTime: "tider vid stugan",
     },
     en: {
-      heading: "Sky over Åviken",
-      place: "Ängesträsk, Niemisel",
+      eyebrow: "The night sky · Live from Åviken",
+      question: "Will the sky dance tonight?",
+      intro: "Aurora chance, cloud cover and darkness over the lake, updated every hour for the cabin's exact spot.",
       tonight: "Tonight",
       upcoming: "The next nights",
       weather: "Weather",
@@ -87,8 +89,9 @@
       localTime: "times at the cabin",
     },
     de: {
-      heading: "Himmel über Åviken",
-      place: "Ängesträsk, Niemisel",
+      eyebrow: "Der Nachthimmel · Live aus Åviken",
+      question: "Tanzt der Himmel heute Nacht?",
+      intro: "Nordlichtchance, Wolken und Dunkelheit über dem See, stündlich aktualisiert für genau den Platz der Hütte.",
       tonight: "Heute Nacht",
       upcoming: "Die nächsten Nächte",
       weather: "Wetter",
@@ -128,8 +131,9 @@
       localTime: "Zeiten an der Hütte",
     },
     nl: {
-      heading: "Hemel boven Åviken",
-      place: "Ängesträsk, Niemisel",
+      eyebrow: "De nachthemel · Live vanuit Åviken",
+      question: "Danst de lucht vannacht?",
+      intro: "Kans op noorderlicht, bewolking en duisternis boven het meer, elk uur bijgewerkt voor precies de plek van de cabin.",
       tonight: "Vannacht",
       upcoming: "De komende nachten",
       weather: "Weer",
@@ -232,7 +236,24 @@
     };
   }
 
+  function ensureFonts() {
+    if (document.querySelector('link[data-aviken-font="sky"]')) return;
+    try {
+      if (document.fonts.check('400 16px "DM Sans"') && document.fonts.check('300 48px "Newsreader"')) return;
+    } catch { /* The page has no Font Loading API, so load the faces below. */ }
+    const preconnect = document.createElement("link");
+    preconnect.rel = "preconnect";
+    preconnect.href = "https://fonts.gstatic.com";
+    preconnect.crossOrigin = "anonymous";
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400&display=swap";
+    link.dataset.avikenFont = "sky";
+    document.head.append(preconnect, link);
+  }
+
   function ensureCss(script) {
+    ensureFonts();
     const href = new URL("sky.css", script.src).href;
     return new Promise((resolve) => {
       let link = document.querySelector('link[data-aviken-css="sky"]');
@@ -259,13 +280,19 @@
     if (!value) return "";
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) return "";
-    return new Intl.DateTimeFormat(lang, {
+    const time = new Intl.DateTimeFormat("en-GB", {
       timeZone: TIME_ZONE,
       hour: "2-digit",
       minute: "2-digit",
-      month: withDate ? "short" : undefined,
-      day: withDate ? "numeric" : undefined,
+      hourCycle: "h23",
     }).format(date);
+    if (!withDate) return time;
+    const day = new Intl.DateTimeFormat(lang, {
+      timeZone: TIME_ZONE,
+      month: "short",
+      day: "numeric",
+    }).format(date);
+    return `${day} ${time}`;
   }
 
   function formatDay(value, lang) {
@@ -277,13 +304,18 @@
   function formatUpdated(value, lang) {
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) return "";
-    return new Intl.DateTimeFormat(lang, {
+    const day = new Intl.DateTimeFormat(lang, {
       timeZone: TIME_ZONE,
       day: "numeric",
       month: "short",
+    }).format(date);
+    const time = new Intl.DateTimeFormat("en-GB", {
+      timeZone: TIME_ZONE,
       hour: "2-digit",
       minute: "2-digit",
+      hourCycle: "h23",
     }).format(date);
+    return `${day} ${time}`;
   }
 
   function localDateKey(value) {
@@ -311,11 +343,11 @@
     root.style.fontFamily = !options.iframe && options.font ? options.font : "";
     if (options.iframe) {
       document.documentElement.lang = options.lang;
-      document.title = strings.heading;
+      document.title = strings.question;
       document.body.style.margin = "0";
-      document.body.style.background = options.themeResolved === "dark" ? "#171614" : "#ffffff";
-      document.body.style.color = options.themeResolved === "dark" ? "#f4f1ea" : "#1c1917";
-      document.body.style.fontFamily = options.font || 'system-ui, -apple-system, "Segoe UI", sans-serif';
+      document.body.style.background = options.themeResolved === "dark" ? "#171614" : "#fbfaf6";
+      document.body.style.color = options.themeResolved === "dark" ? "#f1ecdf" : "#153028";
+      document.body.style.fontFamily = options.font || '"DM Sans", sans-serif';
     }
   }
 
@@ -383,12 +415,21 @@
     return card;
   }
 
+  function sectionHead(strings) {
+    const head = h("header", { class: "aviken-sky-head" });
+    const lead = h("div", { class: "aviken-sky-lead" });
+    lead.append(h("p", { class: "aviken-sky-eyebrow", text: strings.eyebrow }));
+    lead.append(h("h2", { text: strings.question }));
+    head.append(lead);
+    head.append(h("p", { class: "aviken-sky-intro", text: strings.intro }));
+    return head;
+  }
+
   function render(root) {
     const { options, sky } = root._aviken;
     const strings = t(options.lang);
     paint(root);
-    const heading = h("h2", { text: strings.heading });
-    const pieces = [heading, h("p", { class: "aviken-sky-place", text: strings.place })];
+    const pieces = [sectionHead(strings)];
     const tonight = (sky.nights || [])[0];
     if (!tonight && !(sky.days || []).length) {
       pieces.push(h("p", { text: strings.empty }));
@@ -432,7 +473,7 @@
   function showStatus(root, key) {
     paint(root);
     const strings = t(root._aviken.options.lang);
-    root.replaceChildren(h("h2", { text: strings.heading }), h("p", { text: strings[key] }));
+    root.replaceChildren(sectionHead(strings), h("p", { class: "aviken-sky-status", text: strings[key] }));
     if (root._aviken.options.iframe && root._avikenSendHeight) root._avikenSendHeight();
   }
 

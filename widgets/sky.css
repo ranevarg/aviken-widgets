@@ -1,28 +1,81 @@
 .aviken-sky {
   --aviken-accent: #2f5d50;
-  color: inherit;
-  font: inherit;
+  --aviken-ink: #153028;
+  --aviken-muted: #65756e;
+  --aviken-eyebrow: #648074;
+  color: var(--aviken-ink);
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
   line-height: 1.45;
   box-sizing: border-box;
   min-width: 0;
   max-width: 100%;
+  padding: 108px 0 100px;
 }
 
 .aviken-sky *,
 .aviken-sky *::before,
 .aviken-sky *::after { box-sizing: border-box; }
 
-.aviken-sky[data-theme="light"] { color: #1c1917; color-scheme: light; }
-.aviken-sky[data-theme="dark"] { color: #f4f1ea; color-scheme: dark; }
+.aviken-sky[data-theme="light"] { color: var(--aviken-ink); color-scheme: light; }
+.aviken-sky[data-theme="dark"] {
+  --aviken-ink: #f1ecdf;
+  --aviken-muted: #a7bdb2;
+  --aviken-eyebrow: #a7bdb2;
+  color: var(--aviken-ink);
+  color-scheme: dark;
+}
 
 .aviken-sky h2,
 .aviken-sky h3,
-.aviken-sky p { font: inherit; margin: 0; }
+.aviken-sky p { margin: 0; }
 
-.aviken-sky h2 { font-size: 1.35rem; font-weight: 650; line-height: 1.2; }
+.aviken-sky h2 {
+  color: var(--aviken-ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 300;
+  font-synthesis: none;
+  font-optical-sizing: auto;
+  font-size: clamp(4rem, 6vw, 6.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  padding-top: 0.08em;
+}
+
 .aviken-sky h3 { font-size: 1rem; font-weight: 650; margin-bottom: 8px; }
 
-.aviken-sky .aviken-sky-place { margin: 4px 0 14px; opacity: 0.75; }
+.aviken-sky-head {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  align-items: end;
+  gap: 28px 40px;
+  margin: 0 0 52px;
+}
+
+.aviken-sky-eyebrow {
+  margin: 0 0 22px;
+  color: var(--aviken-eyebrow);
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.aviken-sky-intro,
+.aviken-sky-status {
+  color: var(--aviken-muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.aviken-sky-intro {
+  max-width: 330px;
+  margin: 0 0 10px;
+  justify-self: end;
+}
 
 .aviken-sky .aviken-sky-day {
   border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
@@ -218,6 +271,13 @@
 @media (prefers-reduced-motion: reduce) {
   .aviken-sky .aviken-sky-panel::before,
   .aviken-sky .aviken-sky-panel::after { animation: none; }
+}
+
+@media (max-width: 760px) {
+  .aviken-sky { padding: 84px 0 72px; }
+  .aviken-sky-head { grid-template-columns: 1fr; gap: 22px; margin-bottom: 40px; }
+  .aviken-sky h2 { font-size: clamp(3.5rem, 15vw, 4.8rem); }
+  .aviken-sky-intro { justify-self: start; margin: 0; max-width: 34ch; }
 }
 
 @media (max-width: 720px) {
