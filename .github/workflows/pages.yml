@@ -12,6 +12,7 @@ on:
       - Fetch Instagram
       - Fetch Google reviews
       - Translate reviews
+      - Fetch sky
     types:
       - completed
 

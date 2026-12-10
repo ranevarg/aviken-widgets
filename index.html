@@ -91,6 +91,9 @@
       <label class="swatch"><span id="accent-label"></span><input id="accent" type="color" value="#2f5d50" aria-label="Accent"></label>
     </div>
 
+    <section class="panel" id="sky-panel">
+      <div id="aviken-sky" data-aviken="sky" data-lang="sv" data-theme="light" data-accent="#2f5d50"></div>
+    </section>
     <section class="panel" id="reviews-panel">
       <div id="aviken-reviews" data-aviken="reviews" data-lang="sv" data-theme="light" data-accent="#2f5d50" data-layout="carousel"></div>
     </section>
@@ -108,9 +111,11 @@
       <p id="preview-note"></p>
       <iframe id="reviews-frame" title="Omdömen" style="height:720px" loading="lazy"></iframe>
       <iframe id="instagram-frame" title="Instagram" style="height:420px" loading="lazy"></iframe>
+      <iframe id="sky-frame" title="Himlen över Åviken" style="height:720px" loading="lazy"></iframe>
     </section>
   </div>
 
+  <script src="widgets/sky.js"></script>
   <script src="widgets/reviews.js"></script>
   <script src="widgets/instagram.js"></script>
   <script>
@@ -134,6 +139,9 @@
         igScript: "Instagram, script",
         igFrame: "Instagram, iframe",
         reviewsTitle: "Omdömen",
+        skyScript: "Himlen, script",
+        skyFrame: "Himlen, iframe",
+        skyTitle: "Himlen över Åviken",
       },
       en: {
         title: "Reviews and Instagram",
@@ -153,6 +161,9 @@
         igScript: "Instagram, script",
         igFrame: "Instagram, iframe",
         reviewsTitle: "Reviews",
+        skyScript: "Sky, script",
+        skyFrame: "Sky, iframe",
+        skyTitle: "Sky over Åviken",
       },
       de: {
         title: "Bewertungen und Instagram",
@@ -172,6 +183,9 @@
         igScript: "Instagram, Script",
         igFrame: "Instagram, Iframe",
         reviewsTitle: "Bewertungen",
+        skyScript: "Himmel, Script",
+        skyFrame: "Himmel, Iframe",
+        skyTitle: "Himmel über Åviken",
       },
       nl: {
         title: "Beoordelingen en Instagram",
@@ -191,12 +205,16 @@
         igScript: "Instagram, script",
         igFrame: "Instagram, iframe",
         reviewsTitle: "Beoordelingen",
+        skyScript: "Hemel, script",
+        skyFrame: "Hemel, iframe",
+        skyTitle: "Hemel boven Åviken",
       },
     };
 
     const state = { lang: "sv", theme: "light", layout: "carousel", accent: "#2f5d50" };
     const reviewsEl = document.getElementById("aviken-reviews");
     const instagramEl = document.getElementById("aviken-instagram");
+    const skyEl = document.getElementById("aviken-sky");
 
     function encodeAccent(color) {
       return color.replace("#", "%23");
@@ -212,6 +230,8 @@
         [ui.reviewsFrame, `<iframe title="${ui.reviewsTitle}" src="${PAGES}/widgets/reviews.html?${query}&layout=${state.layout}" style="width:100%;border:0;height:720px" loading="lazy"></iframe>`],
         [ui.igScript, `<div id="aviken-instagram"></div>\n<script src="${PAGES}/widgets/instagram.js" data-target="#aviken-instagram" ${common} data-layout="${igLayout}"><\/script>`],
         [ui.igFrame, `<iframe title="Instagram" src="${PAGES}/widgets/instagram.html?${query}&layout=${igLayout}" style="width:100%;border:0;height:640px" loading="lazy"></iframe>`],
+        [ui.skyScript, `<div id="aviken-sky"></div>\n<script src="${PAGES}/widgets/sky.js" data-target="#aviken-sky" ${common}><\/script>`],
+        [ui.skyFrame, `<iframe title="${ui.skyTitle}" src="${PAGES}/widgets/sky.html?${query}" style="width:100%;border:0;height:720px" loading="lazy"></iframe>`],
       ];
     }
 
@@ -265,10 +285,12 @@
       document.getElementById("reviews-frame").src = `widgets/reviews.html?${query}&layout=${state.layout}`;
       document.getElementById("reviews-frame").title = ui.reviewsTitle;
       document.getElementById("instagram-frame").src = `widgets/instagram.html?${query}&layout=grid`;
+      document.getElementById("sky-frame").src = `widgets/sky.html?${query}`;
+      document.getElementById("sky-frame").title = ui.skyTitle;
     }
 
     function applyWidgets() {
-      [reviewsEl, instagramEl].forEach((el) => {
+      [reviewsEl, instagramEl, skyEl].forEach((el) => {
         el.dataset.lang = state.lang;
         el.dataset.theme = state.theme;
         el.dataset.accent = state.accent;
@@ -277,6 +299,7 @@
       instagramEl.dataset.layout = "grid";
       if (window.AvikenReviews) window.AvikenReviews.mount(reviewsEl);
       if (window.AvikenInstagram) window.AvikenInstagram.mount(instagramEl);
+      if (window.AvikenSky) window.AvikenSky.mount(skyEl);
       renderChrome();
     }
 
