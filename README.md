@@ -122,6 +122,27 @@ Iframe:
 
 `lang` är `sv`, `en`, `de` eller `nl`. Jobbet heter **Fetch sky** och körs en gång i timmen. Om en källa inte svarar behålls den förra prognosen, och jobbet avslutas ändå utan fel så att sidan kan publiceras. Efter en lyckad körning publicerar **Deploy GitHub Pages** senaste `main`.
 
+## Saker att göra runt Åviken
+
+En karusell med tips per årstid. Innehållet ligger i `data/things.json` och bilderna i `assets/things/`. Vinter är december–mars, vår april–maj, sommar juni–augusti och höst september–november, räknat i stugans tidszon. Utan `data-season` visas den årstiden. Sätt `data-season` till `winter`, `spring`, `summer` eller `autumn` om sidan ska låsa en årstid. Små flikar i widgeten byter årstid. Om sidan redan har knappar med id `season-tab-winter` och så vidare följer widgeten dem, så länge `data-season` inte är satt.
+
+Utan `data-lang` blir språket engelska. På den svenska sidan sätter du `sv`.
+
+Script:
+
+```html
+<div id="aviken-things"></div>
+<script src="https://ranevarg.github.io/aviken-widgets/widgets/things.js" data-target="#aviken-things" data-lang="sv" data-theme="light" data-accent="#123b30"></script>
+```
+
+Iframe:
+
+```html
+<iframe title="Saker att göra runt Åviken" src="https://ranevarg.github.io/aviken-widgets/widgets/things.html?lang=sv&theme=light&accent=%23123b30" style="width:100%;border:0;height:720px" loading="lazy"></iframe>
+```
+
+Korten länkar ut med `target="_blank"`. Där `credit` inte är tom visas en rad med fotograf och licens. Licensnamnet länkar till licenstexten.
+
 ## Lägga till omdömen
 
 Airbnb och Booking.com har inget öppet API för omdömen. De skrivs in för hand i [`data/reviews.json`](data/reviews.json). Filen är redan fylld med gästomdömen från den 8 december 2026. Google kan ligga i samma fil, och kan dessutom hämtas automatiskt (se nästa avsnitt). Jobbet slår ihop API-svaret med den här filen och visar ett Google-omdöme bara en gång om texten redan finns.
@@ -293,6 +314,9 @@ Om `main` är skyddad så att GitHub Actions inte får pusha, kan datajobben int
 | `index.html` | Demo med fyra språk och kod att kopiera |
 | `widgets/reviews.js`, `reviews.css`, `reviews.html` | Omdömen, script och iframe |
 | `widgets/instagram.js`, `instagram.css`, `instagram.html` | Instagram, script och iframe |
+| `widgets/things.js`, `things.css`, `things.html` | Saker att göra, script och iframe |
+| `data/things.json` | Godkända tips per årstid och språk |
+| `assets/things/` | Bilder till karusellen, cirka 800 px breda |
 | `data/reviews.json` | Handinlagda omdömen |
 | `data/google-places.json` | Senaste Google-svaret, skrivs över |
 | `data/instagram.json` | Samlade inlägg, högst 50 |

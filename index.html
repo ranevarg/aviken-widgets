@@ -100,6 +100,9 @@
     <section class="panel" id="instagram-panel">
       <div id="aviken-instagram" data-aviken="instagram" data-lang="sv" data-theme="light" data-accent="#2f5d50" data-layout="grid"></div>
     </section>
+    <section class="panel" id="things-panel">
+      <div id="aviken-things" data-aviken="things" data-lang="sv" data-theme="light" data-accent="#123b30"></div>
+    </section>
 
     <section class="panel">
       <h2 id="snippet-title"></h2>
@@ -112,10 +115,12 @@
       <iframe id="reviews-frame" title="Omdömen" style="height:720px" loading="lazy"></iframe>
       <iframe id="instagram-frame" title="Instagram" style="height:420px" loading="lazy"></iframe>
       <iframe id="sky-frame" title="Himlen över Åviken" style="height:720px" loading="lazy"></iframe>
+      <iframe id="things-frame" title="Saker att göra runt Åviken" style="height:720px" loading="lazy"></iframe>
     </section>
   </div>
 
   <script src="widgets/sky.js"></script>
+  <script src="widgets/things.js"></script>
   <script src="widgets/reviews.js"></script>
   <script src="widgets/instagram.js"></script>
   <script>
@@ -142,6 +147,9 @@
         skyScript: "Himlen, script",
         skyFrame: "Himlen, iframe",
         skyTitle: "Himlen över Åviken",
+        thingsScript: "Saker att göra, script",
+        thingsFrame: "Saker att göra, iframe",
+        thingsTitle: "Saker att göra runt Åviken",
       },
       en: {
         title: "Reviews and Instagram",
@@ -164,6 +172,9 @@
         skyScript: "Sky, script",
         skyFrame: "Sky, iframe",
         skyTitle: "Sky over Åviken",
+        thingsScript: "Things to do, script",
+        thingsFrame: "Things to do, iframe",
+        thingsTitle: "Things to do around Åviken",
       },
       de: {
         title: "Bewertungen und Instagram",
@@ -186,6 +197,9 @@
         skyScript: "Himmel, Script",
         skyFrame: "Himmel, Iframe",
         skyTitle: "Himmel über Åviken",
+        thingsScript: "Unternehmungen, Script",
+        thingsFrame: "Unternehmungen, Iframe",
+        thingsTitle: "Entdecken rund um Åviken",
       },
       nl: {
         title: "Beoordelingen en Instagram",
@@ -208,6 +222,9 @@
         skyScript: "Hemel, script",
         skyFrame: "Hemel, iframe",
         skyTitle: "Hemel boven Åviken",
+        thingsScript: "Dingen om te doen, script",
+        thingsFrame: "Dingen om te doen, iframe",
+        thingsTitle: "Dingen om te doen rond Åviken",
       },
     };
 
@@ -215,6 +232,7 @@
     const reviewsEl = document.getElementById("aviken-reviews");
     const instagramEl = document.getElementById("aviken-instagram");
     const skyEl = document.getElementById("aviken-sky");
+    const thingsEl = document.getElementById("aviken-things");
 
     function encodeAccent(color) {
       return color.replace("#", "%23");
@@ -232,6 +250,8 @@
         [ui.igFrame, `<iframe title="Instagram" src="${PAGES}/widgets/instagram.html?${query}&layout=${igLayout}" style="width:100%;border:0;height:640px" loading="lazy"></iframe>`],
         [ui.skyScript, `<div id="aviken-sky"></div>\n<script src="${PAGES}/widgets/sky.js" data-target="#aviken-sky" ${common}><\/script>`],
         [ui.skyFrame, `<iframe title="${ui.skyTitle}" src="${PAGES}/widgets/sky.html?${query}" style="width:100%;border:0;height:720px" loading="lazy"></iframe>`],
+        [ui.thingsScript, `<div id="aviken-things"></div>\n<script src="${PAGES}/widgets/things.js" data-target="#aviken-things" data-lang="${state.lang}" data-theme="${state.theme}" data-accent="#123b30"><\/script>`],
+        [ui.thingsFrame, `<iframe title="${ui.thingsTitle}" src="${PAGES}/widgets/things.html?lang=${state.lang}&theme=${state.theme}&accent=%23123b30" style="width:100%;border:0;height:720px" loading="lazy"></iframe>`],
       ];
     }
 
@@ -287,6 +307,8 @@
       document.getElementById("instagram-frame").src = `widgets/instagram.html?${query}&layout=grid`;
       document.getElementById("sky-frame").src = `widgets/sky.html?${query}`;
       document.getElementById("sky-frame").title = ui.skyTitle;
+      document.getElementById("things-frame").src = `widgets/things.html?lang=${state.lang}&theme=${state.theme}&accent=%23123b30`;
+      document.getElementById("things-frame").title = ui.thingsTitle;
     }
 
     function applyWidgets() {
@@ -295,11 +317,15 @@
         el.dataset.theme = state.theme;
         el.dataset.accent = state.accent;
       });
+      thingsEl.dataset.lang = state.lang;
+      thingsEl.dataset.theme = state.theme;
+      thingsEl.dataset.accent = "#123b30";
       reviewsEl.dataset.layout = state.layout;
       instagramEl.dataset.layout = "grid";
       if (window.AvikenReviews) window.AvikenReviews.mount(reviewsEl);
       if (window.AvikenInstagram) window.AvikenInstagram.mount(instagramEl);
       if (window.AvikenSky) window.AvikenSky.mount(skyEl);
+      if (window.AvikenThings) window.AvikenThings.mount(thingsEl);
       renderChrome();
     }
 
