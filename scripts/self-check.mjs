@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -222,6 +222,24 @@ assert(read("README.md").includes("GOOGLE_PLACES_API_KEY"), "readme mentions Goo
 assert(read("README.md").includes("IG_ACCESS_TOKEN"), "readme mentions Instagram secret");
 assert(read("index.html").includes("widgets/reviews.js"), "demo includes reviews");
 assert(read("index.html").includes("widgets/instagram.js"), "demo includes instagram");
+assert(read("index.html").includes("widgets/things.js"), "demo includes things");
+const things = JSON.parse(read("data/things.json"));
+for (const season of ["winter", "spring", "summer", "autumn"]) {
+  assert(Array.isArray(things.seasons?.[season]?.items) && things.seasons[season].items.length > 0, `things season ${season}`);
+}
+const thingsBlob = JSON.stringify(things).toLowerCase();
+for (const phrase of ["swimming", "bathing", "bada", "simma"]) {
+  assert(!thingsBlob.includes(phrase), `things content mentions ${phrase}`);
+}
+for (const season of Object.values(things.seasons)) {
+  for (const item of season.items) {
+    assert(item.file && item.file.startsWith("assets/things/"), `local image for ${item.id}`);
+    assert(existsSync(path.join(root, item.file)), `missing ${item.file}`);
+    for (const lang of ["sv", "en", "de", "nl"]) {
+      assert(item.title?.[lang] && item.alt?.[lang], `${item.id} ${lang}`);
+    }
+  }
+}
 for (const lang of ["sv", "en", "de", "nl"]) {
   assert(read("widgets/reviews.js").includes(`${lang}:`), `reviews strings ${lang}`);
   assert(read("widgets/instagram.js").includes(`${lang}:`), `instagram strings ${lang}`);

@@ -1,0 +1,1076 @@
+{
+  "_readme": "Content package for the \"Saker att göra runt Åviken\" carousel (sv, en, de, nl). Images are referenced by URL only; download them from item.image. Links for de and nl use the English page where visitlulea.se/swedishlapland.com has no German/Dutch version. photoPrefix + credit.text gives the on-image credit line, e.g. \"Foto: Jacek Rużyczka · CC BY-SA 4.0\". Items with credit null need no credit line.",
+  "languages": [
+    "sv",
+    "en",
+    "de",
+    "nl"
+  ],
+  "section": {
+    "heading": {
+      "sv": "Saker att göra runt Åviken",
+      "en": "Things to do around Åviken",
+      "de": "Entdecken rund um Åviken",
+      "nl": "Dingen om te doen rond Åviken"
+    },
+    "eyebrowFormat": "{label} · {months}",
+    "readMore": {
+      "sv": "Läs mer",
+      "en": "Read more",
+      "de": "Mehr erfahren",
+      "nl": "Meer lezen"
+    },
+    "photoPrefix": {
+      "sv": "Foto:",
+      "en": "Photo:",
+      "de": "Foto:",
+      "nl": "Foto:"
+    },
+    "prevLabel": {
+      "sv": "Föregående tips",
+      "en": "Previous tip",
+      "de": "Vorheriger Tipp",
+      "nl": "Vorige tip"
+    },
+    "nextLabel": {
+      "sv": "Nästa tips",
+      "en": "Next tip",
+      "de": "Nächster Tipp",
+      "nl": "Volgende tip"
+    },
+    "trackLabel": {
+      "sv": "Saker att göra",
+      "en": "Things to do",
+      "de": "Unternehmungen",
+      "nl": "Dingen om te doen"
+    },
+    "calendar": {
+      "before": {
+        "sv": "Vad som händer i Luleå just nu hittar du i ",
+        "en": "You can find out what is happening in Luleå right now in the ",
+        "de": "Was gerade in Luleå los ist, findest du im ",
+        "nl": "Wat er nu in Luleå te beleven valt, vind je in de "
+      },
+      "linkText": {
+        "sv": "Visit Luleås evenemangskalender",
+        "en": "Visit Luleå events calendar",
+        "de": "Veranstaltungskalender von Visit Luleå",
+        "nl": "evenementenkalender van Visit Luleå"
+      },
+      "after": {
+        "sv": ".",
+        "en": ".",
+        "de": ".",
+        "nl": "."
+      },
+      "url": {
+        "sv": "https://visitlulea.se/evenemang/",
+        "en": "https://visitlulea.se/en/events/",
+        "de": "https://visitlulea.se/en/events/",
+        "nl": "https://visitlulea.se/en/events/"
+      }
+    },
+    "layout": {
+      "desktopVisibleCards": 3.3,
+      "mobileVisibleCards": 1.2,
+      "desktopArrows": true,
+      "mobileBreakpointPx": 760
+    }
+  },
+  "seasons": {
+    "winter": {
+      "label": {
+        "sv": "Vinter",
+        "en": "Winter",
+        "de": "Winter",
+        "nl": "Winter"
+      },
+      "months": {
+        "sv": "december–mars",
+        "en": "December–March",
+        "de": "Dezember–März",
+        "nl": "december–maart"
+      },
+      "intro": {
+        "sv": "Några av våra favoriter för vintern, både alldeles i närheten och på en dagsutflykt.",
+        "en": "A few of our favourites for winter, both right on our doorstep and as a day trip.",
+        "de": "Einige unserer Favoriten für den Winter – ganz in der Nähe und als Tagesausflug.",
+        "nl": "Een paar van onze favorieten voor de winter, vlak in de buurt en als dagtocht."
+      },
+      "items": [
+        {
+          "id": "northern-lights-winter",
+          "title": {
+            "sv": "Norrsken över sjön",
+            "en": "Northern lights over the lake",
+            "de": "Nordlichter über dem See",
+            "nl": "Noorderlicht boven het meer"
+          },
+          "text": {
+            "sv": "På klara vinterkvällar kan norrskenet dansa över skogen och sjön. Norrskenet är en möjlighet, aldrig ett löfte.",
+            "en": "On clear winter evenings the northern lights can dance over the forest and the lake. They are a possibility, never a promise.",
+            "de": "An klaren Winterabenden können die Nordlichter über Wald und See tanzen. Sie sind eine Möglichkeit, nie ein Versprechen.",
+            "nl": "Op heldere winteravonden kan het noorderlicht boven het bos en het meer dansen. Een kans, nooit een belofte."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/se-gora/norrsken-i-lulea/",
+            "en": "https://visitlulea.se/en/see-do/northern-lights-in-lulea/",
+            "de": "https://visitlulea.se/en/see-do/northern-lights-in-lulea/",
+            "nl": "https://visitlulea.se/en/see-do/northern-lights-in-lulea/"
+          },
+          "image": "https://avikencabin.se/images/aviken-aurora.webp",
+          "file": "assets/things/own-aurora.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center 40%",
+          "credit": null,
+          "alt": {
+            "sv": "Norrsken över trädtopparna vid Åviken Cabin",
+            "en": "Northern lights above the treetops at Åviken Cabin",
+            "de": "Nordlichter über den Baumwipfeln bei Åviken Cabin",
+            "nl": "Noorderlicht boven de boomtoppen bij Åviken Cabin"
+          }
+        },
+        {
+          "id": "dog-sledding",
+          "title": {
+            "sv": "Hundspann och skoter",
+            "en": "Dog sledding and snowmobiling",
+            "de": "Hundeschlitten und Schneemobil",
+            "nl": "Hondenslee en sneeuwscooter"
+          },
+          "text": {
+            "sv": "Northern Soul Journeys bor alldeles intill och tar dig ut i vinterskogen med hundspann eller skoter, i små grupper.",
+            "en": "Our neighbours at Northern Soul Journeys take you into the winter forest by dog sled or snowmobile, in small groups.",
+            "de": "Unsere Nachbarn von Northern Soul Journeys nehmen dich in kleinen Gruppen mit Hundeschlitten oder Schneemobil mit in den Winterwald.",
+            "nl": "Onze buren van Northern Soul Journeys nemen je in kleine groepen mee het winterbos in, met hondenslee of sneeuwscooter."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/northern-soul-journeys/",
+            "en": "https://visitlulea.se/en/destinations/northern-soul-journeys/",
+            "de": "https://visitlulea.se/en/destinations/northern-soul-journeys/",
+            "nl": "https://visitlulea.se/en/destinations/northern-soul-journeys/"
+          },
+          "image": "https://avikencabin.se/images/nsj-slides/dog-team-winter.webp",
+          "file": "assets/things/own-dog.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center 45%",
+          "credit": {
+            "author": "Northern Soul Journeys",
+            "license": null,
+            "licenseUrl": null,
+            "source": "https://avikencabin.se/",
+            "text": "Northern Soul Journeys"
+          },
+          "alt": {
+            "sv": "Hundspann i vinterljus",
+            "en": "Dog sled team in winter light",
+            "de": "Hundeschlittengespann im Winterlicht",
+            "nl": "Hondenslee in winterlicht"
+          }
+        },
+        {
+          "id": "ice-track-lulea",
+          "title": {
+            "sv": "Isbanan i Luleå",
+            "en": "The ice track in Luleå",
+            "de": "Die Eisbahn in Luleå",
+            "nl": "De ijsbaan van Luleå"
+          },
+          "text": {
+            "sv": "Varje vinter plogas en isbana på cirka tio kilometer på havsisen runt Luleå centrum. Åk skridskor eller spark, eller promenera.",
+            "en": "Every winter an ice track of about ten kilometres is ploughed on the sea ice around central Luleå. Skate, kick-sled or simply walk.",
+            "de": "Jeden Winter wird auf dem Meereis rund um das Zentrum von Luleå eine rund zehn Kilometer lange Eisbahn geräumt. Zum Schlittschuhlaufen, Kicksleden oder einfach Spazieren.",
+            "nl": "Elke winter wordt rond het centrum van Luleå op het zee-ijs een ijsbaan van zo’n tien kilometer aangelegd. Om te schaatsen, te trapsleeën of gewoon te wandelen."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/isbanan/",
+            "en": "https://visitlulea.se/en/destinations/the-ice-track/",
+            "de": "https://visitlulea.se/en/destinations/the-ice-track/",
+            "nl": "https://visitlulea.se/en/destinations/the-ice-track/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gulf_of_Bothnia_Kemi_Pack_Ice.jpg",
+          "file": "assets/things/free-isbana.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gulf_of_Bothnia_Kemi_Pack_Ice.jpg",
+          "imageSize": {
+            "width": 4044,
+            "height": 2345
+          },
+          "objectPosition": "center 55%",
+          "credit": {
+            "author": "Jacek Rużyczka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Bothnia_Kemi_Pack_Ice.jpg",
+            "text": "Jacek Rużyczka · CC BY-SA 4.0"
+          },
+          "alt": {
+            "sv": "Packis på Bottenviken i vinterljus",
+            "en": "Pack ice on the Bothnian Bay in winter light",
+            "de": "Packeis im Bottnischen Meerbusen im Winterlicht",
+            "nl": "Pakijs op de Botnische Golf in winterlicht"
+          }
+        },
+        {
+          "id": "ice-roads",
+          "title": {
+            "sv": "Isvägarna i skärgården",
+            "en": "The ice roads in the archipelago",
+            "de": "Eisstraßen im Schärengarten",
+            "nl": "IJswegen in de archipel"
+          },
+          "text": {
+            "sv": "När isen bär plogas bilvägar över havet ut till öarna i skärgården. Kolla isvägarnas status innan du åker.",
+            "en": "When the ice is thick enough, roads are ploughed across the sea to the islands. Check the current status before you go.",
+            "de": "Wenn das Eis dick genug ist, werden Straßen über das Meer zu den Inseln geräumt. Prüfe vor der Fahrt den aktuellen Status.",
+            "nl": "Als het ijs dik genoeg is, worden er wegen over zee naar de eilanden aangelegd. Check de actuele status voordat je vertrekt."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/isvagarna/",
+            "en": "https://visitlulea.se/en/destinations/the-ice-roads/",
+            "de": "https://visitlulea.se/en/destinations/the-ice-roads/",
+            "nl": "https://visitlulea.se/en/destinations/the-ice-roads/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ice_road_over_Muoniojoki.jpg",
+          "file": "assets/things/free-isvag.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ice_road_over_Muoniojoki.jpg",
+          "imageSize": {
+            "width": 1800,
+            "height": 1207
+          },
+          "objectPosition": "center 15%",
+          "credit": {
+            "author": "Grldz",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ice_road_over_Muoniojoki.jpg",
+            "text": "Grldz · CC BY-SA 4.0"
+          },
+          "alt": {
+            "sv": "Plogad isväg över is i vinterljus",
+            "en": "A ploughed ice road across the ice in winter light",
+            "de": "Geräumte Eisstraße über das Eis im Winterlicht",
+            "nl": "Geruimde ijsweg over het ijs in winterlicht"
+          }
+        },
+        {
+          "id": "snowshoeing",
+          "title": {
+            "sv": "Snöskor i vinterskogen",
+            "en": "Snowshoeing in the winter forest",
+            "de": "Schneeschuhe im Winterwald",
+            "nl": "Sneeuwschoenen in het winterbos"
+          },
+          "text": {
+            "sv": "Med snöskor tar du dig fram i djup snö utan att sjunka. De spänns fast på dina egna vinterkängor.",
+            "en": "Snowshoes let you walk through deep snow without sinking. They strap onto your own winter boots.",
+            "de": "Mit Schneeschuhen kommst du durch tiefen Schnee, ohne einzusinken. Sie werden einfach an deinen eigenen Winterstiefeln befestigt.",
+            "nl": "Met sneeuwschoenen loop je door diepe sneeuw zonder weg te zakken. Ze gaan gewoon onder je eigen winterlaarzen."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/vinter-2026/vinteraktiviteter/",
+            "en": "https://visitlulea.se/en/winter/activities/",
+            "de": "https://visitlulea.se/en/winter/activities/",
+            "nl": "https://visitlulea.se/en/winter/activities/"
+          },
+          "image": "https://avikencabin.se/images/stay-extra-snowshoes-clean.png",
+          "file": "assets/things/own-snowshoes.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center 50%",
+          "credit": null,
+          "alt": {
+            "sv": "Snöskor i snön i lågt vinterljus",
+            "en": "Snowshoes in the snow in low winter light",
+            "de": "Schneeschuhe im Schnee bei tiefstehender Wintersonne",
+            "nl": "Sneeuwschoenen in de sneeuw in laag winterlicht"
+          }
+        },
+        {
+          "id": "winter-events",
+          "title": {
+            "sv": "Vinterns evenemang",
+            "en": "Winter events",
+            "de": "Winterveranstaltungen",
+            "nl": "Winterevenementen"
+          },
+          "text": {
+            "sv": "Julmarknad på Hägnan i advent, och i slutet av februari Luleå on Ice, Schaatsen och Sea Ice Marathon.",
+            "en": "A Christmas market at Hägnan in Advent, and at the end of February Luleå on Ice, Schaatsen and the Sea Ice Marathon.",
+            "de": "Weihnachtsmarkt auf Hägnan im Advent und Ende Februar Luleå on Ice, Schaatsen und der Sea Ice Marathon.",
+            "nl": "Kerstmarkt op Hägnan in de adventstijd en eind februari Luleå on Ice, Schaatsen en de Sea Ice Marathon."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/vinter-2026/event/",
+            "en": "https://visitlulea.se/en/winter/events/",
+            "de": "https://visitlulea.se/en/winter/events/",
+            "nl": "https://visitlulea.se/en/winter/events/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Nederlule%C3%A5_-_KMB_-_16000300033491.jpg",
+          "file": "assets/things/free-hagnan.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nederlule%C3%A5_-_KMB_-_16000300033491.jpg",
+          "imageSize": {
+            "width": 768,
+            "height": 512
+          },
+          "objectPosition": "center 40%",
+          "credit": {
+            "author": "Gabriel Hildebrand",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+            "source": "https://commons.wikimedia.org/wiki/File:Nederlule%C3%A5_-_KMB_-_16000300033491.jpg",
+            "text": "Gabriel Hildebrand · CC BY 2.5"
+          },
+          "alt": {
+            "sv": "Julmarknadsstånd med tomtar i snön",
+            "en": "A Christmas market stall with gnomes in the snow",
+            "de": "Weihnachtsmarktstand mit Wichteln im Schnee",
+            "nl": "Kerstmarktkraam met kabouters in de sneeuw"
+          }
+        },
+        {
+          "id": "further-north",
+          "title": {
+            "sv": "Längre norrut",
+            "en": "Further north",
+            "de": "Weiter nördlich",
+            "nl": "Verder naar het noorden"
+          },
+          "text": {
+            "sv": "Jokkmokks marknad, ICEHOTEL och Abisko ligger en bra bit norrut. Planera gärna in en övernattning.",
+            "en": "Jokkmokk market, the ICEHOTEL and Abisko are a good way further north. Plan for an overnight stay.",
+            "de": "Der Wintermarkt in Jokkmokk, das ICEHOTEL und Abisko liegen ein gutes Stück weiter nördlich. Plane am besten eine Übernachtung ein.",
+            "nl": "De markt van Jokkmokk, het ICEHOTEL en Abisko liggen een flink stuk verder naar het noorden. Plan er liefst een overnachting bij."
+          },
+          "link": {
+            "sv": "https://jokkmokksmarknad.se/",
+            "en": "https://jokkmokksmarknad.se/en/",
+            "de": "https://jokkmokksmarknad.se/en/",
+            "nl": "https://jokkmokksmarknad.se/en/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Icehotel_entrance.jpg",
+          "file": "assets/things/free-icehotel.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Icehotel_entrance.jpg",
+          "imageSize": {
+            "width": 2048,
+            "height": 1536
+          },
+          "objectPosition": "center 60%",
+          "credit": {
+            "author": "Markus Bernet",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+            "source": "https://commons.wikimedia.org/wiki/File:Icehotel_entrance.jpg",
+            "text": "Markus Bernet · CC BY-SA 2.5"
+          },
+          "alt": {
+            "sv": "Ingången till ICEHOTEL",
+            "en": "The entrance to the ICEHOTEL",
+            "de": "Der Eingang zum ICEHOTEL",
+            "nl": "De ingang van het ICEHOTEL"
+          }
+        }
+      ]
+    },
+    "spring": {
+      "label": {
+        "sv": "Vår",
+        "en": "Spring",
+        "de": "Frühling",
+        "nl": "Lente"
+      },
+      "months": {
+        "sv": "mars–maj",
+        "en": "March–May",
+        "de": "März–Mai",
+        "nl": "maart–mei"
+      },
+      "intro": {
+        "sv": "Några av våra favoriter för våren, både alldeles i närheten och på en dagsutflykt.",
+        "en": "A few of our favourites for spring, both right on our doorstep and as a day trip.",
+        "de": "Einige unserer Favoriten für den Frühling – ganz in der Nähe und als Tagesausflug.",
+        "nl": "Een paar van onze favorieten voor de lente, vlak in de buurt en als dagtocht."
+      },
+      "items": [
+        {
+          "id": "spring-winter",
+          "title": {
+            "sv": "Vårvinter med sol och snö",
+            "en": "Spring winter with sun and snow",
+            "de": "Spätwinter mit Sonne und Schnee",
+            "nl": "Winterse lente met zon en sneeuw"
+          },
+          "text": {
+            "sv": "Mars och april ger långa, ljusa dagar och snö kvar i skogen. Ta en tur på skidor eller snöskor och fika vid en brasa.",
+            "en": "March and April bring long, bright days and snow in the forest. Go skiing or snowshoeing and have a coffee by a fire.",
+            "de": "März und April bringen lange, helle Tage und noch Schnee im Wald. Geh Ski laufen oder mit Schneeschuhen los und trink einen Kaffee am Lagerfeuer.",
+            "nl": "Maart en april brengen lange, heldere dagen en nog sneeuw in het bos. Ga skiën of sneeuwschoenwandelen en drink een kop koffie bij een kampvuur."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/sv/vinter-2026/varvinter/",
+            "en": "https://visitlulea.se/en/winter/spring-winter-and-spring",
+            "de": "https://visitlulea.se/en/winter/spring-winter-and-spring",
+            "nl": "https://visitlulea.se/en/winter/spring-winter-and-spring"
+          },
+          "image": "https://avikencabin.se/images/journal-april-lake.webp",
+          "file": "assets/things/own-aprillake.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center",
+          "credit": null,
+          "alt": {
+            "sv": "Åvikens sjö en vårdag med sol över vattnet",
+            "en": "The lake at Åviken on a spring day with the sun over the water",
+            "de": "Der See bei Åviken an einem Frühlingstag mit Sonne über dem Wasser",
+            "nl": "Het meer bij Åviken op een lentedag met zon boven het water"
+          }
+        },
+        {
+          "id": "birds-return",
+          "title": {
+            "sv": "Fåglarna kommer tillbaka",
+            "en": "The birds return",
+            "de": "Die Vögel kehren zurück",
+            "nl": "De vogels komen terug"
+          },
+          "text": {
+            "sv": "När sångsvanarna glider över aprilhimlen är våren på väg. Gammelstadsviken har en spångad led för fågelskådare.",
+            "en": "When the whooper swans glide across the April sky, spring is on its way. Gammelstadsviken has a boardwalk trail for bird-watchers.",
+            "de": "Wenn die Singschwäne über den Aprilhimmel ziehen, naht der Frühling. An der Gammelstadsviken gibt es einen Bohlenweg für Vogelbeobachter.",
+            "nl": "Als de wilde zwanen over de aprilhemel zweven, is de lente in aantocht. Bij Gammelstadsviken ligt een vlonderpad voor vogelaars."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/se-gora/se-gora-artiklar/topp-10-for-fagelskadare/",
+            "en": "https://visitlulea.se/en/see-do/see-do-articles/top-10-bird-watching-locations/",
+            "de": "https://visitlulea.se/en/see-do/see-do-articles/top-10-bird-watching-locations/",
+            "nl": "https://visitlulea.se/en/see-do/see-do-articles/top-10-bird-watching-locations/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cygnus_cygnus_Oulu_20170417_02.jpg",
+          "file": "assets/things/free-swan.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_Oulu_20170417_02.jpg",
+          "imageSize": {
+            "width": 2450,
+            "height": 3200
+          },
+          "objectPosition": "center 40%",
+          "credit": {
+            "author": "Estormiz",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_Oulu_20170417_02.jpg",
+            "text": "Estormiz · CC0"
+          },
+          "alt": {
+            "sv": "Två sångsvanar i flykt mot blå himmel",
+            "en": "Two whooper swans in flight against a blue sky",
+            "de": "Zwei Singschwäne im Flug vor blauem Himmel",
+            "nl": "Twee wilde zwanen in vlucht tegen een blauwe lucht"
+          }
+        },
+        {
+          "id": "gammelstad-spring",
+          "title": {
+            "sv": "Gammelstads kyrkstad",
+            "en": "Gammelstad Church Town",
+            "de": "Kirchstadt Gammelstad",
+            "nl": "Kerkstad Gammelstad"
+          },
+          "text": {
+            "sv": "Mer än 400 kyrkstugor samlas runt den senmedeltida stenkyrkan. Promenera bland dem och känn historien.",
+            "en": "More than 400 church cottages cluster around the late-medieval stone church. Stroll between them and feel the history.",
+            "de": "Mehr als 400 Kirchenhäuschen scharen sich um die spätmittelalterliche Steinkirche. Schlendere zwischen ihnen umher und spüre die Geschichte.",
+            "nl": "Meer dan 400 kerkhuisjes staan rond de laatmiddeleeuwse stenen kerk. Wandel ertussendoor en voel de geschiedenis."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/varldsarvet-gammelstads-kyrkstad/",
+            "en": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/",
+            "de": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/",
+            "nl": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gammelstads_kyrkstad_-_KMB_-_16000300033179.jpg",
+          "file": "assets/things/free-gammel_var.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstads_kyrkstad_-_KMB_-_16000300033179.jpg",
+          "imageSize": {
+            "width": 768,
+            "height": 512
+          },
+          "objectPosition": "center 55%",
+          "credit": {
+            "author": "Bengt A. Lundberg",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+            "source": "https://commons.wikimedia.org/wiki/File:Gammelstads_kyrkstad_-_KMB_-_16000300033179.jpg",
+            "text": "Bengt A. Lundberg · CC BY 2.5"
+          },
+          "alt": {
+            "sv": "Röda kyrkstugor och kyrktornet i Gammelstad en vårdag",
+            "en": "Red church cottages and the church tower in Gammelstad on a spring day",
+            "de": "Rote Kirchenhäuschen und der Kirchturm in Gammelstad an einem Frühlingstag",
+            "nl": "Rode kerkhuisjes en de kerktoren in Gammelstad op een lentedag"
+          }
+        },
+        {
+          "id": "snoberget-view",
+          "title": {
+            "sv": "Utsikt från Snöberget",
+            "en": "The view from Snöberget",
+            "de": "Aussicht vom Snöberget",
+            "nl": "Uitzicht vanaf de Snöberget"
+          },
+          "text": {
+            "sv": "En 2,3 km lång stig leder upp till toppen av naturreservatet nära Niemisel, med utsikt över skogslandskapet.",
+            "en": "A 2.3 km trail leads to the top of the nature reserve near Niemisel, with views across the forest landscape.",
+            "de": "Ein 2,3 km langer Pfad führt zum Gipfel des Naturreservats bei Niemisel – mit Blick über die Waldlandschaft.",
+            "nl": "Een pad van 2,3 km leidt naar de top van het natuurreservaat bij Niemisel, met uitzicht over het boslandschap."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/rane-och-vita-alvdalar/artiklar-rane-och-vita-alvdalar/bergstoppar-och-utsiktsplatser/",
+            "en": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/",
+            "de": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/",
+            "nl": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/"
+          },
+          "image": "https://avikencabin.se/images/aviken-forest.webp",
+          "file": "assets/things/own-forest.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center 40%",
+          "credit": null,
+          "alt": {
+            "sv": "Solljus mellan höga tallar i skogen nära Åviken Cabin",
+            "en": "Sunlight between tall pines in the forest near Åviken Cabin",
+            "de": "Sonnenlicht zwischen hohen Kiefern im Wald nahe Åviken Cabin",
+            "nl": "Zonlicht tussen hoge dennen in het bos bij Åviken Cabin"
+          }
+        },
+        {
+          "id": "rane-villages",
+          "title": {
+            "sv": "Byarna längs Råne älv",
+            "en": "Villages along the Råne River",
+            "de": "Dörfer am Råne älv",
+            "nl": "Dorpen langs de Råne älv"
+          },
+          "text": {
+            "sv": "Prästholm, Orrbyn och Niemisel ligger som ett pärlband längs väg 760, med älv, ängar och fina rastplatser vid forsarna.",
+            "en": "Prästholm, Orrbyn and Niemisel follow one another like pearls along road 760, with the river, meadows and rest spots by the rapids.",
+            "de": "Prästholm, Orrbyn und Niemisel reihen sich wie Perlen an der Straße 760, mit Fluss, Wiesen und schönen Rastplätzen an den Stromschnellen.",
+            "nl": "Prästholm, Orrbyn en Niemisel liggen als een parelsnoer langs weg 760, met rivier, weiden en mooie rustplekken bij de stroomversnellingen."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/rane-och-vita-alvdalar/artiklar-rane-och-vita-alvdalar/prastholm-orrbyn-niemisel/",
+            "en": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/prastholm-orrbyn-niemisel/",
+            "de": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/prastholm-orrbyn-niemisel/",
+            "nl": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/prastholm-orrbyn-niemisel/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Korpforsen_%C3%B6verstbyn_boden_2017-08.jpg",
+          "file": "assets/things/free-korpforsen.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Korpforsen_%C3%B6verstbyn_boden_2017-08.jpg",
+          "imageSize": {
+            "width": 3968,
+            "height": 2645
+          },
+          "objectPosition": "center",
+          "credit": {
+            "author": "Andreas Lakso",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Korpforsen_%C3%B6verstbyn_boden_2017-08.jpg",
+            "text": "Andreas Lakso · CC BY-SA 4.0"
+          },
+          "alt": {
+            "sv": "Råne älv strömmar förbi en klippa i Korpforsen",
+            "en": "The Råne River flowing past rocks at Korpforsen",
+            "de": "Der Råne älv fließt an Felsen bei Korpforsen vorbei",
+            "nl": "De Råne älv stroomt langs rotsen bij Korpforsen"
+          }
+        }
+      ]
+    },
+    "summer": {
+      "label": {
+        "sv": "Sommar",
+        "en": "Summer",
+        "de": "Sommer",
+        "nl": "Zomer"
+      },
+      "months": {
+        "sv": "juni–augusti",
+        "en": "June–August",
+        "de": "Juni–August",
+        "nl": "juni–augustus"
+      },
+      "intro": {
+        "sv": "Några av våra favoriter för sommaren, både alldeles i närheten och på en dagsutflykt.",
+        "en": "A few of our favourites for summer, both right on our doorstep and as a day trip.",
+        "de": "Einige unserer Favoriten für den Sommer – ganz in der Nähe und als Tagesausflug.",
+        "nl": "Een paar van onze favorieten voor de zomer, vlak in de buurt en als dagtocht."
+      },
+      "items": [
+        {
+          "id": "bright-nights",
+          "title": {
+            "sv": "Ljusa kvällar och nätter",
+            "en": "Bright evenings and nights",
+            "de": "Helle Abende und Nächte",
+            "nl": "Lichte avonden en nachten"
+          },
+          "text": {
+            "sv": "På sommaren blir det aldrig riktigt mörkt. Ta en promenad eller sitt ute länge efter kvällsmaten.",
+            "en": "In summer it never gets properly dark. Take a walk or sit outside long after dinner.",
+            "de": "Im Sommer wird es nie richtig dunkel. Mach einen Spaziergang oder bleib nach dem Abendessen noch lange draußen sitzen.",
+            "nl": "In de zomer wordt het nooit echt donker. Maak een wandeling of blijf na het avondeten nog lang buiten zitten."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/se-gora/se-gora-artiklar/midnattsljus/",
+            "en": "https://visitlulea.se/en/see-do/see-do-articles/midnight-sun/",
+            "de": "https://visitlulea.se/en/see-do/see-do-articles/midnight-sun/",
+            "nl": "https://visitlulea.se/en/see-do/see-do-articles/midnight-sun/"
+          },
+          "image": "https://avikencabin.se/images/aviken-lake-summer-new.webp",
+          "file": "assets/things/own-summerlake.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center",
+          "credit": null,
+          "alt": {
+            "sv": "Gyllene sommarljus över sjön och vassen",
+            "en": "Golden summer light over the lake and reeds",
+            "de": "Goldenes Sommerlicht über dem See und dem Schilf",
+            "nl": "Gouden zomerlicht boven het meer en het riet"
+          }
+        },
+        {
+          "id": "archipelago-summer",
+          "title": {
+            "sv": "Ut i Luleå skärgård",
+            "en": "Out into the Luleå archipelago",
+            "de": "Hinaus in den Schärengarten",
+            "nl": "Naar de archipel van Luleå"
+          },
+          "text": {
+            "sv": "1 312 öar med gammal skog, klippor och sandstränder. Turbåtar går från Södra hamnplan under sommaren och hösten.",
+            "en": "1,312 islands with old forest, rocks and long sandy beaches. Tour boats run from Södra hamnplan in summer and autumn.",
+            "de": "1.312 Inseln mit altem Wald, Felsen und langen Sandstränden. Im Sommer und Herbst fahren Ausflugsboote ab Södra hamnplan.",
+            "nl": "1.312 eilanden met oud bos, rotsen en lange zandstranden. In de zomer en herfst varen er rondvaartboten vanaf Södra hamnplan."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/skargard/",
+            "en": "https://visitlulea.se/en/archipelago/",
+            "de": "https://visitlulea.se/en/archipelago/",
+            "nl": "https://visitlulea.se/en/archipelago/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Liksk%C3%A4r.jpg",
+          "file": "assets/things/free-likskar.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Liksk%C3%A4r.jpg",
+          "imageSize": {
+            "width": 3888,
+            "height": 2592
+          },
+          "objectPosition": "center",
+          "credit": {
+            "author": "Joakim Syk",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liksk%C3%A4r.jpg",
+            "text": "Joakim Syk · CC BY 3.0"
+          },
+          "alt": {
+            "sv": "Flygbild över en ö i Luleå skärgård",
+            "en": "Aerial view of an island in the Luleå archipelago",
+            "de": "Luftbild einer Insel im Schärengarten von Luleå",
+            "nl": "Luchtfoto van een eiland in de archipel van Luleå"
+          }
+        },
+        {
+          "id": "hiking-fishing",
+          "title": {
+            "sv": "Vandra och fiska",
+            "en": "Hiking and fishing",
+            "de": "Wandern und Angeln",
+            "nl": "Wandelen en vissen"
+          },
+          "text": {
+            "sv": "Vandra upp på Snöberget eller ta med fiskespöet. Vi säljer inga fiskekort, men de köps online via iFiske.",
+            "en": "Hike up Snöberget or bring a fishing rod. We don't sell fishing permits, but you can buy them online via iFiske.",
+            "de": "Wandere auf den Snöberget oder nimm die Angelrute mit. Wir verkaufen keine Angelscheine, aber du bekommst sie online über iFiske.",
+            "nl": "Wandel de Snöberget op of neem je hengel mee. Wij verkopen geen visvergunningen, maar die koop je online via iFiske."
+          },
+          "link": {
+            "sv": "https://www.ifiske.se/fiske-mittitjarn-ranealvenniemisel.htm",
+            "en": "https://www.ifiske.se/en/fishing-mittitjarn-ranealvenniemisel.htm",
+            "de": "https://www.ifiske.se/en/fishing-mittitjarn-ranealvenniemisel.htm",
+            "nl": "https://www.ifiske.se/en/fishing-mittitjarn-ranealvenniemisel.htm"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/R%C3%A5ne_%C3%A4lv_passing_true_M%C3%A5rdsel.JPG",
+          "file": "assets/things/free-mardsel.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%A5ne_%C3%A4lv_passing_true_M%C3%A5rdsel.JPG",
+          "imageSize": {
+            "width": 2048,
+            "height": 1536
+          },
+          "objectPosition": "center",
+          "credit": {
+            "author": "WilleJson",
+            "license": "Public domain",
+            "licenseUrl": null,
+            "source": "https://commons.wikimedia.org/wiki/File:R%C3%A5ne_%C3%A4lv_passing_true_M%C3%A5rdsel.JPG",
+            "text": "WilleJson · Public domain"
+          },
+          "alt": {
+            "sv": "Stilla älv i sommarkvällen vid Mårdsel",
+            "en": "A calm river on a summer evening at Mårdsel",
+            "de": "Ruhiger Fluss an einem Sommerabend bei Mårdsel",
+            "nl": "Een rustige rivier op een zomeravond bij Mårdsel"
+          }
+        },
+        {
+          "id": "melderstein",
+          "title": {
+            "sv": "Meldersteins herrgård",
+            "en": "Melderstein Manor",
+            "de": "Herrenhof Melderstein",
+            "nl": "Landhuis Melderstein"
+          },
+          "text": {
+            "sv": "Herrgården från 1700-talet ligger i en gammal bruksmiljö nära Orrbyn. Promenera bland spåren efter järnbruket.",
+            "en": "The 18th-century manor sits in an old ironworks setting near Orrbyn. Stroll among the traces of the ironworks.",
+            "de": "Der Herrenhof aus dem 18. Jahrhundert liegt in einer alten Eisenwerksiedlung bei Orrbyn. Spaziere zwischen den Spuren des Eisenwerks umher.",
+            "nl": "Het landhuis uit de 18e eeuw ligt in een oud ijzerwerkdorp bij Orrbyn. Wandel langs de sporen van het ijzerwerk."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/se-gora/se-gora-artiklar/meldersteins-herrgard/",
+            "en": "https://visitlulea.se/en/see-do/see-do-articles/melderstein-manor/",
+            "de": "https://visitlulea.se/en/see-do/see-do-articles/melderstein-manor/",
+            "nl": "https://visitlulea.se/en/see-do/see-do-articles/melderstein-manor/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Melderstein_-_KMB_-_16000300022546.jpg",
+          "file": "assets/things/free-melder.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Melderstein_-_KMB_-_16000300022546.jpg",
+          "imageSize": {
+            "width": 737,
+            "height": 476
+          },
+          "objectPosition": "center 45%",
+          "credit": {
+            "author": "Jan Norrman",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+            "source": "https://commons.wikimedia.org/wiki/File:Melderstein_-_KMB_-_16000300022546.jpg",
+            "text": "Jan Norrman · CC BY 2.5"
+          },
+          "alt": {
+            "sv": "Flygbild över Meldersteins herrgård och omgivande fält",
+            "en": "Aerial view of Melderstein manor and the surrounding fields",
+            "de": "Luftbild des Herrenhofs Melderstein und der umliegenden Felder",
+            "nl": "Luchtfoto van landhuis Melderstein en de omliggende velden"
+          }
+        },
+        {
+          "id": "storforsen",
+          "title": {
+            "sv": "Dagsutflykt till Storforsen",
+            "en": "Day trip to Storforsen",
+            "de": "Tagesausflug zum Storforsen",
+            "nl": "Dagtocht naar Storforsen"
+          },
+          "text": {
+            "sv": "Europas största oreglerade fors. Följ stigarna och spångarna längs forsen och grilla vid en eldplats.",
+            "en": "The largest unregulated rapid in Europe. Follow the paths and boardwalks along the rapids and barbecue at a fire pit.",
+            "de": "Europas größte unregulierte Stromschnelle. Folge den Wegen und Stegen entlang des Wassers und grill an einer Feuerstelle.",
+            "nl": "De grootste ongereguleerde stroomversnelling van Europa. Volg de paden en vlonders langs het water en barbecue bij een vuurplaats."
+          },
+          "link": {
+            "sv": "https://www.swedishlapland.com/sv/stories/storforsen/",
+            "en": "https://www.swedishlapland.com/stories/a-force-of-nature-a-moment-of-peace/",
+            "de": "https://www.swedishlapland.com/stories/a-force-of-nature-a-moment-of-peace/",
+            "nl": "https://www.swedishlapland.com/stories/a-force-of-nature-a-moment-of-peace/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Blick_auf_Storforsen%2C_Nordseite_03.jpg",
+          "file": "assets/things/free-storforsen.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_Storforsen,_Nordseite_03.jpg",
+          "imageSize": {
+            "width": 6000,
+            "height": 4000
+          },
+          "objectPosition": "center",
+          "credit": {
+            "author": "Robin Müller",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_Storforsen,_Nordseite_03.jpg",
+            "text": "Robin Müller · CC BY-SA 4.0"
+          },
+          "alt": {
+            "sv": "Skummande vatten i Storforsen mellan mörka klippor",
+            "en": "Foaming water at Storforsen between dark rocks",
+            "de": "Schäumendes Wasser am Storforsen zwischen dunklen Felsen",
+            "nl": "Schuimend water bij Storforsen tussen donkere rotsen"
+          }
+        },
+        {
+          "id": "mosquitoes",
+          "title": {
+            "sv": "Bra att veta om mygg",
+            "en": "Good to know about mosquitoes",
+            "de": "Gut zu wissen: Mücken",
+            "nl": "Goed om te weten: muggen"
+          },
+          "text": {
+            "sv": "Mygg och knott hör sommaren till, särskilt kvällar nära vatten. Ta med myggmedel och gärna ett myggnät.",
+            "en": "Mosquitoes and midges are part of the northern summer, especially on evenings near water. Bring repellent and ideally a head net.",
+            "de": "Mücken und Gnitzen gehören zum nordischen Sommer, besonders abends in Wassernähe. Nimm Mückenschutz und am besten ein Kopfnetz mit.",
+            "nl": "Muggen en knutten horen bij de zomer in het noorden, vooral ’s avonds bij het water. Neem muggenspray en liefst een klamboe voor je hoofd mee."
+          },
+          "link": null,
+          "image": "https://avikencabin.se/images/aviken-lake.webp",
+          "file": "assets/things/own-lakeevening.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center",
+          "credit": null,
+          "alt": {
+            "sv": "Solnedgång över sjön vid Åviken",
+            "en": "Sunset over the lake at Åviken",
+            "de": "Sonnenuntergang über dem See bei Åviken",
+            "nl": "Zonsondergang boven het meer bij Åviken"
+          }
+        }
+      ]
+    },
+    "autumn": {
+      "label": {
+        "sv": "Höst",
+        "en": "Autumn",
+        "de": "Herbst",
+        "nl": "Herfst"
+      },
+      "months": {
+        "sv": "september–november",
+        "en": "September–November",
+        "de": "September–November",
+        "nl": "september–november"
+      },
+      "intro": {
+        "sv": "Några av våra favoriter för hösten, både alldeles i närheten och på en dagsutflykt.",
+        "en": "A few of our favourites for autumn, both right on our doorstep and as a day trip.",
+        "de": "Einige unserer Favoriten für den Herbst – ganz in der Nähe und als Tagesausflug.",
+        "nl": "Een paar van onze favorieten voor de herfst, vlak in de buurt en als dagtocht."
+      },
+      "items": [
+        {
+          "id": "autumn-colours",
+          "title": {
+            "sv": "Höstfärger och bär",
+            "en": "Autumn colours and berries",
+            "de": "Herbstfarben und Beeren",
+            "nl": "Herfstkleuren en bessen"
+          },
+          "text": {
+            "sv": "Skogarna är fulla av blåbär och lingon, och med tur hittar du hjortron. Ta med en korg och gå en stilla runda.",
+            "en": "The forests are full of blueberries and lingonberries, and with luck you will find cloudberries. Bring a basket and take a quiet walk.",
+            "de": "Die Wälder sind voller Blau- und Preiselbeeren, und mit etwas Glück findest du Moltebeeren. Nimm einen Korb mit und mach eine ruhige Runde.",
+            "nl": "De bossen staan vol bosbessen en vossenbessen, en met een beetje geluk vind je moltebessen. Neem een mand mee en maak een rustige wandeling."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/se-gora/se-gora-artiklar/plocka-bar-i-lulea/",
+            "en": "https://visitlulea.se/en/see-do/see-do-articles/go-berry-picking-in-lulea/",
+            "de": "https://visitlulea.se/en/see-do/see-do-articles/go-berry-picking-in-lulea/",
+            "nl": "https://visitlulea.se/en/see-do/see-do-articles/go-berry-picking-in-lulea/"
+          },
+          "image": "https://avikencabin.se/images/aviken-autumn-lake-new.webp",
+          "file": "assets/things/own-autumnlake.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center",
+          "credit": null,
+          "alt": {
+            "sv": "Höstfärger längs sjön vid Åviken Cabin",
+            "en": "Autumn colours along the lake at Åviken Cabin",
+            "de": "Herbstfarben am See bei Åviken Cabin",
+            "nl": "Herfstkleuren langs het meer bij Åviken Cabin"
+          }
+        },
+        {
+          "id": "northern-lights-autumn",
+          "title": {
+            "sv": "Norrskenet är tillbaka",
+            "en": "The northern lights return",
+            "de": "Die Nordlichter sind zurück",
+            "nl": "Het noorderlicht is terug"
+          },
+          "text": {
+            "sv": "När kvällarna mörknar kommer norrskenet tillbaka, långt före snön. Klä dig varmt och ge himlen några minuter.",
+            "en": "As the evenings darken the northern lights return, long before the snow. Dress warmly and give the sky a few minutes.",
+            "de": "Wenn die Abende dunkler werden, kehren die Nordlichter zurück – lange vor dem Schnee. Zieh dich warm an und gib dem Himmel ein paar Minuten.",
+            "nl": "Als de avonden donkerder worden, keert het noorderlicht terug, lang voor de sneeuw. Kleed je warm aan en geef de hemel een paar minuten."
+          },
+          "link": {
+            "sv": "https://www.swedishlapland.com/sv/toplist/norrsken-pa-hosten/",
+            "en": "https://www.swedishlapland.com/toplist/northern-lights-in-autumn/",
+            "de": "https://www.swedishlapland.com/toplist/northern-lights-in-autumn/",
+            "nl": "https://www.swedishlapland.com/toplist/northern-lights-in-autumn/"
+          },
+          "image": "https://avikencabin.se/images/aviken-aurora.webp",
+          "file": "assets/things/own-aurora.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center 40%",
+          "credit": null,
+          "alt": {
+            "sv": "Norrsken över trädtopparna vid Åviken Cabin",
+            "en": "Northern lights above the treetops at Åviken Cabin",
+            "de": "Nordlichter über den Baumwipfeln bei Åviken Cabin",
+            "nl": "Noorderlicht boven de boomtoppen bij Åviken Cabin"
+          }
+        },
+        {
+          "id": "autumn-hike",
+          "title": {
+            "sv": "Höstvandring till utsikten",
+            "en": "Autumn hikes to the viewpoints",
+            "de": "Herbstwanderung zur Aussicht",
+            "nl": "Herfstwandeling naar het uitzicht"
+          },
+          "text": {
+            "sv": "Klar luft och färger i skogen. Snöberget och Snipen nära Niemisel har stigar upp till fina utsiktsplatser.",
+            "en": "Clear air and colour in the forest. Snöberget and Snipen near Niemisel have trails up to fine viewpoints.",
+            "de": "Klare Luft und Farben im Wald. Auf dem Snöberget und dem Snipen bei Niemisel führen Pfade zu schönen Aussichtspunkten.",
+            "nl": "Heldere lucht en kleuren in het bos. De Snöberget en de Snipen bij Niemisel hebben paden naar mooie uitkijkpunten."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/rane-och-vita-alvdalar/artiklar-rane-och-vita-alvdalar/bergstoppar-och-utsiktsplatser/",
+            "en": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/",
+            "de": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/",
+            "nl": "https://visitlulea.se/en/ranea-and-vita-river-valleys/articles-ranea-and-vita-river-valleys/mountain-peaks-and-vantage-points/"
+          },
+          "image": "https://avikencabin.se/images/nsj-slides/northern-meadow.webp",
+          "file": "assets/things/own-meadow.webp",
+          "imageKind": "own",
+          "imageSourcePage": null,
+          "imageSize": null,
+          "objectPosition": "center",
+          "credit": {
+            "author": "Northern Soul Journeys",
+            "license": null,
+            "licenseUrl": null,
+            "source": "https://avikencabin.se/",
+            "text": "Northern Soul Journeys"
+          },
+          "alt": {
+            "sv": "Höstgul äng och skog under mild himmel nära Åviken",
+            "en": "Autumn-yellow meadow and forest under a soft sky near Åviken",
+            "de": "Herbstgelbe Wiese und Wald unter mildem Himmel nahe Åviken",
+            "nl": "Herfstgeel weiland en bos onder een zachte hemel bij Åviken"
+          }
+        },
+        {
+          "id": "archipelago-autumn",
+          "title": {
+            "sv": "Skärgården på hösten",
+            "en": "The archipelago in autumn",
+            "de": "Der Schärengarten im Herbst",
+            "nl": "De archipel in de herfst"
+          },
+          "text": {
+            "sv": "Turbåtarna går även på hösten. Ta en dag på en ö, vandra längs stigarna och värm dig vid en brasa.",
+            "en": "The tour boats also run in autumn. Spend a day on an island, walk the trails and warm up by a fire.",
+            "de": "Die Ausflugsboote fahren auch im Herbst. Verbringe einen Tag auf einer Insel, wandere über die Pfade und wärme dich an einem Feuer.",
+            "nl": "De rondvaartboten varen ook in de herfst. Breng een dag door op een eiland, wandel over de paden en warm je op bij een vuurtje."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/skargardstrafiken/",
+            "en": "https://visitlulea.se/en/archipelago/",
+            "de": "https://visitlulea.se/en/archipelago/",
+            "nl": "https://visitlulea.se/en/archipelago/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Altappen.jpg",
+          "file": "assets/things/free-altappen.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Altappen.jpg",
+          "imageSize": {
+            "width": 5184,
+            "height": 3456
+          },
+          "objectPosition": "center 55%",
+          "credit": {
+            "author": "Joakim Syk",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Altappen.jpg",
+            "text": "Joakim Syk · CC BY 3.0"
+          },
+          "alt": {
+            "sv": "Flygbild över gulnande öar i Luleå skärgård på hösten",
+            "en": "Aerial view of yellowing islands in the Luleå archipelago in autumn",
+            "de": "Luftbild gelb werdender Inseln im Schärengarten von Luleå im Herbst",
+            "nl": "Luchtfoto van geel kleurende eilanden in de archipel van Luleå in de herfst"
+          }
+        },
+        {
+          "id": "gammelstad-autumn",
+          "title": {
+            "sv": "Kyrkstaden i höstljus",
+            "en": "Church Town in autumn light",
+            "de": "Kirchstadt im Herbstlicht",
+            "nl": "Kerkstad in herfstlicht"
+          },
+          "text": {
+            "sv": "Lugnare mellan de gamla kyrkstugorna på hösten, och Gammelstadsviken intill är en fin plats för en lätt vandring.",
+            "en": "Quieter among the old church cottages in autumn, and nearby Gammelstadsviken is a lovely spot for an easy walk.",
+            "de": "Im Herbst ist es zwischen den alten Kirchenhäuschen ruhiger, und die nahe Gammelstadsviken lädt zu einem leichten Spaziergang ein.",
+            "nl": "In de herfst is het rustiger tussen de oude kerkhuisjes, en het nabijgelegen Gammelstadsviken is een mooie plek voor een gemakkelijke wandeling."
+          },
+          "link": {
+            "sv": "https://visitlulea.se/destinationer/varldsarvet-gammelstads-kyrkstad/",
+            "en": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/",
+            "de": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/",
+            "nl": "https://visitlulea.se/en/destinations/gammelstad-church-town-world-heritage-site/"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Gammelstad_Gammelstad_04.JPG",
+          "file": "assets/things/free-gammel_host.webp",
+          "imageKind": "commons",
+          "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_04.JPG",
+          "imageSize": {
+            "width": 3444,
+            "height": 2586
+          },
+          "objectPosition": "center",
+          "credit": {
+            "author": "Zairon",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_04.JPG",
+            "text": "Zairon · CC BY-SA 4.0"
+          },
+          "alt": {
+            "sv": "Gammelstads kyrka och röda kyrkstugor i höstljus",
+            "en": "Gammelstad church and red church cottages in autumn light",
+            "de": "Die Kirche von Gammelstad und rote Kirchenhäuschen im Herbstlicht",
+            "nl": "De kerk van Gammelstad en rode kerkhuisjes in herfstlicht"
+          }
+        }
+      ]
+    }
+  }
+}
