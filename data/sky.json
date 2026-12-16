@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T18:58:43.358Z",
+  "fetchedAt": "2026-12-16T19:50:58.112Z",
   "location": {
     "name": "Åviken",
     "lat": 66.0086,
@@ -9,13 +9,13 @@
     "lat": 66,
     "lon": 22,
     "probability": 11,
-    "forecastTime": "2026-12-16T20:00:00Z"
+    "forecastTime": "2026-12-16T20:50:00Z"
   },
   "nights": [
     {
       "date": "2026-12-16",
       "chance": "possible",
-      "cloud": 70,
+      "cloud": 67,
       "kp": 4,
       "activity": "good",
       "darkStart": "2026-12-16T14:49:39.765Z",
@@ -56,11 +56,11 @@
     {
       "date": "2026-12-16",
       "symbol": "partly",
-      "tempMax": -7,
+      "tempMax": -8,
       "tempMin": -9,
       "wind": 1,
-      "windFrom": 153,
-      "precip": 0.2
+      "windFrom": 49,
+      "precip": 0
     },
     {
       "date": "2026-12-17",
@@ -101,23 +101,12 @@
   ],
   "warnings": [],
   "cache": {
-    "weatherLastModified": "Wed, 16 Dec 2026 18:58:43 GMT",
-    "weatherExpires": "Wed, 16 Dec 2026 19:30:34 GMT",
+    "weatherLastModified": "Wed, 16 Dec 2026 19:50:58 GMT",
+    "weatherExpires": "Wed, 16 Dec 2026 20:22:54 GMT",
     "samples": [
       {
-        "time": "2026-12-16T18:00:00Z",
-        "temp": -8,
-        "cloud": 100,
-        "wind": 0.6,
-        "windFrom": 153,
-        "precip1": 0.2,
-        "precip6": null,
-        "symbol1": "lightsnow",
-        "symbol6": "partlycloudy_night"
-      },
-      {
         "time": "2026-12-16T19:00:00Z",
-        "temp": -7.5,
+        "temp": -8,
         "cloud": 99,
         "wind": 0.8,
         "windFrom": 49,
@@ -128,7 +117,7 @@
       },
       {
         "time": "2026-12-16T20:00:00Z",
-        "temp": -7.6,
+        "temp": -8,
         "cloud": 96.8,
         "wind": 0.7,
         "windFrom": 10,
@@ -139,7 +128,7 @@
       },
       {
         "time": "2026-12-16T21:00:00Z",
-        "temp": -8.1,
+        "temp": -8.3,
         "cloud": 81.1,
         "wind": 0.4,
         "windFrom": 102,
@@ -150,7 +139,7 @@
       },
       {
         "time": "2026-12-16T22:00:00Z",
-        "temp": -9.2,
+        "temp": -9.3,
         "cloud": 45.8,
         "wind": 0.3,
         "windFrom": 84,
@@ -194,7 +183,7 @@
       },
       {
         "time": "2026-12-17T02:00:00Z",
-        "temp": -11,
+        "temp": -11.1,
         "cloud": 18,
         "wind": 0.5,
         "windFrom": 42,
@@ -227,7 +216,7 @@
       },
       {
         "time": "2026-12-17T05:00:00Z",
-        "temp": -10.4,
+        "temp": -10.5,
         "cloud": 99.5,
         "wind": 0.5,
         "windFrom": 56,
@@ -260,7 +249,7 @@
       },
       {
         "time": "2026-12-17T08:00:00Z",
-        "temp": -10.9,
+        "temp": -10.8,
         "cloud": 71.6,
         "wind": 0.5,
         "windFrom": 57,
@@ -271,7 +260,7 @@
       },
       {
         "time": "2026-12-17T09:00:00Z",
-        "temp": -11,
+        "temp": -10.9,
         "cloud": 87.1,
         "wind": 0.6,
         "windFrom": 52,
@@ -282,7 +271,7 @@
       },
       {
         "time": "2026-12-17T10:00:00Z",
-        "temp": -11.4,
+        "temp": -11.3,
         "cloud": 86.3,
         "wind": 0.8,
         "windFrom": 9,
@@ -293,7 +282,7 @@
       },
       {
         "time": "2026-12-17T11:00:00Z",
-        "temp": -11.8,
+        "temp": -11.7,
         "cloud": 52.8,
         "wind": 0.6,
         "windFrom": 43,
@@ -337,7 +326,7 @@
       },
       {
         "time": "2026-12-17T15:00:00Z",
-        "temp": -12.5,
+        "temp": -12.4,
         "cloud": 0.1,
         "wind": 0.5,
         "windFrom": 31,
@@ -370,7 +359,7 @@
       },
       {
         "time": "2026-12-17T18:00:00Z",
-        "temp": -12.2,
+        "temp": -12.1,
         "cloud": 2.2,
         "wind": 0.5,
         "windFrom": 55,
@@ -458,7 +447,7 @@
       },
       {
         "time": "2026-12-18T02:00:00Z",
-        "temp": -12.6,
+        "temp": -12.5,
         "cloud": 1.9,
         "wind": 0.4,
         "windFrom": 76,
@@ -469,7 +458,7 @@
       },
       {
         "time": "2026-12-18T03:00:00Z",
-        "temp": -12.4,
+        "temp": -12.3,
         "cloud": 2.9,
         "wind": 0.4,
         "windFrom": 97,
@@ -480,7 +469,7 @@
       },
       {
         "time": "2026-12-18T04:00:00Z",
-        "temp": -12.6,
+        "temp": -12.5,
         "cloud": 2,
         "wind": 0.4,
         "windFrom": 100,
@@ -502,7 +491,7 @@
       },
       {
         "time": "2026-12-18T06:00:00Z",
-        "temp": -12.9,
+        "temp": -12.8,
         "cloud": 1.3,
         "wind": 0.5,
         "windFrom": 108,
@@ -513,7 +502,7 @@
       },
       {
         "time": "2026-12-18T07:00:00Z",
-        "temp": -12.8,
+        "temp": -12.9,
         "cloud": 1.8,
         "wind": 0.5,
         "windFrom": 92,
@@ -524,7 +513,7 @@
       },
       {
         "time": "2026-12-18T08:00:00Z",
-        "temp": -12.5,
+        "temp": -12.6,
         "cloud": 11,
         "wind": 0.5,
         "windFrom": 102,
@@ -546,7 +535,7 @@
       },
       {
         "time": "2026-12-18T10:00:00Z",
-        "temp": -12.7,
+        "temp": -12.8,
         "cloud": 67.4,
         "wind": 0.5,
         "windFrom": 110,
@@ -557,7 +546,7 @@
       },
       {
         "time": "2026-12-18T11:00:00Z",
-        "temp": -12.9,
+        "temp": -13,
         "cloud": 40.1,
         "wind": 0.5,
         "windFrom": 102,
@@ -590,7 +579,7 @@
       },
       {
         "time": "2026-12-18T14:00:00Z",
-        "temp": -12.7,
+        "temp": -12.6,
         "cloud": 83.6,
         "wind": 0.6,
         "windFrom": 113,
@@ -601,7 +590,7 @@
       },
       {
         "time": "2026-12-18T15:00:00Z",
-        "temp": -12.1,
+        "temp": -12,
         "cloud": 98.5,
         "wind": 0.8,
         "windFrom": 126,
@@ -634,7 +623,7 @@
       },
       {
         "time": "2026-12-18T18:00:00Z",
-        "temp": -9.1,
+        "temp": -9,
         "cloud": 100,
         "wind": 0.6,
         "windFrom": 141,
@@ -645,7 +634,7 @@
       },
       {
         "time": "2026-12-18T19:00:00Z",
-        "temp": -8.3,
+        "temp": -8.2,
         "cloud": 100,
         "wind": 1.1,
         "windFrom": 154,
@@ -656,7 +645,7 @@
       },
       {
         "time": "2026-12-18T20:00:00Z",
-        "temp": -7,
+        "temp": -7.1,
         "cloud": 100,
         "wind": 1.4,
         "windFrom": 152,
@@ -667,7 +656,7 @@
       },
       {
         "time": "2026-12-18T21:00:00Z",
-        "temp": -6,
+        "temp": -6.1,
         "cloud": 100,
         "wind": 1.6,
         "windFrom": 151,
@@ -678,7 +667,7 @@
       },
       {
         "time": "2026-12-18T22:00:00Z",
-        "temp": -4.7,
+        "temp": -4.8,
         "cloud": 100,
         "wind": 1.8,
         "windFrom": 145,
@@ -689,7 +678,7 @@
       },
       {
         "time": "2026-12-18T23:00:00Z",
-        "temp": -4,
+        "temp": -4.1,
         "cloud": 100,
         "wind": 1.9,
         "windFrom": 148,
@@ -700,7 +689,7 @@
       },
       {
         "time": "2026-12-19T00:00:00Z",
-        "temp": -3.5,
+        "temp": -3.6,
         "cloud": 100,
         "wind": 2.3,
         "windFrom": 160,
