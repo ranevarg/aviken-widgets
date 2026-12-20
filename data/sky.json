@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:05:56.537Z",
+  "fetchedAt": "2026-12-20T17:59:10.162Z",
   "location": {
     "name": "Åviken",
     "lat": 66.0086,
@@ -8,8 +8,8 @@
   "ovation": {
     "lat": 66,
     "lon": 22,
-    "probability": 2,
-    "forecastTime": "2026-12-20T18:12:00Z"
+    "probability": 4,
+    "forecastTime": "2026-12-20T19:09:00Z"
   },
   "nights": [
     {
@@ -57,7 +57,7 @@
       "date": "2026-12-20",
       "symbol": "fog",
       "tempMax": 1,
-      "tempMin": 1,
+      "tempMin": 0,
       "wind": 2,
       "windFrom": 148,
       "precip": 0
@@ -74,7 +74,7 @@
     {
       "date": "2026-12-22",
       "symbol": "clear",
-      "tempMax": 0,
+      "tempMax": -1,
       "tempMin": -9,
       "wind": 1,
       "windFrom": 71,
@@ -101,8 +101,8 @@
   ],
   "warnings": [],
   "cache": {
-    "weatherLastModified": "Sun, 20 Dec 2026 17:05:57 GMT",
-    "weatherExpires": "Sun, 20 Dec 2026 17:36:57 GMT",
+    "weatherLastModified": "Sun, 20 Dec 2026 17:59:10 GMT",
+    "weatherExpires": "Sun, 20 Dec 2026 18:30:55 GMT",
     "samples": [
       {
         "time": "2026-12-20T17:00:00Z",
@@ -139,7 +139,7 @@
       },
       {
         "time": "2026-12-20T20:00:00Z",
-        "temp": 0.5,
+        "temp": 0.4,
         "cloud": 100,
         "wind": 1.2,
         "windFrom": 172,
@@ -150,7 +150,7 @@
       },
       {
         "time": "2026-12-20T21:00:00Z",
-        "temp": 0.5,
+        "temp": 0.4,
         "cloud": 100,
         "wind": 1.5,
         "windFrom": 157,
@@ -194,7 +194,7 @@
       },
       {
         "time": "2026-12-21T01:00:00Z",
-        "temp": 0.6,
+        "temp": 0.5,
         "cloud": 100,
         "wind": 2.2,
         "windFrom": 156,
@@ -238,7 +238,7 @@
       },
       {
         "time": "2026-12-21T05:00:00Z",
-        "temp": 0.3,
+        "temp": 0.2,
         "cloud": 100,
         "wind": 2.5,
         "windFrom": 165,
@@ -293,7 +293,7 @@
       },
       {
         "time": "2026-12-21T10:00:00Z",
-        "temp": 1.5,
+        "temp": 1.4,
         "cloud": 100,
         "wind": 3.2,
         "windFrom": 172,
@@ -403,7 +403,7 @@
       },
       {
         "time": "2026-12-21T20:00:00Z",
-        "temp": 0.1,
+        "temp": 0,
         "cloud": 100,
         "wind": 0.5,
         "windFrom": 17,
@@ -436,7 +436,7 @@
       },
       {
         "time": "2026-12-21T23:00:00Z",
-        "temp": -0.5,
+        "temp": -0.6,
         "cloud": 18.7,
         "wind": 1,
         "windFrom": 319,
@@ -447,7 +447,7 @@
       },
       {
         "time": "2026-12-22T00:00:00Z",
-        "temp": -1.7,
+        "temp": -1.8,
         "cloud": 3.3,
         "wind": 1.2,
         "windFrom": 333,
@@ -480,7 +480,7 @@
       },
       {
         "time": "2026-12-22T03:00:00Z",
-        "temp": -4.5,
+        "temp": -4.6,
         "cloud": 0,
         "wind": 1.3,
         "windFrom": 330,
@@ -491,7 +491,7 @@
       },
       {
         "time": "2026-12-22T04:00:00Z",
-        "temp": -5.1,
+        "temp": -5.2,
         "cloud": 0,
         "wind": 1.1,
         "windFrom": 334,
@@ -524,7 +524,7 @@
       },
       {
         "time": "2026-12-22T07:00:00Z",
-        "temp": -6.5,
+        "temp": -6.6,
         "cloud": 0,
         "wind": 1,
         "windFrom": 2,
@@ -568,7 +568,7 @@
       },
       {
         "time": "2026-12-22T11:00:00Z",
-        "temp": -7.4,
+        "temp": -7.5,
         "cloud": 0,
         "wind": 0.6,
         "windFrom": 71,
@@ -579,7 +579,7 @@
       },
       {
         "time": "2026-12-22T12:00:00Z",
-        "temp": -7.6,
+        "temp": -7.7,
         "cloud": 0,
         "wind": 0.5,
         "windFrom": 72,
@@ -612,7 +612,7 @@
       },
       {
         "time": "2026-12-22T15:00:00Z",
-        "temp": -8.4,
+        "temp": -8.3,
         "cloud": 8.5,
         "wind": 0.6,
         "windFrom": 43,
@@ -667,7 +667,7 @@
       },
       {
         "time": "2026-12-22T20:00:00Z",
-        "temp": -8.7,
+        "temp": -8.8,
         "cloud": 4.7,
         "wind": 0.6,
         "windFrom": 77,
@@ -689,7 +689,7 @@
       },
       {
         "time": "2026-12-22T22:00:00Z",
-        "temp": -8.2,
+        "temp": -8.3,
         "cloud": 9.3,
         "wind": 0.6,
         "windFrom": 86,
@@ -700,7 +700,7 @@
       },
       {
         "time": "2026-12-22T23:00:00Z",
-        "temp": -7.9,
+        "temp": -8,
         "cloud": 12.1,
         "wind": 0.6,
         "windFrom": 91,
