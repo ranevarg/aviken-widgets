@@ -31,7 +31,9 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      # A retry can be the attempt that succeeds, so the environment link
+      # comes from whichever deploy step actually published the site.
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment_final.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -53,5 +55,27 @@ jobs:
         with:
           path: _site
           include-hidden-files: true
+      # The artifact upload can succeed and the deploy can still fail a moment
+      # later, either because the artifact is not visible yet or because Pages
+      # asks to try again. Retry inside this run so a recovered deploy stays green.
       - id: deployment
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before second deploy attempt
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before final deploy attempt
+        if: steps.deployment_retry.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_final
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+      - name: Fail if the site was not deployed
+        if: always() && steps.deployment.outcome != 'success' && steps.deployment_retry.outcome != 'success' && steps.deployment_final.outcome != 'success'
+        run: |
+          echo "::error::GitHub Pages deployment failed after 3 attempts."
+          exit 1
