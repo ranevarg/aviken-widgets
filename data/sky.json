@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T09:01:26.021Z",
+  "fetchedAt": "2026-12-31T10:00:07.643Z",
   "location": {
     "name": "Åviken",
     "lat": 66.0086,
@@ -9,7 +9,7 @@
     "lat": 66,
     "lon": 22,
     "probability": 0,
-    "forecastTime": "2026-12-31T09:39:00Z"
+    "forecastTime": "2026-12-31T10:38:00Z"
   },
   "nights": [
     {
@@ -101,20 +101,9 @@
   ],
   "warnings": [],
   "cache": {
-    "weatherLastModified": "Thu, 31 Dec 2026 09:01:26 GMT",
-    "weatherExpires": "Thu, 31 Dec 2026 09:32:26 GMT",
+    "weatherLastModified": "Thu, 31 Dec 2026 10:00:08 GMT",
+    "weatherExpires": "Thu, 31 Dec 2026 10:31:28 GMT",
     "samples": [
-      {
-        "time": "2026-12-31T09:00:00Z",
-        "temp": -11.1,
-        "cloud": 78.3,
-        "wind": 0.4,
-        "windFrom": 91,
-        "precip1": 0,
-        "precip6": null,
-        "symbol1": "partlycloudy_day",
-        "symbol6": "cloudy"
-      },
       {
         "time": "2026-12-31T10:00:00Z",
         "temp": -11.7,
@@ -1445,6 +1434,11 @@
         "start": "2026-12-31T03:00:00.000Z",
         "end": "2026-12-31T06:00:00.000Z",
         "kp": 3.33
+      },
+      {
+        "start": "2026-12-31T06:00:00.000Z",
+        "end": "2026-12-31T09:00:00.000Z",
+        "kp": 2.33
       },
       {
         "start": "2026-12-31T09:00:00.000Z",
