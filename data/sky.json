@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T05:13:48.479Z",
+  "fetchedAt": "2027-01-01T06:14:11.537Z",
   "location": {
     "name": "Åviken",
     "lat": 66.0086,
@@ -8,23 +8,10 @@
   "ovation": {
     "lat": 66,
     "lon": 22,
-    "probability": 5,
-    "forecastTime": "2027-01-01T05:53:00Z"
+    "probability": 1,
+    "forecastTime": "2027-01-01T06:53:00Z"
   },
   "nights": [
-    {
-      "date": "2026-12-31",
-      "chance": "possible",
-      "cloud": 100,
-      "kp": 5,
-      "activity": "good",
-      "darkStart": "2026-12-31T14:59:50.462Z",
-      "darkEnd": "2027-01-01T06:08:42.311Z",
-      "bestStart": "2027-01-01T05:00:00Z",
-      "bestEnd": "2027-01-01T06:08:42.311Z",
-      "polarNight": false,
-      "neverDark": false
-    },
     {
       "date": "2027-01-01",
       "chance": "low",
@@ -50,6 +37,19 @@
       "bestEnd": "2027-01-02T19:00:00.000Z",
       "polarNight": false,
       "neverDark": false
+    },
+    {
+      "date": "2027-01-03",
+      "chance": "low",
+      "cloud": 100,
+      "kp": 3,
+      "activity": "possible",
+      "darkStart": "2027-01-03T15:04:00.549Z",
+      "darkEnd": "2027-01-04T06:07:11.581Z",
+      "bestStart": "2027-01-03T18:00:00Z",
+      "bestEnd": "2027-01-04T06:07:11.581Z",
+      "polarNight": false,
+      "neverDark": false
     }
   ],
   "days": [
@@ -65,7 +65,7 @@
     {
       "date": "2027-01-02",
       "symbol": "cloud",
-      "tempMax": -5,
+      "tempMax": -4,
       "tempMin": -5,
       "wind": 2,
       "windFrom": 341,
@@ -101,20 +101,9 @@
   ],
   "warnings": [],
   "cache": {
-    "weatherLastModified": "Fri, 01 Jan 2027 05:13:49 GMT",
-    "weatherExpires": "Fri, 01 Jan 2027 05:44:35 GMT",
+    "weatherLastModified": "Fri, 01 Jan 2027 06:14:12 GMT",
+    "weatherExpires": "Fri, 01 Jan 2027 06:44:25 GMT",
     "samples": [
-      {
-        "time": "2027-01-01T05:00:00Z",
-        "temp": -5.1,
-        "cloud": 100,
-        "wind": 4.1,
-        "windFrom": 42,
-        "precip1": 0,
-        "precip6": null,
-        "symbol1": "cloudy",
-        "symbol6": "cloudy"
-      },
       {
         "time": "2027-01-01T06:00:00Z",
         "temp": -4.9,
@@ -128,7 +117,7 @@
       },
       {
         "time": "2027-01-01T07:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 100,
         "wind": 3.4,
         "windFrom": 34,
@@ -139,7 +128,7 @@
       },
       {
         "time": "2027-01-01T08:00:00Z",
-        "temp": -4.9,
+        "temp": -4.8,
         "cloud": 100,
         "wind": 3.5,
         "windFrom": 35,
@@ -183,7 +172,7 @@
       },
       {
         "time": "2027-01-01T12:00:00Z",
-        "temp": -4.7,
+        "temp": -4.6,
         "cloud": 100,
         "wind": 3.8,
         "windFrom": 34,
@@ -205,7 +194,7 @@
       },
       {
         "time": "2027-01-01T14:00:00Z",
-        "temp": -4.9,
+        "temp": -4.8,
         "cloud": 100,
         "wind": 3.8,
         "windFrom": 29,
@@ -227,7 +216,7 @@
       },
       {
         "time": "2027-01-01T16:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 100,
         "wind": 3.4,
         "windFrom": 29,
@@ -238,7 +227,7 @@
       },
       {
         "time": "2027-01-01T17:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 100,
         "wind": 3.2,
         "windFrom": 29,
@@ -260,7 +249,7 @@
       },
       {
         "time": "2027-01-01T19:00:00Z",
-        "temp": -4.9,
+        "temp": -4.8,
         "cloud": 100,
         "wind": 3.1,
         "windFrom": 23,
@@ -271,7 +260,7 @@
       },
       {
         "time": "2027-01-01T20:00:00Z",
-        "temp": -4.9,
+        "temp": -4.8,
         "cloud": 100,
         "wind": 2.7,
         "windFrom": 28,
@@ -282,7 +271,7 @@
       },
       {
         "time": "2027-01-01T21:00:00Z",
-        "temp": -4.8,
+        "temp": -4.7,
         "cloud": 100,
         "wind": 2.4,
         "windFrom": 27,
@@ -293,7 +282,7 @@
       },
       {
         "time": "2027-01-01T22:00:00Z",
-        "temp": -4.7,
+        "temp": -4.6,
         "cloud": 100,
         "wind": 2,
         "windFrom": 18,
@@ -304,7 +293,7 @@
       },
       {
         "time": "2027-01-01T23:00:00Z",
-        "temp": -4.6,
+        "temp": -4.5,
         "cloud": 100,
         "wind": 1.7,
         "windFrom": 12,
@@ -315,7 +304,7 @@
       },
       {
         "time": "2027-01-02T00:00:00Z",
-        "temp": -4.6,
+        "temp": -4.5,
         "cloud": 100,
         "wind": 1.9,
         "windFrom": 10,
@@ -326,7 +315,7 @@
       },
       {
         "time": "2027-01-02T01:00:00Z",
-        "temp": -4.6,
+        "temp": -4.5,
         "cloud": 100,
         "wind": 1.5,
         "windFrom": 10,
@@ -337,7 +326,7 @@
       },
       {
         "time": "2027-01-02T02:00:00Z",
-        "temp": -4.6,
+        "temp": -4.5,
         "cloud": 100,
         "wind": 1.5,
         "windFrom": 4,
@@ -348,7 +337,7 @@
       },
       {
         "time": "2027-01-02T03:00:00Z",
-        "temp": -4.7,
+        "temp": -4.6,
         "cloud": 100,
         "wind": 1.4,
         "windFrom": 354,
@@ -359,7 +348,7 @@
       },
       {
         "time": "2027-01-02T04:00:00Z",
-        "temp": -4.7,
+        "temp": -4.6,
         "cloud": 100,
         "wind": 1.3,
         "windFrom": 351,
@@ -403,7 +392,7 @@
       },
       {
         "time": "2027-01-02T08:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 100,
         "wind": 1,
         "windFrom": 328,
@@ -447,7 +436,7 @@
       },
       {
         "time": "2027-01-02T12:00:00Z",
-        "temp": -5.1,
+        "temp": -5,
         "cloud": 99.8,
         "wind": 1,
         "windFrom": 12,
@@ -458,7 +447,7 @@
       },
       {
         "time": "2027-01-02T13:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 97.3,
         "wind": 0.6,
         "windFrom": 354,
@@ -469,7 +458,7 @@
       },
       {
         "time": "2027-01-02T14:00:00Z",
-        "temp": -5.1,
+        "temp": -5,
         "cloud": 100,
         "wind": 0.7,
         "windFrom": 35,
@@ -480,7 +469,7 @@
       },
       {
         "time": "2027-01-02T15:00:00Z",
-        "temp": -5,
+        "temp": -4.9,
         "cloud": 99.9,
         "wind": 1.4,
         "windFrom": 14,
@@ -678,7 +667,7 @@
       },
       {
         "time": "2027-01-03T09:00:00Z",
-        "temp": -3.3,
+        "temp": -3.2,
         "cloud": 100,
         "wind": 2,
         "windFrom": 41,
@@ -1482,7 +1471,7 @@
       {
         "start": "2027-01-01T03:00:00.000Z",
         "end": "2027-01-01T06:00:00.000Z",
-        "kp": 5
+        "kp": 2.67
       },
       {
         "start": "2027-01-01T06:00:00.000Z",
